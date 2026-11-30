@@ -1,5 +1,1151 @@
 [
  {
+  "date": "2026-11-30",
+  "dateLabel": "Monday 30 November 2026",
+  "readMins": 6,
+  "asOf": "US & Europe: Friday 27 Nov close · Asia: Nikkei and Kospi Monday 30 Nov close, Hang Seng Friday 27 Nov close · Bitcoin: Saturday 28 Nov",
+  "sixty": [
+   "Wall Street's half-day session on Friday lifted the S&P 500 1.60% to 7,297.49, giving it a 5.6% weekly gain, its best since April 2025, and Asia extended the rebound on Monday with the Nikkei 225 above 60,000 and the Kospi up 4.87%.",
+   "Spain's inflation fell to 4.1% from 4.9%, and the euro-area figure is due Tuesday, ahead of an expected ECB hike on 17 December and a Fed hike on 9 December that is about 98% priced.",
+   "OPEC+ postponed its 2027 quotas, so Hormuz shipping risk keeps Brent near $95, and the week's tests are Huang's Senate hearing on Thursday and the US jobs report on Friday."
+  ],
+  "markets": [
+   {
+    "group": "United States",
+    "items": [
+     {
+      "name": "S&P 500",
+      "sym": "%5EGSPC",
+      "value": "7,297.49",
+      "hist": [
+       7580.0698,
+       7541.3999,
+       7568.9199,
+       7688.6201,
+       7353.73,
+       7376.8599,
+       7549.9399,
+       7520.9302,
+       7619.3799,
+       7592.3999,
+       7561.6699,
+       7416.5898,
+       7340.5298,
+       7323.6299,
+       7175.8301,
+       6910.3901,
+       7237.1699,
+       7201.0898,
+       7182.7798,
+       7297.4902
+      ],
+      "chg": 1.6,
+      "note": "Rose in the half-day session as battered AI and chip shares rebounded; all 11 sectors gained and the week was its best since April 2025"
+     },
+     {
+      "name": "Nasdaq Composite",
+      "sym": "%5EIXIC",
+      "value": "24,129.50",
+      "hist": [
+       25437.0,
+       25164.3105,
+       25372.0098,
+       25736.5098,
+       24315.0,
+       24579.4297,
+       25253.1406,
+       25065.8691,
+       25466.1895,
+       25366.0898,
+       25136.2695,
+       24509.7598,
+       24328.3809,
+       24429.8809,
+       23879.1992,
+       22617.7305,
+       24089.5605,
+       23733.5391,
+       23585.8008,
+       24129.5
+      ],
+      "chg": 2.31,
+      "note": "Led the rebound as memory, storage and optical chip names posted the biggest gains"
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "%5EDJI",
+      "value": "50,774.94",
+      "hist": [
+       51770.3086,
+       51983.9805,
+       51786.7188,
+       53356.1211,
+       51523.0586,
+       51285.7305,
+       52389.75,
+       52231.8906,
+       52486.4883,
+       52297.0898,
+       52347.5508,
+       51608.1719,
+       50759.4219,
+       50198.1719,
+       49097.0586,
+       48147.3281,
+       49595.3086,
+       50018.6992,
+       50182.9492,
+       50774.9414
+      ],
+      "chg": 1.18,
+      "note": "Gained with the wider rebound as all 11 S&P sectors rose"
+     }
+    ]
+   },
+   {
+    "group": "Europe",
+    "items": [
+     {
+      "name": "Stoxx Europe 600",
+      "sym": "%5ESTOXX",
+      "value": "643.85",
+      "hist": [
+       649.44,
+       645.66,
+       657.4,
+       654.87,
+       648.33,
+       656.52,
+       658.32,
+       663.05,
+       664.01,
+       664.14,
+       662.31,
+       650.72,
+       644.05,
+       638.41,
+       625.65,
+       636.97,
+       632.74,
+       626.03,
+       636.98,
+       643.85
+      ],
+      "chg": 1.08,
+      "note": "Rose on Friday as the tech-led rebound spread and Spain's inflation fell"
+     },
+     {
+      "name": "IBEX 35",
+      "sym": "%5EIBEX",
+      "value": "19,386.60",
+      "hist": [
+       18957.8008,
+       18807.1992,
+       19370.9004,
+       19486.0,
+       19369.5,
+       19742.5,
+       19936.4004,
+       20027.9004,
+       19965.5,
+       20020.0996,
+       19946.5996,
+       19625.3008,
+       19373.3008,
+       19186.1992,
+       18873.0996,
+       19181.0996,
+       19015.8008,
+       18635.8008,
+       19057.9004,
+       19386.5996
+      ],
+      "chg": 1.72,
+      "note": "Gained after Spain's flash inflation fell to 4.1% from 4.9%, easing pressure on the ECB"
+     },
+     {
+      "name": "DAX",
+      "sym": "%5EGDAXI",
+      "value": "25,441.24",
+      "hist": [
+       25981.0898,
+       25864.6191,
+       26437.6699,
+       26325.0098,
+       25820.3594,
+       26267.1895,
+       26347.4492,
+       26662.7695,
+       26771.8809,
+       26749.9492,
+       26598.6406,
+       26045.3691,
+       25736.2402,
+       25463.8105,
+       24802.7793,
+       25337.2695,
+       25017.8105,
+       24702.1309,
+       25215.5195,
+       25441.2402
+      ],
+      "chg": 0.9,
+      "note": "Rose with the tech rebound, though less than the 2% jump on Thursday"
+     },
+     {
+      "name": "Euro Stoxx 50",
+      "sym": "%5ESTOXX50E",
+      "value": "6,089.20",
+      "hist": [
+       6176.0601,
+       6144.5601,
+       6265.71,
+       6231.54,
+       6170.4902,
+       6290.4502,
+       6327.8701,
+       6393.3901,
+       6398.98,
+       6386.8599,
+       6348.3501,
+       6212.1099,
+       6154.3901,
+       6113.8599,
+       5941.9502,
+       6074.4702,
+       6003.7598,
+       5894.46,
+       6014.7402,
+       6089.2002
+      ],
+      "chg": 1.24,
+      "note": "Rose as fears about AI shares eased and inflation data in Spain and France came in low"
+     }
+    ]
+   },
+   {
+    "group": "Asia",
+    "items": [
+     {
+      "name": "Nikkei 225",
+      "sym": "%5EN225",
+      "value": "60,040.63",
+      "hist": [
+       63290.1094,
+       63081.8594,
+       62188.6289,
+       61077.8984,
+       57434.7695,
+       58775.5,
+       60459.5781,
+       61248.5898,
+       60819.3594,
+       61142.3516,
+       59662.0195,
+       58860.4297,
+       59024.2812,
+       59444.2109,
+       56436.6484,
+       58644.6289,
+       57011.6211,
+       57499.1602,
+       58711.1094,
+       60040.6289
+      ],
+      "chg": 2.26,
+      "note": "Passed 60,000 as AI-related shares kept rising after Friday's Wall Street rally"
+     },
+     {
+      "name": "Kospi",
+      "sym": "%5EKS11",
+      "value": "5,155.03",
+      "hist": [
+       5648.79,
+       5683.7998,
+       5383.7998,
+       5059.6899,
+       5018.8501,
+       5239.1299,
+       5375.3599,
+       5342.73,
+       5290.5298,
+       5100.5,
+       4968.48,
+       5067.4399,
+       5137.8901,
+       4869.96,
+       4708.54,
+       5006.0298,
+       4697.5098,
+       4711.21,
+       4915.6802,
+       5155.0298
+      ],
+      "chg": 4.87,
+      "note": "Jumped on hopes that Korea will expand its market stabilization fund, with chipmakers leading"
+     },
+     {
+      "name": "Hang Seng",
+      "sym": "%5EHSI",
+      "value": "22,694.77",
+      "hist": [
+       23393.3203,
+       23525.9707,
+       23919.5,
+       24796.9805,
+       24481.8594,
+       24448.9492,
+       24557.0391,
+       24315.9199,
+       24008.5508,
+       23637.5996,
+       23753.8398,
+       23508.1699,
+       23294.75,
+       22841.6191,
+       22410.8008,
+       22383.7402,
+       22219.6504,
+       21966.0098,
+       22226.8809,
+       22694.7695
+      ],
+      "chg": 2.11,
+      "note": "Rose with the wider Asian rebound on Friday; Monday's close is not in the data file"
+     }
+    ]
+   },
+   {
+    "group": "Rates & currencies",
+    "items": [
+     {
+      "name": "US 10-year yield",
+      "sym": "%5ETNX",
+      "value": "4.94%",
+      "hist": [
+       4.929,
+       4.894,
+       4.952,
+       4.894,
+       4.837,
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936
+      ],
+      "chgText": "+9bp",
+      "dir": 1,
+      "note": "Rose 9bp as stocks rallied and traders kept a December Fed hike almost fully priced"
+     },
+     {
+      "name": "EUR/USD",
+      "sym": "EURUSD%3DX",
+      "value": "1.0972",
+      "hist": [
+       1.1157,
+       1.1192,
+       1.1207,
+       1.1235,
+       1.1228,
+       1.1147,
+       1.1222,
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972
+      ],
+      "chg": 0.02,
+      "note": "Barely moved as the dollar edged up with US yields"
+     },
+     {
+      "name": "Dollar index",
+      "sym": "DX-Y.NYB",
+      "value": "104.01",
+      "hist": [
+       101.88,
+       101.75,
+       101.87,
+       101.51,
+       101.55,
+       102.3,
+       101.65,
+       102.23,
+       102.91,
+       103.17,
+       103.41,
+       103.55,
+       103.49,
+       103.86,
+       103.9,
+       103.81,
+       104.32,
+       103.81,
+       103.67,
+       104.01
+      ],
+      "chg": 0.33,
+      "note": "Edged up as US yields rose"
+     }
+    ]
+   },
+   {
+    "group": "Commodities & crypto",
+    "items": [
+     {
+      "name": "Brent crude",
+      "sym": "BZ%3DF",
+      "value": "$95.44",
+      "hist": [
+       117.64,
+       104.77,
+       103.6,
+       94.62,
+       98.29,
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44
+      ],
+      "chg": 0.88,
+      "note": "Rose slightly as tanker-attack claims near Hormuz kept supply risk in view; OPEC+ met on Sunday"
+     },
+     {
+      "name": "WTI crude",
+      "sym": "CL%3DF",
+      "value": "$83.08",
+      "hist": [
+       104.12,
+       96.46,
+       96.09,
+       88.12,
+       90.52,
+       90.83,
+       86.85,
+       86.04,
+       86.53,
+       88.74,
+       88.56,
+       85.72,
+       86.01,
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08
+      ],
+      "chg": -0.72,
+      "note": "Slipped even as Brent rose; no single trigger is confirmed"
+     },
+     {
+      "name": "Gold",
+      "sym": "GC%3DF",
+      "value": "$3,639.60",
+      "hist": [
+       3898.8999,
+       3969.6001,
+       3940.3999,
+       4073.0,
+       4113.5,
+       4074.8999,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.8999,
+       3685.5,
+       3515.3999,
+       3651.3999,
+       3561.8999,
+       3535.8,
+       3639.6001
+      ],
+      "chg": 2.94,
+      "note": "Rose despite higher US yields; no single trigger is confirmed"
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "value": "$59,321",
+      "hist": [
+       75223.1484,
+       73720.1172,
+       73964.4688,
+       71342.9688,
+       68249.2734,
+       64128.0508,
+       65305.0625,
+       64855.8438,
+       64893.9453,
+       62987.2656,
+       61901.8203,
+       58798.9805,
+       60094.0898,
+       61161.9102,
+       61210.9844,
+       59747.7656,
+       60378.1992,
+       60494.7109,
+       59866.3711,
+       59321.4219
+      ],
+      "chg": -0.91,
+      "note": "Slipped a little over the weekend; the latest close in the file is Saturday's"
+     }
+    ]
+   }
+  ],
+  "stories": [
+   {
+    "id": "best-week",
+    "kicker": "Markets",
+    "title": "S&P 500 posts its best week in 19 months",
+    "chain": [
+     "Wall Street reopened for a half-day session after Thanksgiving",
+     "Battered AI and chip shares rebounded, led by memory and storage names",
+     "The S&P 500 rose 1.60% to 7,297.49 and the Nasdaq 2.31%, with all 11 sectors up",
+     "The S&P gained 5.6% on the week, but analysts warn one strong week may not end the correction"
+    ],
+    "depth": {
+     "simple": "Last week started with a heavy sell-off in AI and chip shares. By Friday, many of those same shares had bounced back hard. Wall Street only traded for a few hours, but the S&P 500 still rose 1.6%. Over the whole week it gained 5.6%, its best week since April 2025. A big bounce after a big fall is normal, though. It does not prove the worst is over.",
+     "standard": "The S&P 500 closed at 7,297.49 (+1.60%), the Nasdaq Composite at 24,129.50 (+2.31%) and the Dow at 50,774.94 (+1.18%). Trading ended at 1 p.m. New York time (18:00 Dublin). Memory, storage and optical shares posted some of the biggest gains. For the week the S&P 500 rose 5.6%, its best since April 2025, according to Reuters. The 10-year US yield rose 9bp to 4.94%. Some analysts say the Nasdaq 100's brief 20% drop from its record means the correction may not be finished.",
+     "pro": "Much of the move is a short-covering and positioning reset in the most crowded AI and memory names after a violent drawdown, in a thin half-day session where futures lead price discovery. The rebound happened with the 10-year yield up 9bp and a December hike about 98% priced, so it is not a rates story. It is a positioning story. Professionals are watching breadth, whether the 10-year holds near 4.94% into Friday's jobs report, and whether the Nvidia SEC and export-control headlines this week reopen the sell-off."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Yahoo Finance: Stock Market Today, Nov. 27",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-27-215016732.html"
+     },
+     {
+      "l": "The Motley Fool: Stock Market Today, Nov. 27",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-s-and-p-500-posts-best-week-in-19-months-as-ai-stocks-rebound/"
+     },
+     {
+      "l": "24/7 Wall St: One day left for the S&P 500 in November",
+      "u": "https://247wallst.com/investing/2026/11/28/one-day-left-the-sp-500-needs-a-huge-monday-to-avoid-its-worst-november-since-2008/"
+     }
+    ]
+   },
+   {
+    "id": "asia-monday",
+    "kicker": "Asia",
+    "title": "Nikkei tops 60,000; Kospi jumps on fund hopes",
+    "chain": [
+     "Wall Street's Friday tech rally carried into Asia on Monday",
+     "South Korea's financial authorities were reported to be expanding a market stabilization fund",
+     "The fund is expected to buy mainly Samsung Electronics and SK hynix, the Kospi's biggest weights",
+     "The Kospi rose 4.87% to 5,155.03 and the Nikkei 225 rose 2.26% to 60,040.63"
+    ],
+    "depth": {
+     "simple": "Asian markets followed Wall Street higher on Monday. Japan's Nikkei index closed above 60,000 for the first time in this data. In South Korea, the Kospi rose almost 5%. Investors expect the government and big financial firms to enlarge a rescue fund that buys shares when markets fall. Because Samsung and SK hynix are such big parts of the index, that money would flow mostly into those two companies.",
+     "standard": "The Kospi closed at 5,155.03 (+4.87%) and the Nikkei 225 at 60,040.63 (+2.26%). Reports on Monday said Korean authorities and major financial institutions agreed to expand the stock market stabilization fund, currently about 10.8 trillion won (about $8 billion). The final size and activation had not been confirmed in the reports found. SK hynix was up about 6.5% and Samsung about 3% in morning trading. The Philadelphia Semiconductor Index rose about 4.7% on Friday.",
+     "pro": "A stabilization fund is a price-support backstop that buys index exposure, and with Samsung and SK hynix heavily weighted in the Kospi 200, buying concentrates in two memory names that are already the high-beta end of the AI trade. That can make the rebound partly mechanical and fragile if the fund's size disappoints. The Kospi has swung by 4% to 6% almost daily for two weeks, which also affects margin and leveraged-ETF flows. Watch whether Korean foreign investors keep selling into the rebound and whether the Bank of Korea's hiking cycle conflicts with the support."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "The Korea Times: Seoul stocks up over 3% Monday morning on hopes for market stabilization fund",
+      "u": "https://www.koreatimes.co.kr/economy/20261130/seoul-stocks-up-over-3-monday-morning-on-hopes-for-market-stabilization-fund"
+     },
+     {
+      "l": "Seoul Economic Daily: KOSPI eyes return to 5,000",
+      "u": "https://en.sedaily.com/market/2026/11/30/kospi-eyes-return-to-5000-as-samsung-sk-hynix-jump-in"
+     },
+     {
+      "l": "TokenPost: Asian stocks rise as Nikkei 225 tops 60,000",
+      "u": "https://www.tokenpost.com/news/investing/64806"
+     }
+    ]
+   },
+   {
+    "id": "spain-inflation",
+    "kicker": "ECB",
+    "title": "Spain's inflation falls; euro-area data due Tuesday",
+    "chain": [
+     "Spain's flash inflation fell to 4.1% in November from 4.9% in October",
+     "The drop came mainly from lower fuel prices, and core inflation fell to 2.6%",
+     "Euro-area flash inflation is due Tuesday, forecast at 3.9% from 4.0%",
+     "The result feeds the ECB's decision on 17 December"
+    ],
+    "depth": {
+     "simple": "Prices in Spain rose 4.1% in the year to November, down from 4.9% in October. Most of the drop came from cheaper fuel. A slower rise in prices is good news for households. Tomorrow the whole euro area publishes its own figure. The ECB, which sets interest rates for the euro area, will use these numbers to decide in mid-December whether to raise rates again.",
+     "standard": "Spain's flash CPI was 4.1%, down 0.8 points from October, and core fell 0.5 points to 2.6%. The INE said lower fuel prices drove the fall. Sources disagree on what economists expected. France's November inflation was reported at 3.2%. The euro-area flash estimate is due Tuesday 1 December; forecasts put headline at 3.9% (from 4.0%) and core at 2.6% (from 2.5%). The ECB meets on 17 December and a 25bp hike is widely expected. The IBEX 35 closed Friday at 19,386.60 (+1.72%).",
+     "pro": "The Spanish fall is largely energy base effects, so it says less about underlying pressure than the core drop to 2.6% does. Tuesday's euro-area print matters for the shape of the December decision more than the direction: a headline at 3.9% with core at 2.6% and edging up would keep a hike on the table while arguing against a sequence of hikes. Oil near $95 is the swing factor. Spanish variable-rate mortgages indexed to Euribor reprice with the ECB path, so a hawkish hold on guidance matters as much as the move itself."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Spain/EU: lower Spanish inflation eases pressure on the ECB, and Tuesday's euro-area figure shapes the 17 December decision on Euribor-linked loans"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Investing.com: Spain's inflation drops to 4.1% in November",
+      "u": "https://www.investing.com/news/economic-indicators/spains-inflation-drops-to-41-in-november-led-by-fuel-prices-93CH-5053119"
+     },
+     {
+      "l": "Admiral Markets: Spain inflation November 2026",
+      "u": "https://admiralmarkets.com/analytics/traders-blog/spain-inflation-november-2026"
+     },
+     {
+      "l": "CMC Markets: The Week Ahead, Eurozone CPI and US jobs report",
+      "u": "https://www.cmcmarkets.com/en-ie/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings"
+     }
+    ]
+   },
+   {
+    "id": "opec-deferral",
+    "kicker": "Geopolitics",
+    "title": "OPEC+ delays 2027 quotas as Hormuz risk lingers",
+    "chain": [
+     "OPEC+ met on Sunday to decide 2027 output quotas",
+     "It set no new quotas and pushed the formal decision to its June 2027 meeting, according to reports",
+     "Its core members warned that shipping and insurance costs are over a third of the oil's value",
+     "With output targets unchanged, Hormuz headlines drive Brent, which closed Friday at $95.44"
+    ],
+    "depth": {
+     "simple": "OPEC+ is a group of oil producers that agree how much oil to pump. On Sunday they were expected to set limits for 2027 but chose to wait. Meanwhile, ships near the Strait of Hormuz, a narrow route for about a fifth of the world's oil, still face attack claims and high insurance costs. So oil prices depend more on shipping news than on what the group decides.",
+     "standard": "Reports say OPEC+ ended its 29 November meeting without 2027 quotas and moved the formal decision to its June 2027 ministerial, with a capacity review extended into March. One report gives 6 June; that date is not confirmed against the official statement. Pre-meeting sources had said targets would stay unchanged through early 2027. Brent closed Friday at $95.44 (+0.88%) and WTI at $83.08 (-0.72%). Iran's claims that two tankers hit mines near Khasab last week remain unverified, though the UK maritime agency separately reported a tanker hit by a projectile there.",
+     "pro": "Deferral keeps the group's optionality while the market is tight on risk rather than barrels: the front of the curve and shipping and insurance costs, not quotas, carry the signal. Spare capacity sits in the Gulf, so it cannot offset a Hormuz disruption. Oil has barely reacted to repeated attacks, and some banks argue supply is still adequate, so the upside needs a verified flow loss. The second-order effect is on inflation: oil near $95 feeds euro-area and US headline inflation just as the Fed and ECB prepare to hike."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Spain/EU: Europe imports most of its energy, so oil near $95 keeps fuel and energy prices in focus for euro-area inflation"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Eurasia Review: OPEC Plus after November 29 meeting",
+      "u": "https://www.eurasiareview.com/30112026-opec-plus-after-november-29-meeting-beyond-extraction-targets-analysis/"
+     },
+     {
+      "l": "Traders Agency: OPEC+ defers 2027 oil quota decision to June",
+      "u": "https://tradersagency.com/blog/opec-defers-2027-oil-quota-decision-to-june-after-reports-signaled-unchanged-targets"
+     },
+     {
+      "l": "OilPrice.com: Oil prices hold near three-month lows despite Hormuz mine claims",
+      "u": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Near-Three-Month-Lows-Despite-Hormuz-Mine-Claims.html"
+     }
+    ]
+   },
+   {
+    "id": "anthropic-reclaims",
+    "kicker": "IPO",
+    "title": "Anthropic shares jump 11%, back above IPO price",
+    "chain": [
+     "ANT had closed below its $83 IPO price on 24 and 25 November",
+     "On Friday the AI rebound lifted it about 11% to $91.88, according to several outlets",
+     "That is about 10.7% above the IPO price but about 5.4% below the first-day close",
+     "Index inclusions and a first lockup step are the next events reported"
+    ],
+    "disclosure": "The 7am Brief is written by Claude, which is made by Anthropic. This brief takes no view on whether to buy Anthropic shares.",
+    "depth": {
+     "simple": "Anthropic's shares started trading last month at an offer price of $83. This week they dipped below that price. On Friday they rose about 11% to $91.88 as AI shares rebounded. That puts them back above the offer price, but still below where they closed on their first day. Prices of newly listed shares can swing a lot while buyers and sellers work out what the company is worth.",
+     "standard": "ANT closed at $91.88 on Friday, up about 10.98%, according to several secondary reports citing market data; the figure is not in the price file. That is about 10.7% above the $83 IPO price and about 5.4% below the first-day close. Volume was about 143 million shares. Earlier closes were reported near $81.91 on 24 November and $82.79 on 25 November. Estimates of its market value differ widely by source, from about $1.27 trillion to $1.7 trillion depending on the share count used.",
+     "pro": "The move tracked the broader AI and chip rebound, so it says more about sector beta than about company news. Newly listed shares face supply events: reports point to MSCI, Russell and Nasdaq-100 additions, which force passive buying, and a first lockup step that can add supply. Both can distort price independent of fundamentals. Market-value figures differ because fully diluted and outstanding share counts differ, so compare like with like. Professionals are watching volume, borrow cost for shorts and the lockup date."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Neoteo: Anthropic stock finishes its first week at $91.88",
+      "u": "https://www.neoteo.com/en/anthropic-stock-finishes-its-first-week-at-9188"
+     },
+     {
+      "l": "MLQ: Anthropic jumps 11% to $91.88",
+      "u": "https://mlq.ai/news/anthropic-jumps-11-to-9188-ending-first-full-week-above-83-ipo-price/"
+     },
+     {
+      "l": "CEO Economy: Anthropic climbs back above its $83 IPO price",
+      "u": "https://ceoeconomy.com/article/anthropic-shares-reclaim-ipo-price-index-inclusion-calendar"
+     }
+    ]
+   }
+  ],
+  "number": {
+   "value": "5.6%",
+   "label": "S&P 500 gain last week, its best since April 2025",
+   "context": "A rebound this large follows a very sharp fall, so it shows how stretched positions were as much as renewed confidence. Analysts warn one strong week does not end a correction."
+  },
+  "word": {
+   "term": "Stabilization fund",
+   "def": "A pool of money that a government and big financial firms use to buy shares when a stock market falls too fast. The aim is to calm panic selling, not to push prices up for good.",
+   "inToday": "Korea is expected to enlarge its fund, which helped the Kospi jump 4.87% on Monday."
+  },
+  "threads": [
+   {
+    "id": "ai-selloff",
+    "name": "AI sell-off",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "23 Nov",
+      "t": "S&P 500 +4.73%, Nasdaq +6.51%: best day since April 2025"
+     },
+     {
+      "d": "24 Nov",
+      "t": "S&P 500 -0.50%, Nasdaq -1.48%: Monday's rebound fades; Dell beats after the close"
+     },
+     {
+      "d": "25 Nov",
+      "t": "S&P 500 -0.25% after a 3.2% intraday drop; Nasdaq 100 touched 20% below its peak"
+     },
+     {
+      "d": "26 Nov",
+      "t": "Europe +2%, Kospi +4.16% on Friday as chip shares rebound; US shut Thursday"
+     },
+     {
+      "d": "27 Nov",
+      "t": "S&P 500 +1.60% to 7,297.49, Nasdaq +2.31%; S&P up 5.6% on the week, its best since April 2025",
+      "today": true
+     },
+     {
+      "d": "4 Dec",
+      "t": "US jobs report, 13:30 Dublin",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "nvidia-ceo",
+    "name": "Nvidia under pressure",
+    "status": "Building",
+    "events": [
+     {
+      "d": "20 Nov",
+      "t": "Nvidia -14% after Reuters says SEC staff examine its accounting; AMD -13%"
+     },
+     {
+      "d": "23 Nov",
+      "t": "Huang reinstated as CEO; Nvidia +31%; SEC accounting probe still open"
+     },
+     {
+      "d": "24 Nov",
+      "t": "Nvidia -6.6% and AMD -9% (resale filing) as the Huang rally cools"
+     },
+     {
+      "d": "25 Nov",
+      "t": "Nvidia -3.9% as the chip sell-off continues"
+     },
+     {
+      "d": "27 Nov",
+      "t": "Chip shares rebound as the Philadelphia semiconductor index rises about 4.7%; SEC accounting probe still open",
+      "today": true
+     },
+     {
+      "d": "3 Dec",
+      "t": "Huang Senate Banking hearing, 15:00 Dublin; closed-door House briefings reported from 1 Dec",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "fed-hikes",
+    "name": "Fed hiking again",
+    "status": "Building",
+    "events": [
+     {
+      "d": "23 Nov",
+      "t": "Williams: rates likely higher over time; December hike about 96-98% priced; 10-year yield 4.92%"
+     },
+     {
+      "d": "24 Nov",
+      "t": "Williams: inflation 'simply too high'; December hike about 95% priced; 10-year 4.90%"
+     },
+     {
+      "d": "25 Nov",
+      "t": "Core PCE 3.3% vs 3.2% expected; December hike about 94% priced; 10-year 4.85%"
+     },
+     {
+      "d": "26 Nov",
+      "t": "Hike odds about 93-98% for 9 Dec; ECB account backs its own December hike"
+     },
+     {
+      "d": "27 Nov",
+      "t": "10-year yield +9bp to 4.94%; December hike about 98% priced (CME FedWatch)",
+      "today": true
+     },
+     {
+      "d": "8-9 Dec",
+      "t": "Fed decision; jobs report 4 Dec first",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "hormuz",
+    "name": "Iran and the Strait of Hormuz",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "23 Nov",
+      "t": "Iran says three tankers hit mines; Trump gives talks more time; Brent -3.46% to $89.37"
+     },
+     {
+      "d": "24 Nov",
+      "t": "Iran says three more tankers hit mines; Treasury widens sanctions; Brent +2.27% to $91.40"
+     },
+     {
+      "d": "25 Nov",
+      "t": "Iran says two more tankers hit mines; Brent up Wednesday, -3.94% to $90.88 Thursday"
+     },
+     {
+      "d": "26 Nov",
+      "t": "Iran says two tankers hit mines near Khasab; Houthis claim Ras Tanura strike; Hormuz flows reported near 49% of normal"
+     },
+     {
+      "d": "29 Nov",
+      "t": "OPEC+ sets no 2027 quotas, defers to June 2027; Brent $95.44 on Friday; Iran mine claims unverified",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Verified flow data or US-Iran talks would move oil",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-ipo",
+    "name": "Anthropic IPO",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "23 Nov",
+      "t": "ANT slips about 1.4% while Nvidia soars"
+     },
+     {
+      "d": "24 Nov",
+      "t": "ANT closes down 6.5% at $81.91, below the $83 IPO price for the first time"
+     },
+     {
+      "d": "25 Nov",
+      "t": "AI shares sold again; Anthropic traded near $77.58 in premarket, below its $83 IPO price"
+     },
+     {
+      "d": "25 Nov",
+      "t": "ANT reported at about $82.79 at Wednesday's close, still below the $83 IPO price (one source; others differ)"
+     },
+     {
+      "d": "27 Nov",
+      "t": "ANT +11% to $91.88, back above the $83 IPO price (secondary reports)",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does ANT hold above $83? Index additions and lockup step reported",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "gold-slide",
+    "name": "Gold's slide",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "20 Nov",
+      "t": "Gold -4.62% to $3,515.40, a third straight fall, despite lower yields"
+     },
+     {
+      "d": "23 Nov",
+      "t": "Gold +3.87% to $3,651.40 after Friday's 14-month low"
+     },
+     {
+      "d": "24 Nov",
+      "t": "Gold -2.45% to $3,561.90, giving back Monday's bounce"
+     },
+     {
+      "d": "26 Nov",
+      "t": "Gold +1.81% to $3,599.80 after falling on rate-hike worries"
+     },
+     {
+      "d": "27 Nov",
+      "t": "Gold +2.94% to $3,639.60 even as the 10-year yield rose 9bp",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does gold hold above $3,500 as rate-hike bets stay high?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "asia-stress",
+    "name": "Asia market stress",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "24 Nov",
+      "t": "Tue 24 Nov: Kospi +6.19%, Nikkei +3.79% as Asia rebounds"
+     },
+     {
+      "d": "25 Nov",
+      "t": "Wed 25 Nov: Kospi -6.13%, Nikkei -2.6% as chip stocks are sold again"
+     },
+     {
+      "d": "26 Nov",
+      "t": "Bank of Korea hikes to 3.25%; Nikkei +0.75% and Kospi +0.28% after Wednesday's Kospi -6%"
+     },
+     {
+      "d": "27 Nov",
+      "t": "Kospi +4.16% and Nikkei +2.10% on Friday after Wednesday's Kospi -6%"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Kospi +4.87% to 5,155.03 on stabilization-fund hopes; Nikkei +2.26% above 60,000",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Watch whether Korean chip stocks hold their rebound",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tariffs",
+    "name": "US tariff proposal",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "USTR proposes Section 301 tariffs on 14 economies; rates reported up to 15% for the EU and 20% for China, unconfirmed"
+     },
+     {
+      "d": "Next",
+      "t": "Final rates and start date (reportedly January) still unconfirmed",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ecb-hike",
+    "name": "ECB tightening",
+    "status": "Building",
+    "events": [
+     {
+      "d": "29 Oct",
+      "t": "ECB holds the deposit rate at 2.50%; euro-area inflation 4%"
+     },
+     {
+      "d": "26 Nov",
+      "t": "Account of the October meeting: broad support for a hike, 'only a question of timing'"
+     },
+     {
+      "d": "27 Nov",
+      "t": "Spain flash inflation falls to 4.1% from 4.9%; core 2.6%",
+      "today": true
+     },
+     {
+      "d": "1 Dec",
+      "t": "Euro-area flash inflation for November",
+      "next": true
+     },
+     {
+      "d": "17 Dec",
+      "t": "ECB meeting: 25bp hike widely expected",
+      "next": true
+     }
+    ]
+   }
+  ],
+  "meter": {
+   "value": 55,
+   "label": "Rebound holds, doubts remain",
+   "summary": "The best week in 19 months and a rebound in Asia argue the panic has eased, but yields are rising, a Fed hike is almost certain and the key AI names are still under investigation.",
+   "deflating": [
+    "The Nasdaq 100 briefly fell 20% from its record last week, and some analysts say the correction may not be over",
+    "The 10-year US yield rose 9bp to 4.94% while a December Fed hike is about 98% priced",
+    "The SEC examination of Nvidia's accounting is still open, and Huang testifies on Thursday",
+    "Much of the rebound came from the most crowded memory and chip names, which fell hardest"
+   ],
+   "inflating": [
+    "The S&P 500 rose 5.6% last week, its best since April 2025, with all 11 sectors up on Friday",
+    "The Nikkei 225 passed 60,000 and the Kospi rose 4.87% on Monday",
+    "Anthropic shares reclaimed their $83 IPO price at $91.88, according to several reports"
+   ]
+  },
+  "calendar": [
+   {
+    "day": "Tue 1",
+    "date": "2026-12-01",
+    "items": [
+     {
+      "what": "Euro-area flash inflation for November",
+      "why": "Forecast at 3.9% from 4.0%; shapes the ECB's 17 December decision",
+      "time": "10:00 Dublin",
+      "link": "https://ec.europa.eu/eurostat/web/main/news/euro-indicators"
+     },
+     {
+      "what": "US ISM manufacturing survey",
+      "why": "Forecast at 54.8 from 55.5; shows whether factory activity is cooling",
+      "time": "15:00 Dublin",
+      "link": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
+     },
+     {
+      "what": "US JOLTS job openings for October",
+      "why": "Gauges labour demand ahead of Friday's jobs report",
+      "time": "15:00 Dublin",
+      "link": "https://www.bls.gov/jlt/"
+     },
+     {
+      "what": "Huang closed-door House briefings (reported)",
+      "why": "Congress asks about Nvidia's export-control compliance; sources differ on exact days"
+     }
+    ]
+   },
+   {
+    "day": "Thu 3",
+    "date": "2026-12-03",
+    "items": [
+     {
+      "what": "Huang testifies to the Senate Banking Committee",
+      "why": "Hearing on AI chip export controls; Huang is the only witness",
+      "time": "15:00 Dublin",
+      "link": "https://www.banking.senate.gov/hearings"
+     },
+     {
+      "what": "US ISM services survey",
+      "why": "Shows whether the larger services side of the US economy is still growing",
+      "time": "15:00 Dublin",
+      "link": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
+     }
+    ]
+   },
+   {
+    "day": "Fri 4",
+    "date": "2026-12-04",
+    "items": [
+     {
+      "what": "US November jobs report",
+      "why": "Forecast at 90K jobs and 4.1% unemployment; the last big data point before the Fed meets on 8-9 December",
+      "time": "13:30 Dublin",
+      "link": "https://www.bls.gov/schedule/news_release/empsit.htm"
+     }
+    ]
+   }
+  ],
+  "call": {
+   "id": "2026-11-30-sp-tue",
+   "question": "Will the S&P 500 close higher on Tuesday 1 Dec than Friday's 7,297.49?",
+   "options": [
+    "Higher on Tuesday",
+    "Lower or flat on Tuesday"
+   ],
+   "resolvesLabel": "Wednesday's brief"
+  },
+  "resolutions": [
+   {
+    "id": "2026-11-26-sp-fri",
+    "question": "Will the S&P 500 close higher on Friday 27 Nov than Wednesday's 7,182.78?",
+    "answer": "Higher on Friday",
+    "note": "The S&P 500 closed at 7,297.49 on Friday, up 1.60% in the half-day session."
+   },
+   {
+    "id": "2026-11-27-nikkei-mon",
+    "question": "Will the Nikkei 225 close higher on Monday 30 Nov than Friday's 58,707.25?",
+    "answer": "Higher on Monday",
+    "note": "The Nikkei 225 closed at 60,040.63 on Monday, up 2.26%."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The S&P 500 rose 5.6% last week even though the 10-year yield rose 9bp to 4.94% and a December Fed hike is about 98% priced. What best explains the rally?",
+    "o": [
+     "Rising yields signal the Fed will skip its December hike, which lifts shares",
+     "Higher yields make bonds less attractive, so money rotated from bonds into stocks",
+     "The hike was already priced in, so the move came from beaten-down AI and chip shares rebounding",
+     "Weak jobs data on Friday eased worries about further rate rises"
+    ],
+    "a": 2,
+    "why": "With the hike nearly fully priced, rates were not the new information; the rally was a rebound in the most-sold AI and chip names. A rising yield does not signal a skipped hike, and the jobs report is not due until 4 December."
+   },
+   {
+    "q": "OPEC+ set no 2027 quotas on Sunday. What does that most directly imply for oil this week?",
+    "o": [
+     "Output targets stay as they are, so Hormuz shipping headlines, not OPEC+ policy, are the main driver of Brent",
+     "Output will rise in January, adding supply that offsets Hormuz risks",
+     "A 2027 production cut is now agreed, which tightens supply",
+     "Spare Gulf capacity can replace any oil blocked at Hormuz, so risk is limited"
+    ],
+    "a": 0,
+    "why": "No decision means existing targets stand, so the swing factor is shipping risk. Spare capacity is mostly in the Gulf and cannot bypass a Hormuz disruption, which is why the last option is tempting but wrong."
+   },
+   {
+    "q": "Anthropic's shares rose about 11% on Friday to $91.88, against an $83 IPO price. Which statement is correct?",
+    "o": [
+     "The shares are now above both the IPO price and their first-day close",
+     "The shares are about 10.7% above the IPO price but still below the first-day close",
+     "The shares are still below the IPO price despite the rise",
+     "The shares are about 11% above the IPO price, because the one-day jump equals the gain since the IPO"
+    ],
+    "a": 1,
+    "why": "The 11% was a one-day move from about $82.79. Measured from $83, the gain is about 10.7%, and the first-day close was higher still, about 5.4% above Friday's close. The last option confuses a daily move with a gain since the IPO."
+   }
+  ],
+  "coffee": "Last week's rebound was big, but with a Fed hike about 98% priced and the ECB likely to follow, markets are betting that inflation is cooling faster than central banks fear.",
+  "sources": [
+   {
+    "l": "Yahoo Finance: Stock Market Today, Nov. 27",
+    "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-nov-27-215016732.html"
+   },
+   {
+    "l": "The Korea Times: Seoul stocks up on stabilization fund hopes",
+    "u": "https://www.koreatimes.co.kr/economy/20261130/seoul-stocks-up-over-3-monday-morning-on-hopes-for-market-stabilization-fund"
+   },
+   {
+    "l": "Investing.com: Spain's inflation drops to 4.1% in November",
+    "u": "https://www.investing.com/news/economic-indicators/spains-inflation-drops-to-41-in-november-led-by-fuel-prices-93CH-5053119"
+   },
+   {
+    "l": "Eurasia Review: OPEC Plus after November 29 meeting",
+    "u": "https://www.eurasiareview.com/30112026-opec-plus-after-november-29-meeting-beyond-extraction-targets-analysis/"
+   },
+   {
+    "l": "CMC Markets: The Week Ahead",
+    "u": "https://www.cmcmarkets.com/en-ie/news-and-analysis/the-week-ahead-eurozone-cpi-us-jobs-report-salesforce-earnings"
+   }
+  ]
+ },
+ {
   "date": "2026-11-27",
   "dateLabel": "Friday 27 November 2026",
   "readMins": 6,
