@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T16:50:35Z",
+ "generatedAt": "2026-11-30T17:26:59Z",
  "assets": [
   {
    "group": "United States",
@@ -98,8 +98,8 @@
    "group": "Europe",
    "name": "Stoxx Europe 600",
    "sym": "%5ESTOXX",
-   "value": "643.91",
-   "close": 643.91,
+   "value": "643.92",
+   "close": 643.92,
    "closeDate": "2026-11-30",
    "hist": [
     645.66,
@@ -121,7 +121,7 @@
     626.03,
     636.98,
     643.85,
-    643.91
+    643.92
    ],
    "chg": 0.01
   },
