@@ -1,5 +1,1158 @@
 [
  {
+  "date": "2026-12-02",
+  "dateLabel": "Wednesday 2 December 2026",
+  "readMins": 6,
+  "asOf": "US & Europe: Tuesday 1 Dec close · Asia: Nikkei and Kospi Wednesday 2 Dec close, Hang Seng Tuesday 1 Dec close · Bitcoin: Monday 30 Nov",
+  "sixty": [
+   "Wall Street rose for a third day, lifting the S&P 500 0.81% to 7,404.20, even though the US 10-year yield jumped 13bp to 5.05% on expectations of a Fed hike on 9 December.",
+   "Euro-area inflation slowed to 3.7%, below forecasts, with core at 2.4%, yet an ECB hike on 17 December is still expected, and the euro fell 0.46% to 1.0883.",
+   "Oil jumped almost 5% on Iran tanker attacks near Hormuz, Nvidia rose about 2.7% after Huang's closed-door House testimony, and the next tests are Huang's Senate hearing on Thursday and the US jobs report on Friday."
+  ],
+  "markets": [
+   {
+    "group": "United States",
+    "items": [
+     {
+      "name": "S&P 500",
+      "sym": "%5EGSPC",
+      "value": "7,404.20",
+      "hist": [
+       7568.9199,
+       7688.6201,
+       7353.73,
+       7376.8599,
+       7549.9399,
+       7520.9302,
+       7619.3799,
+       7592.3999,
+       7561.6699,
+       7416.5898,
+       7340.5298,
+       7323.6299,
+       7175.8301,
+       6910.3901,
+       7237.1699,
+       7201.0898,
+       7182.7798,
+       7297.4902,
+       7344.73,
+       7404.2002
+      ],
+      "chg": 0.81,
+      "note": "Rose for a third straight day as AI and tech shares kept recovering, even with bond yields above 5%"
+     },
+     {
+      "name": "Nasdaq Composite",
+      "sym": "%5EIXIC",
+      "value": "24,800.05",
+      "hist": [
+       25372.0098,
+       25736.5098,
+       24315.0,
+       24579.4297,
+       25253.1406,
+       25065.8691,
+       25466.1895,
+       25366.0898,
+       25136.2695,
+       24509.7598,
+       24328.3809,
+       24429.8809,
+       23879.1992,
+       22617.7305,
+       24089.5605,
+       23733.5391,
+       23585.8008,
+       24129.5,
+       24479.2109,
+       24800.0508
+      ],
+      "chg": 1.31,
+      "note": "Led the gains as AI shares revived, with Nvidia up about 2.7% on Huang's House testimony"
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "%5EDJI",
+      "value": "50,935.33",
+      "hist": [
+       51786.7188,
+       53356.1211,
+       51523.0586,
+       51285.7305,
+       52389.75,
+       52231.8906,
+       52486.4883,
+       52297.0898,
+       52347.5508,
+       51608.1719,
+       50759.4219,
+       50198.1719,
+       49097.0586,
+       48147.3281,
+       49595.3086,
+       50018.6992,
+       50182.9492,
+       50774.9414,
+       50823.7305,
+       50935.3281
+      ],
+      "chg": 0.22,
+      "note": "Rose less than the Nasdaq because the rally was again tilted towards tech"
+     }
+    ]
+   },
+   {
+    "group": "Europe",
+    "items": [
+     {
+      "name": "Stoxx Europe 600",
+      "sym": "%5ESTOXX",
+      "value": "648.76",
+      "hist": [
+       657.4,
+       654.87,
+       648.33,
+       656.52,
+       658.32,
+       663.05,
+       664.01,
+       664.14,
+       662.31,
+       650.72,
+       644.05,
+       638.41,
+       625.65,
+       636.97,
+       632.74,
+       626.03,
+       636.98,
+       643.85,
+       643.92,
+       648.76
+      ],
+      "chg": 0.75,
+      "note": "Rose as Europe followed Wall Street's rebound and euro-area inflation came in below forecasts"
+     },
+     {
+      "name": "IBEX 35",
+      "sym": "%5EIBEX",
+      "value": "19,469.30",
+      "hist": [
+       19370.9004,
+       19486.0,
+       19369.5,
+       19742.5,
+       19936.4004,
+       20027.9004,
+       19965.5,
+       20020.0996,
+       19946.5996,
+       19625.3008,
+       19373.3008,
+       19186.1992,
+       18873.0996,
+       19181.0996,
+       19015.8008,
+       18635.8008,
+       19057.9004,
+       19386.5996,
+       19394.0996,
+       19469.3008
+      ],
+      "chg": 0.39,
+      "note": "Rose with the rest of Europe; Spain's PP-Vox government talks have not yet moved the market"
+     },
+     {
+      "name": "DAX",
+      "sym": "%5EGDAXI",
+      "value": "25,558.80",
+      "hist": [
+       26437.6699,
+       26325.0098,
+       25820.3594,
+       26267.1895,
+       26347.4492,
+       26662.7695,
+       26771.8809,
+       26749.9492,
+       26598.6406,
+       26045.3691,
+       25736.2402,
+       25463.8105,
+       24802.7793,
+       25337.2695,
+       25017.8105,
+       24702.1309,
+       25215.5195,
+       25441.2402,
+       25373.6797,
+       25558.8008
+      ],
+      "chg": 0.73,
+      "note": "Recovered Monday's small drop in the wider European rally"
+     },
+     {
+      "name": "Euro Stoxx 50",
+      "sym": "%5ESTOXX50E",
+      "value": "6,137.36",
+      "hist": [
+       6265.71,
+       6231.54,
+       6170.4902,
+       6290.4502,
+       6327.8701,
+       6393.3901,
+       6398.98,
+       6386.8599,
+       6348.3501,
+       6212.1099,
+       6154.3901,
+       6113.8599,
+       5941.9502,
+       6074.4702,
+       6003.7598,
+       5894.46,
+       6014.7402,
+       6089.2002,
+       6092.0898,
+       6137.3599
+      ],
+      "chg": 0.74,
+      "note": "Rose with Europe's blue chips as softer euro-area inflation eased worries about ECB tightening"
+     }
+    ]
+   },
+   {
+    "group": "Asia",
+    "items": [
+     {
+      "name": "Nikkei 225",
+      "sym": "%5EN225",
+      "value": "60,631.01",
+      "hist": [
+       62188.6289,
+       61077.8984,
+       57434.7695,
+       58775.5,
+       60459.5781,
+       61248.5898,
+       60819.3594,
+       61142.3516,
+       59662.0195,
+       58860.4297,
+       59024.2812,
+       59444.2109,
+       56436.6484,
+       58644.6289,
+       57011.6211,
+       57499.1602,
+       58711.1094,
+       60070.75,
+       60355.8516,
+       60631.0117
+      ],
+      "chg": 0.46,
+      "note": "Rose again on Wednesday, holding above 60,000 after Wall Street's third gain in a row"
+     },
+     {
+      "name": "Kospi",
+      "sym": "%5EKS11",
+      "value": "5,331.10",
+      "hist": [
+       5383.7998,
+       5059.6899,
+       5018.8501,
+       5239.1299,
+       5375.3599,
+       5342.73,
+       5290.5298,
+       5100.5,
+       4968.48,
+       5067.4399,
+       5137.8901,
+       4869.96,
+       4708.54,
+       5006.0298,
+       4697.5098,
+       4711.21,
+       4915.6802,
+       5221.1699,
+       5284.5801,
+       5331.1001
+      ],
+      "chg": 0.88,
+      "note": "Rose on Wednesday as chip shares kept their rebound"
+     },
+     {
+      "name": "Hang Seng",
+      "sym": "%5EHSI",
+      "value": "22,800.89",
+      "hist": [
+       23919.5,
+       24796.9805,
+       24481.8594,
+       24448.9492,
+       24557.0391,
+       24315.9199,
+       24008.5508,
+       23637.5996,
+       23753.8398,
+       23508.1699,
+       23294.75,
+       22841.6191,
+       22410.8008,
+       22383.7402,
+       22219.6504,
+       21966.0098,
+       22226.8809,
+       22694.7695,
+       22902.4297,
+       22800.8906
+      ],
+      "chg": -0.44,
+      "note": "Fell on Tuesday; Wednesday's close is not in the data file"
+     }
+    ]
+   },
+   {
+    "group": "Rates & currencies",
+    "items": [
+     {
+      "name": "US 10-year yield",
+      "sym": "%5ETNX",
+      "value": "5.05%",
+      "hist": [
+       4.952,
+       4.894,
+       4.837,
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054
+      ],
+      "chgText": "+13bp",
+      "dir": 1,
+      "note": "Jumped 13bp above 5% as traders expect a Fed hike on 9 December and oil rose"
+     },
+     {
+      "name": "EUR/USD",
+      "sym": "EURUSD%3DX",
+      "value": "1.0883",
+      "hist": [
+       1.1207,
+       1.1235,
+       1.1228,
+       1.1147,
+       1.1222,
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883
+      ],
+      "chg": -0.46,
+      "note": "Fell as US yields rose and euro-area inflation came in below forecasts, which weighs on ECB hike hopes"
+     },
+     {
+      "name": "Dollar index",
+      "sym": "DX-Y.NYB",
+      "value": "104.72",
+      "hist": [
+       101.87,
+       101.51,
+       101.55,
+       102.3,
+       101.65,
+       102.23,
+       102.91,
+       103.17,
+       103.41,
+       103.55,
+       103.49,
+       103.86,
+       103.9,
+       103.81,
+       104.32,
+       103.81,
+       103.67,
+       104.01,
+       104.39,
+       104.72
+      ],
+      "chg": 0.32,
+      "note": "Rose as higher US yields made dollar assets more attractive"
+     }
+    ]
+   },
+   {
+    "group": "Commodities & crypto",
+    "items": [
+     {
+      "name": "Brent crude",
+      "sym": "BZ%3DF",
+      "value": "$94.79",
+      "hist": [
+       103.6,
+       94.62,
+       98.29,
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79
+      ],
+      "chg": -0.91,
+      "note": "The table's -0.91% compares with the expired January contract's $95.66; against February's $90.44 settlement Brent rose about 4.8% on Hormuz tanker attacks"
+     },
+     {
+      "name": "WTI crude",
+      "sym": "CL%3DF",
+      "value": "$86.41",
+      "hist": [
+       96.09,
+       88.12,
+       90.52,
+       90.83,
+       86.85,
+       86.04,
+       86.53,
+       88.74,
+       88.56,
+       85.72,
+       86.01,
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41
+      ],
+      "chg": 4.87,
+      "note": "Jumped almost 5% on tanker attacks and Iran threats around the Strait of Hormuz"
+     },
+     {
+      "name": "Gold",
+      "sym": "GC%3DF",
+      "value": "$3,627.70",
+      "hist": [
+       3940.3999,
+       4073.0,
+       4113.5,
+       4074.8999,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.8999,
+       3685.5,
+       3515.3999,
+       3651.3999,
+       3561.8999,
+       3535.8,
+       3639.6001,
+       3665.8,
+       3627.7
+      ],
+      "chg": -1.04,
+      "note": "Fell as the 10-year yield rose above 5%, because gold pays no interest and bonds became more attractive"
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "value": "$59,536",
+      "hist": [
+       73964.4688,
+       71342.9688,
+       68249.2734,
+       64128.0508,
+       65305.0625,
+       64855.8438,
+       64893.9453,
+       62987.2656,
+       61901.8203,
+       58798.9805,
+       60094.0898,
+       61161.9102,
+       61210.9844,
+       59747.7656,
+       60378.1992,
+       60494.7109,
+       59866.3711,
+       59321.4219,
+       59959.4844,
+       59535.6602
+      ],
+      "chg": -0.71,
+      "note": "Slipped 0.71% on Monday (Tuesday's close is not in the data file) as the risk rally did not reach crypto"
+     }
+    ]
+   }
+  ],
+  "stories": [
+   {
+    "id": "yield-5",
+    "kicker": "Markets",
+    "title": "Stocks rise for a third day even as the 10-year yield tops 5%",
+    "chain": [
+     "Traders expect the Fed to raise rates again on 9 December",
+     "The 10-year Treasury yield jumped 13bp to 5.05%",
+     "Even so, AI and tech shares kept recovering, so the S&P 500 rose 0.81% to 7,404.20",
+     "The Nasdaq rose 1.31% to 24,800.05, and Friday's jobs report is the next test"
+    ],
+    "depth": {
+     "simple": "A bond's yield is the return buyers get for lending to the US government. On Tuesday the 10-year yield rose to 5.05%, because traders expect the Federal Reserve to raise interest rates again next week. Higher yields usually make shares less attractive, since safe bonds pay more. Yet shares rose for a third day in a row, led by tech. The S&P 500 gained 0.81% and the Nasdaq 1.31%.",
+     "standard": "The S&P 500 closed at 7,404.20 (+0.81%), the Nasdaq Composite at 24,800.05 (+1.31%) and the Dow at 50,935.33 (+0.22%). The 10-year yield rose 13bp to 5.05%, and reports tie the bond sell-off to expectations of a Fed hike next week and to higher oil. Tech and AI shares carried the rally, and Nvidia rose about 2.7%. The dollar index rose 0.32% to 104.72 and gold fell 1.04% to $3,627.70. Friday's US jobs report is the last big data point before the Fed meets on 8-9 December.",
+     "pro": "Equities rallied through a 13bp rise in the 10-year yield, which means the market is pricing earnings and AI positioning rather than the discount rate for now. That is fragile: a yield above 5% raises the bar for long-duration growth stocks, and a hot jobs number could push Fed hike odds and the term premium higher together. The breadth is still narrow (the Dow lagged the Nasdaq by more than a point). Professionals are watching whether real yields keep rising, whether the dollar firms further, and whether oil adds to inflation expectations ahead of the 9 December decision."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Benzinga: The 10-Year Treasury Is Back Above 5%. Stocks Rallied Anyway",
+      "u": "https://benzinga.com/markets/bonds/26/12/63774130/10-year-treasury-yield-breaks-5-percent-again-stocks-rally-growth"
+     },
+     {
+      "l": "The Private Banker: Stocks extend rebound as the 10-year yield climbs back above 5%",
+      "u": "https://leprivatebanker.com/2026/12/01/stocks-extend-rebound-as-ai-shares-revive-while-10-year-yield-climbs-back-above-5-and-oil-jumps-about-5/"
+     },
+     {
+      "l": "Rio Times: US stocks rally 0.81% as bond yields top 5%",
+      "u": "https://www.riotimesonline.com/global-economy-briefing-december-2-2026/"
+     }
+    ]
+   },
+   {
+    "id": "eu-inflation",
+    "kicker": "ECB",
+    "title": "Euro-area inflation falls to 3.7%, below forecasts",
+    "chain": [
+     "Energy prices fell back from their peak",
+     "Euro-area inflation eased to 3.7% from 4.0%, below the 3.8-3.9% economists expected",
+     "Core inflation slowed to 2.4% from 2.6%, but is still above the ECB's 2% target",
+     "A hike on 17 December is still expected, and EUR/USD fell 0.46% to 1.0883"
+    ],
+    "depth": {
+     "simple": "Inflation measures how fast prices rise. In the 20 countries that use the euro it slowed to 3.7% in November, from 4.0% in October, and that was lower than economists had forecast. Energy was the main reason. Core inflation, which leaves out energy and food, also slowed, to 2.4%. This is good news, but 3.7% is still well above the ECB's 2% goal, so the bank is still expected to raise interest rates on 17 December.",
+     "standard": "Eurostat's flash estimate shows headline inflation at 3.7% (October 4.0%; forecasts 3.8-3.9%). Energy inflation fell to 18.1% from 21.0%, services eased to 3.1% from 3.3%, and food rose to 1.7% from 1.5%. Core inflation fell to 2.4% from 2.6%, below the 2.6% expected. Markets still price a quarter-point ECB hike on 17 December, at about 98% as of Monday, according to Reuters. EUR/USD fell 0.46% to 1.0883, held down by higher US yields as well.",
+     "pro": "The surprise was in core and services, not only energy, which is what the ECB cares about most. It raises the chance of a one-and-done hike rather than a sequence, although with headline inflation still 1.7 points above target and an oil rebound under way, the Governing Council has little room to sound relaxed. The euro's drop shows the rate gap with the US matters more than the soft data: US 10-year yields at 5.05% are pulling in the other direction. Professionals are watching the ECB's new staff projections on 17 December, wage data and whether the energy base effect reverses if Brent keeps rising."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "ECB / euro"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Eurostat: Euro area annual inflation down to 3.7%",
+      "u": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+     },
+     {
+      "l": "Morningstar: Eurozone inflation slows more than expected; ECB rate hike remains on track",
+      "u": "https://global.morningstar.com/en-nd/economy/eurozone-inflation-slows-more-than-expected-ecb-rate-hike-remains-track"
+     },
+     {
+      "l": "PrimeXBT: Eurozone inflation eases to 3.7%",
+      "u": "https://primexbt.com/market-research/eurozone-inflation-eases-to-37-what-it-means-for-the-ecb-the-euro-and-todays-us-data/"
+     }
+    ]
+   },
+   {
+    "id": "nvidia-huang",
+    "kicker": "Nvidia",
+    "title": "Huang testifies behind closed doors as Trump floats a government stake",
+    "chain": [
+     "Huang testified for over eight hours to two House committees",
+     "He said he never knowingly compromised US security; lawmakers said it raised more questions",
+     "Separately, Trump has raised the idea of a US government stake in Nvidia",
+     "Nvidia shares still rose about 2.7%, and the public Senate hearing is Thursday"
+    ],
+    "depth": {
+     "simple": "Nvidia makes the chips that power most AI. Its boss, Jensen Huang, spent more than eight hours on Tuesday answering questions from US lawmakers about whether the company's sales of chips to China put national security at risk. He said he never knowingly did that. Some lawmakers were not convinced. Reports also say President Trump has raised the idea of the US government owning a stake in Nvidia. Investors shrugged this off for now: the shares rose about 2.7%.",
+     "standard": "Huang appeared before two House committees in closed sessions on Tuesday, according to Yahoo Finance, NBC and NPR. He said he never knowingly compromised US security. A lawmaker said he also revealed that the administration had asked Nvidia for a donation to the White House ballroom before approving a China chip sale, which is the lawmaker's account, not a confirmed fact. Semafor reports that Trump is serious about a government stake but has not raised it with the company. Nvidia's top lawyer testifies on Wednesday and Huang gives public testimony to the Senate Banking Committee on Thursday, mainly on export controls. Nvidia is still down more than 30% over the past month, and an SEC accounting examination is open.",
+     "pro": "Two risks overlap: export-control scrutiny that could constrain China revenue, and a possible state equity stake that would turn a policy risk into an ownership question (governance, dilution, pricing power over customers). The market's reaction suggests investors see a stake as support rather than a threat, but nothing has been proposed to the company. Professionals are watching Thursday's public hearing for any commitments on compliance, the SEC accounting examination, the new compliance chief's remit, and read-across to AMD and the Korean and Taiwanese chip supply chain."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "NPR: Lawmakers describe 'willful blindness' by Nvidia's Huang",
+      "u": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+     },
+     {
+      "l": "Semafor: Trump serious about Nvidia stake as White House monitors Huang",
+      "u": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang"
+     },
+     {
+      "l": "NBC News: Nvidia CEO Jensen Huang begins a week of congressional testimony",
+      "u": "https://www.nbcnews.com/business/corporations/nvidia-jensen-huang-congressional-testimony-rcna612061"
+     }
+    ]
+   },
+   {
+    "id": "oil-jump",
+    "kicker": "Geopolitics",
+    "title": "Oil jumps almost 5% on Iran tanker attacks",
+    "chain": [
+     "Iran's Revolutionary Guards reported tankers hitting mines in the Strait of Hormuz",
+     "Iran threatened to respond to a US naval blockade",
+     "WTI rose 4.87% to $86.41 and Brent to $94.79",
+     "Higher oil adds to inflation worries just before the Fed and the ECB meet"
+    ],
+    "depth": {
+     "simple": "The Strait of Hormuz is a narrow sea route that carries a large share of the world's oil. On Tuesday Iran reported more tankers hitting mines there and threatened to respond to a US naval blockade. Traders feared less oil would reach buyers, so prices jumped: US oil (WTI) rose 4.87% to $86.41 and Brent, the global benchmark, closed at $94.79. The Brent figure looks like a small fall in the data table, but that is a technical quirk explained below.",
+     "standard": "WTI settled at $86.41 (+4.87%). Brent's table change of -0.91% compares $94.79 with the expired January contract's $95.66. Against the February contract's $90.44 settlement on Monday, Brent rose about 4.8%. Reports cited Iranian claims of mined tankers, Iran's parliament speaker saying no country should export oil if Iran cannot, and a report that Israel was planning to strike Iran this week; these claims are not independently verified. Offsetting factors were an IEA forecast of an oversupplied market this quarter and reports that Saudi Arabia may cut its export prices. Higher fuel costs matter for euro-area inflation before the ECB meets on 17 December.",
+     "pro": "The contract roll hides the real move: the front month changed from January to February, so a naive daily change is misleading, and the roughly 4.8% February gain is the real signal. The rally took oil back towards the war-premium levels of last week, while the IEA's surplus view limits how far it can run without verified supply loss. Second-order effects: energy feeds back into the euro-area inflation print (energy inflation was still 18.1% in November), raises the risk of central banks hiking more, and supports the dollar. Professionals are watching verified Hormuz flow data, insurance rates, the US-Iran talks track and the Brent time spreads."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Energy / ECB"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Oilprice.com: Oil prices climb as Iran intensifies attacks on tankers",
+      "u": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html"
+     },
+     {
+      "l": "NewsBytes: Oil surges over 4% to Brent $94.28 and US $86.04",
+      "u": "https://www.newsbytesapp.com/news/business/oil-surges-over-4-to-brent-9428-and-us-8604/tldr"
+     },
+     {
+      "l": "FinScans: Brent hits $91.91 as Iran tanker attacks fuel supply disruption fears",
+      "u": "https://finscans.com/news/2026/12/01/brent-hits-9191-as-iran-tanker-attacks-fuel-supply"
+     }
+    ]
+   },
+   {
+    "id": "anthropic-tue",
+    "kicker": "IPO",
+    "title": "Anthropic shares swing after Monday's jump; reports differ",
+    "chain": [
+     "ANT closed Monday at $106.45 after a 16% jump",
+     "On Tuesday one report said it hit an intraday high of $112.34",
+     "Another said it fell about 3%, giving back part of Monday's gain",
+     "The Tuesday close is not confirmed, which shows how volatile new listings can be"
+    ],
+    "disclosure": "The 7am Brief is written by Claude, which is made by Anthropic. This brief takes no view on whether to buy Anthropic shares.",
+    "depth": {
+     "simple": "Anthropic's shares started trading at $83. After rising about 16% on Monday to $106.45, they moved a lot again on Tuesday, but the reports disagree. CNBC said they rose more than 5% to a new high of $112.34 during the day. Another report said they fell about 3%. Newly listed shares often swing like this, so do not read too much into one day.",
+     "standard": "ANT closed Monday at $106.45, about 28% above its $83 IPO price (secondary reports). On Tuesday CNBC reported a fresh intraday high of $112.34, up more than 5%, while AlphaCheck reported a fall of about 3%, and premarket the stock was reported 2% lower at $103.47. The sources were probably captured at different times of day. The closing price is not confirmed and is not in the price file.",
+     "pro": "A range of roughly $103 to $112 in one session, on top of Monday's 16% gain, is typical of a young listing where supply is thin and the price is set by sector sentiment more than by cash flow. The AI group moved together on Tuesday, so ANT's beta to Nvidia and the Nasdaq is the main driver. Professionals watch whether it holds above the first-day range, index-inclusion flows and the first lock-up step. Because the sources conflict, treat all levels as approximate."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "CNBC: Stock market news for Dec. 1, 2026",
+      "u": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+     },
+     {
+      "l": "Yahoo Finance: Nvidia stock leads tech sector higher as Congress questions Jensen Huang",
+      "u": "https://finance.yahoo.com/markets/article/tech-stocks-rise-as-congress-questions-nvidia-ceo-jensen-huang-alphacheck-144840341.html"
+     },
+     {
+      "l": "Yahoo Finance: Anthropic stock holds gains after stunning rally",
+      "u": "https://finance.yahoo.com/markets/stocks/article/anthropic-stock-holds-gains-after-stunning-rally-095433893.html"
+     }
+    ]
+   }
+  ],
+  "number": {
+   "value": "5.05%",
+   "label": "US 10-year Treasury yield after a 13bp jump",
+   "context": "A yield above 5% means the government pays more to borrow, and safe bonds compete harder with shares. Stocks rose anyway on Tuesday, but gold fell 1.04% and the dollar index rose 0.32%."
+  },
+  "word": {
+   "term": "Core inflation",
+   "def": "Inflation without the most volatile prices, usually energy and food. Central banks watch it because it shows whether price rises are spreading through the economy.",
+   "inToday": "Euro-area core inflation slowed to 2.4% from 2.6%, while headline inflation fell to 3.7%."
+  },
+  "threads": [
+   {
+    "id": "ai-selloff",
+    "name": "AI sell-off",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "26 Nov",
+      "t": "Europe +2%, Kospi +4.16% on Friday as chip shares rebound; US shut Thursday"
+     },
+     {
+      "d": "27 Nov",
+      "t": "S&P 500 +1.60% to 7,297.49, Nasdaq +2.31%; S&P up 5.6% on the week, its best since April 2025"
+     },
+     {
+      "d": "30 Nov",
+      "t": "S&P 500 +0.65%, Nasdaq +1.45%, but worst November since 2008"
+     },
+     {
+      "d": "1 Dec",
+      "t": "S&P 500 +0.81% to 7,404.20 and Nasdaq +1.31%, a third straight gain, despite the 10-year yield at 5.05%"
+     },
+     {
+      "d": "1 Dec",
+      "t": "S&P 500 +0.81% to 7,404.20 and Nasdaq +1.31%, a third straight gain, despite the 10-year yield at 5.05%",
+      "today": true
+     },
+     {
+      "d": "4 Dec",
+      "t": "US jobs report, 13:30 Dublin",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "nvidia-ceo",
+    "name": "Nvidia under pressure",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "Nvidia -3.9% as the chip sell-off continues"
+     },
+     {
+      "d": "27 Nov",
+      "t": "Chip shares rebound as the Philadelphia semiconductor index rises about 4.7%; SEC accounting probe still open"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Nvidia +1.4%, still down 30%+ in a month; new compliance chief reports to Huang; SEC probe open"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Huang testifies 8+ hours to House committees; Trump floats a government stake; Nvidia +2.7%"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Huang testifies 8+ hours to House committees; Trump floats a government stake; Nvidia +2.7%",
+      "today": true
+     },
+     {
+      "d": "3 Dec",
+      "t": "Huang Senate Banking hearing, 15:00 Dublin",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "fed-hikes",
+    "name": "Fed hiking again",
+    "status": "Building",
+    "events": [
+     {
+      "d": "26 Nov",
+      "t": "Hike odds about 93-98% for 9 Dec; ECB account backs its own December hike"
+     },
+     {
+      "d": "27 Nov",
+      "t": "10-year yield +9bp to 4.94%; December hike about 98% priced (CME FedWatch)"
+     },
+     {
+      "d": "30 Nov",
+      "t": "10-year yield -1bp to 4.92%; dollar index +0.37%; December hike about 98% priced"
+     },
+     {
+      "d": "1 Dec",
+      "t": "10-year yield +13bp to 5.05% on hike expectations; dollar index +0.32%"
+     },
+     {
+      "d": "1 Dec",
+      "t": "10-year yield +13bp to 5.05% on hike expectations; dollar index +0.32%",
+      "today": true
+     },
+     {
+      "d": "9 Dec",
+      "t": "Fed decision; jobs report 4 Dec first",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "hormuz",
+    "name": "Iran and the Strait of Hormuz",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "26 Nov",
+      "t": "Iran says two tankers hit mines near Khasab; Houthis claim Ras Tanura strike; Hormuz flows reported near 49% of normal"
+     },
+     {
+      "d": "29 Nov",
+      "t": "OPEC+ sets no 2027 quotas, defers to June 2027; Brent $95.44 on Friday; Iran mine claims unverified"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Oil's first monthly drop since June; Brent Feb $90.44, then up on tanker attacks Tuesday"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Iran reports mined tankers and threatens a response to a US blockade; WTI +4.87% to $86.41; claims unverified"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Iran reports mined tankers and threatens a response to a US blockade; WTI +4.87% to $86.41; claims unverified",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Verified flow data or US-Iran talks would move oil",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-ipo",
+    "name": "Anthropic IPO",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "ANT reported at about $82.79 at Wednesday's close, still below the $83 IPO price (one source; others differ)"
+     },
+     {
+      "d": "27 Nov",
+      "t": "ANT +11% to $91.88, back above the $83 IPO price (secondary reports)"
+     },
+     {
+      "d": "30 Nov",
+      "t": "ANT +16% to $106.45, highest close since the IPO (secondary reports)"
+     },
+     {
+      "d": "1 Dec",
+      "t": "ANT swings after Monday's jump: reports say an intraday high of $112.34, or a 3% fall; close unconfirmed"
+     },
+     {
+      "d": "1 Dec",
+      "t": "ANT swings after Monday's jump: reports say an intraday high of $112.34, or a 3% fall; close unconfirmed",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does ANT hold above its $83 IPO price? Index additions and lockup step reported",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "gold-slide",
+    "name": "Gold's slide",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "24 Nov",
+      "t": "Gold -2.45% to $3,561.90, giving back Monday's bounce"
+     },
+     {
+      "d": "26 Nov",
+      "t": "Gold +1.81% to $3,599.80 after falling on rate-hike worries"
+     },
+     {
+      "d": "27 Nov",
+      "t": "Gold +2.94% to $3,639.60 even as the 10-year yield rose 9bp"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Gold -1.04% to $3,627.70 as the 10-year yield rises above 5%"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Gold -1.04% to $3,627.70 as the 10-year yield rises above 5%",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does gold hold above $3,500 as rate-hike bets stay high?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "asia-stress",
+    "name": "Asia market stress",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "26 Nov",
+      "t": "Bank of Korea hikes to 3.25%; Nikkei +0.75% and Kospi +0.28% after Wednesday's Kospi -6%"
+     },
+     {
+      "d": "27 Nov",
+      "t": "Kospi +4.16% and Nikkei +2.10% on Friday after Wednesday's Kospi -6%"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Kospi +4.87% to 5,155.03 on stabilization-fund hopes; Nikkei +2.26% above 60,000"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Kospi +0.88% to 5,331.10 and Nikkei +0.46% to 60,631.01; Hang Seng -0.44% on Tuesday"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Kospi +0.88% to 5,331.10 and Nikkei +0.46% to 60,631.01; Hang Seng -0.44% on Tuesday",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Watch whether Korean chip stocks hold their rebound",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tariffs",
+    "name": "US tariff proposal",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "USTR proposes Section 301 tariffs on 14 economies; rates reported up to 15% for the EU and 20% for China, unconfirmed"
+     },
+     {
+      "d": "Next",
+      "t": "Final rates and start date (reportedly January) still unconfirmed",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ecb-hike",
+    "name": "ECB tightening",
+    "status": "Building",
+    "events": [
+     {
+      "d": "26 Nov",
+      "t": "Account of the October meeting: broad support for a hike, 'only a question of timing'"
+     },
+     {
+      "d": "27 Nov",
+      "t": "Spain flash inflation falls to 4.1% from 4.9%; core 2.6%"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Lagarde: a measured approach remains appropriate; 17 Dec hike fully priced (Reuters)"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Euro-area inflation 3.7% vs 4.0% and 3.8-3.9% expected; core 2.4%; a 17 Dec hike is still expected"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Euro-area inflation 3.7% vs 4.0% and 3.8-3.9% expected; core 2.4%; a 17 Dec hike is still expected",
+      "today": true
+     },
+     {
+      "d": "17 Dec",
+      "t": "ECB decision and new projections",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "spain-politics",
+    "name": "Spain after the election",
+    "status": "Building",
+    "events": [
+     {
+      "d": "29 Nov",
+      "t": "PP wins about 132 seats, Vox 52; Sánchez concedes"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Sánchez resigns as PSOE leader; IBEX 35 +0.04%"
+     },
+     {
+      "d": "1 Dec",
+      "t": "IBEX 35 +0.39% to 19,469.30; PP-Vox talks not yet reported to have started"
+     },
+     {
+      "d": "1 Dec",
+      "t": "IBEX 35 +0.39% to 19,469.30; PP-Vox talks not yet reported to have started",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "PP and Vox must agree a government deal",
+      "next": true
+     }
+    ]
+   }
+  ],
+  "meter": {
+   "value": 48,
+   "label": "Rebound holds, rates and politics bite",
+   "summary": "A third straight gain with yields above 5% argues the panic has eased, but a narrow rally, Nvidia's political risk and a likely Fed hike keep the doubts open.",
+   "deflating": [
+    "The 10-year yield rose 13bp to 5.05%, which raises the bar for long-duration growth shares",
+    "Nvidia faces export-control questions, an open SEC accounting examination and talk of a state stake",
+    "The Dow rose only 0.22% against the Nasdaq's 1.31%, so the rally is still narrow",
+    "Anthropic's shares swung widely with conflicting reports on the day"
+   ],
+   "inflating": [
+    "The S&P 500 rose for a third straight day despite the yield jump",
+    "Nvidia rose about 2.7% even after hours of congressional questioning",
+    "The Nikkei held above 60,000 and the Kospi rose again on Wednesday",
+    "Euro-area inflation cooled, which eases pressure on the ECB"
+   ]
+  },
+  "calendar": [
+   {
+    "day": "Wed 2",
+    "date": "2026-12-02",
+    "items": [
+     {
+      "what": "Salesforce quarterly results, after the US close",
+      "why": "A read on business spending on AI software; options imply a move of about 10%",
+      "link": "https://investor.salesforce.com/"
+     },
+     {
+      "what": "Nvidia's top lawyer testifies to the House committees (reported)",
+      "why": "Follows Huang's closed-door session on export-control compliance"
+     }
+    ]
+   },
+   {
+    "day": "Thu 3",
+    "date": "2026-12-03",
+    "items": [
+     {
+      "what": "Huang testifies to the Senate Banking Committee",
+      "why": "Public hearing on AI chip export controls; Huang is the only witness",
+      "time": "15:00 Dublin",
+      "link": "https://www.banking.senate.gov/hearings"
+     },
+     {
+      "what": "US ISM services survey",
+      "why": "Shows whether the larger services side of the US economy is still growing",
+      "time": "15:00 Dublin",
+      "link": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
+     }
+    ]
+   },
+   {
+    "day": "Fri 4",
+    "date": "2026-12-04",
+    "items": [
+     {
+      "what": "US November jobs report",
+      "why": "The last big data point before the Fed meets on 8-9 December; a strong number would raise hike bets",
+      "time": "13:30 Dublin",
+      "link": "https://www.bls.gov/schedule/news_release/empsit.htm"
+     }
+    ]
+   }
+  ],
+  "call": {
+   "id": "2026-12-02-yield-thu",
+   "question": "Will the US 10-year yield close above 5.05% on Thursday 3 Dec?",
+   "options": [
+    "Above 5.05% on Thursday",
+    "At or below 5.05% on Thursday"
+   ],
+   "resolvesLabel": "Friday's brief"
+  },
+  "resolutions": [],
+  "quiz": [
+   {
+    "q": "Euro-area inflation came in at 3.7%, below forecasts, yet markets still expect an ECB hike on 17 December. What best explains this?",
+    "o": [
+     "Energy inflation rose again in November, which keeps pressure on the ECB",
+     "Even after the drop, headline inflation is far above the 2% target and core is still 2.4%",
+     "Spain's election result obliges the ECB to match the Fed's expected hike",
+     "Services inflation accelerated, offsetting the fall in energy prices"
+    ],
+    "a": 1,
+    "why": "Inflation is slowing but still 1.7 points above target, so a hike stays on the table. Energy inflation actually fell to 18.1% from 21.0%, and services eased to 3.1%. The Spain and Fed links are tempting but neither obliges the ECB to act."
+   },
+   {
+    "q": "The data table shows Brent at -0.91% while WTI is +4.87%, even though oil jumped on Hormuz fears. Why?",
+    "o": [
+     "Brent was hit by the IEA's oversupply forecast, while WTI was not",
+     "Brent is priced in euros, so the stronger dollar cut its daily change",
+     "Saudi Arabia's possible export-price cut hit Brent but not WTI",
+     "The table compares the new February contract with the expired January one's $95.66"
+    ],
+    "a": 3,
+    "why": "Against February's $90.44 settlement on Monday, $94.79 is a gain of about 4.8%, in line with WTI. The oversupply forecast and Saudi pricing are real but affect both benchmarks, and Brent is quoted in dollars."
+   },
+   {
+    "q": "Gold fell 1.04% on the day the 10-year yield rose 13bp to 5.05%. What does this mostly show?",
+    "o": [
+     "Gold fell because the dollar index weakened and made it less attractive to foreign buyers",
+     "Gold pays no interest, so a higher bond yield makes holding it relatively less attractive",
+     "Gold fell because oil rose and investors preferred commodities that produce energy",
+     "Gold fell because stocks rose, as shares and gold always move in opposite directions"
+    ],
+    "a": 1,
+    "why": "Higher yields raise the return on holding bonds instead of gold, which pays nothing. The dollar index actually rose 0.32%, and gold and stocks do not always move in opposite directions."
+   }
+  ],
+  "coffee": "Stocks are rallying through a 5% US 10-year yield and a likely Fed hike next week, but with euro-area inflation cooling and oil jumping again, the central banks' next steps depend on whether energy or demand wins.",
+  "sources": [
+   {
+    "l": "Eurostat: Euro area annual inflation down to 3.7%",
+    "u": "https://ec.europa.eu/eurostat/web/products-euro-indicators/w/2-01122026-ap"
+   },
+   {
+    "l": "Benzinga: The 10-Year Treasury Is Back Above 5%",
+    "u": "https://benzinga.com/markets/bonds/26/12/63774130/10-year-treasury-yield-breaks-5-percent-again-stocks-rally-growth"
+   },
+   {
+    "l": "NPR: Lawmakers describe 'willful blindness' by Nvidia's Huang",
+    "u": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+   },
+   {
+    "l": "Oilprice.com: Oil prices climb as Iran intensifies attacks on tankers",
+    "u": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html"
+   },
+   {
+    "l": "CNBC: Stock market news for Dec. 1, 2026",
+    "u": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+   }
+  ]
+ },
+ {
   "date": "2026-12-01",
   "dateLabel": "Tuesday 1 December 2026",
   "readMins": 6,
