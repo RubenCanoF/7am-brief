@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T00:21:58Z",
+ "generatedAt": "2026-12-02T02:06:07Z",
  "assets": [
   {
    "group": "United States",
@@ -440,11 +440,10 @@
    "group": "Commodities & crypto",
    "name": "WTI crude",
    "sym": "CL%3DF",
-   "value": "$82.40",
-   "close": 82.4,
-   "closeDate": "2026-11-30",
+   "value": "$86.41",
+   "close": 86.41,
+   "closeDate": "2026-12-01",
    "hist": [
-    96.46,
     96.09,
     88.12,
     90.52,
@@ -463,19 +462,19 @@
     82.05,
     83.68,
     83.08,
-    82.4
+    82.4,
+    86.41
    ],
-   "chg": -0.82
+   "chg": 4.87
   },
   {
    "group": "Commodities & crypto",
    "name": "Gold",
    "sym": "GC%3DF",
-   "value": "$3,665.80",
-   "close": 3665.8,
-   "closeDate": "2026-11-30",
+   "value": "$3,627.70",
+   "close": 3627.7,
+   "closeDate": "2026-12-01",
    "hist": [
-    3969.6001,
     3940.3999,
     4073.0,
     4113.5,
@@ -494,9 +493,10 @@
     3561.8999,
     3535.8,
     3639.6001,
-    3665.8
+    3665.8,
+    3627.7
    ],
-   "chg": 0.72
+   "chg": -1.04
   },
   {
    "group": "Commodities & crypto",
