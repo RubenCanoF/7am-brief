@@ -1,5 +1,1198 @@
 [
  {
+  "date": "2026-12-03",
+  "dateLabel": "Thursday 3 December 2026",
+  "readMins": 6,
+  "asOf": "US & Europe: Wednesday 2 Dec close · Asia: Nikkei and Kospi Thursday 3 Dec close, Hang Seng Wednesday 2 Dec close · Bitcoin: Tuesday 1 Dec",
+  "sixty": [
+   "Wall Street split on Wednesday: the Dow rose for a seventh day to 51,257.32 while the Nasdaq fell 0.45% as Nvidia dropped about 3%, leaving the S&P 500 flat at 7,401.26.",
+   "Salesforce beat estimates but fell about 11% after hours on weak guidance, and ADP showed only 76,000 private jobs, yet a Fed hike on 9 December is still about 91% priced and the 10-year yield rose to 5.08%.",
+   "Europe hit a two-week high and Asian chip shares jumped on Thursday, while Brent held near $95 on Hormuz attacks; Huang's Senate hearing at 15:00 Dublin and Friday's jobs report are the next tests."
+  ],
+  "markets": [
+   {
+    "group": "United States",
+    "items": [
+     {
+      "name": "S&P 500",
+      "sym": "%5EGSPC",
+      "value": "7,401.26",
+      "hist": [
+       7688.6201,
+       7353.73,
+       7376.8599,
+       7549.9399,
+       7520.9302,
+       7619.3799,
+       7592.3999,
+       7561.6699,
+       7416.5898,
+       7340.5298,
+       7323.6299,
+       7175.8301,
+       6910.3901,
+       7237.1699,
+       7201.0898,
+       7182.7798,
+       7297.4902,
+       7344.73,
+       7404.2002,
+       7401.2598
+      ],
+      "chg": -0.04,
+      "note": "Ended almost flat as tech losses offset gains in the rest of the market"
+     },
+     {
+      "name": "Nasdaq Composite",
+      "sym": "%5EIXIC",
+      "value": "24,689.01",
+      "hist": [
+       25736.5098,
+       24315.0,
+       24579.4297,
+       25253.1406,
+       25065.8691,
+       25466.1895,
+       25366.0898,
+       25136.2695,
+       24509.7598,
+       24328.3809,
+       24429.8809,
+       23879.1992,
+       22617.7305,
+       24089.5605,
+       23733.5391,
+       23585.8008,
+       24129.5,
+       24479.2109,
+       24800.0508,
+       24689.0098
+      ],
+      "chg": -0.45,
+      "note": "Fell as Nvidia dropped about 3% on Huang scrutiny and investors rotated out of tech"
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "%5EDJI",
+      "value": "51,257.32",
+      "hist": [
+       53356.1211,
+       51523.0586,
+       51285.7305,
+       52389.75,
+       52231.8906,
+       52486.4883,
+       52297.0898,
+       52347.5508,
+       51608.1719,
+       50759.4219,
+       50198.1719,
+       49097.0586,
+       48147.3281,
+       49595.3086,
+       50018.6992,
+       50182.9492,
+       50774.9414,
+       50823.7305,
+       50935.3281,
+       51257.3203
+      ],
+      "chg": 0.63,
+      "note": "Rose for a seventh straight day as money moved into healthcare and other defensive shares"
+     }
+    ]
+   },
+   {
+    "group": "Europe",
+    "items": [
+     {
+      "name": "Stoxx Europe 600",
+      "sym": "%5ESTOXX",
+      "value": "656.02",
+      "hist": [
+       654.87,
+       648.33,
+       656.52,
+       658.32,
+       663.05,
+       664.01,
+       664.14,
+       662.31,
+       650.72,
+       644.05,
+       638.41,
+       625.65,
+       636.97,
+       632.74,
+       626.03,
+       636.98,
+       643.85,
+       643.92,
+       648.76,
+       656.02
+      ],
+      "chg": 1.12,
+      "note": "Rose to a two-week high, led by banks and airlines, as euro-area inflation cooled"
+     },
+     {
+      "name": "IBEX 35",
+      "sym": "%5EIBEX",
+      "value": "19,647.10",
+      "hist": [
+       19486.0,
+       19369.5,
+       19742.5,
+       19936.4004,
+       20027.9004,
+       19965.5,
+       20020.0996,
+       19946.5996,
+       19625.3008,
+       19373.3008,
+       19186.1992,
+       18873.0996,
+       19181.0996,
+       19015.8008,
+       18635.8008,
+       19057.9004,
+       19386.5996,
+       19394.0996,
+       19469.3008,
+       19647.0996
+      ],
+      "chg": 0.91,
+      "note": "Rose as banks gained and Inditex added almost 2% after a 7.8% rise in nine-month profit"
+     },
+     {
+      "name": "DAX",
+      "sym": "%5EGDAXI",
+      "value": "25,801.24",
+      "hist": [
+       26325.0098,
+       25820.3594,
+       26267.1895,
+       26347.4492,
+       26662.7695,
+       26771.8809,
+       26749.9492,
+       26598.6406,
+       26045.3691,
+       25736.2402,
+       25463.8105,
+       24802.7793,
+       25337.2695,
+       25017.8105,
+       24702.1309,
+       25215.5195,
+       25441.2402,
+       25373.6797,
+       25558.8008,
+       25801.2402
+      ],
+      "chg": 0.95,
+      "note": "Rose with the rest of Europe as banks and cyclical shares gained"
+     },
+     {
+      "name": "Euro Stoxx 50",
+      "sym": "%5ESTOXX50E",
+      "value": "6,210.59",
+      "hist": [
+       6231.54,
+       6170.4902,
+       6290.4502,
+       6327.8701,
+       6393.3901,
+       6398.98,
+       6386.8599,
+       6348.3501,
+       6212.1099,
+       6154.3901,
+       6113.8599,
+       5941.9502,
+       6074.4702,
+       6003.7598,
+       5894.46,
+       6014.7402,
+       6089.2002,
+       6092.0898,
+       6137.3599,
+       6210.5898
+      ],
+      "chg": 1.19,
+      "note": "Rose with euro-area banks and cyclical shares as inflation cooled and an ECB hike stays expected"
+     }
+    ]
+   },
+   {
+    "group": "Asia",
+    "items": [
+     {
+      "name": "Nikkei 225",
+      "sym": "%5EN225",
+      "value": "61,637.60",
+      "hist": [
+       61077.8984,
+       57434.7695,
+       58775.5,
+       60459.5781,
+       61248.5898,
+       60819.3594,
+       61142.3516,
+       59662.0195,
+       58860.4297,
+       59024.2812,
+       59444.2109,
+       56436.6484,
+       58644.6289,
+       57011.6211,
+       57499.1602,
+       58711.1094,
+       60070.75,
+       60355.8516,
+       60632.7305,
+       61637.6016
+      ],
+      "chg": 1.66,
+      "note": "Rose as chip and AI shares such as Advantest, Kioxia and SoftBank led the market"
+     },
+     {
+      "name": "Kospi",
+      "sym": "%5EKS11",
+      "value": "5,492.93",
+      "hist": [
+       5059.6899,
+       5018.8501,
+       5239.1299,
+       5375.3599,
+       5342.73,
+       5290.5298,
+       5100.5,
+       4968.48,
+       5067.4399,
+       5137.8901,
+       4869.96,
+       4708.54,
+       5006.0298,
+       4697.5098,
+       4711.21,
+       4915.6802,
+       5221.1699,
+       5284.5801,
+       5348.8599,
+       5492.9302
+      ],
+      "chg": 2.69,
+      "note": "Rose as SK hynix and Samsung rallied and the government's stabilization fund kept supporting sentiment"
+     },
+     {
+      "name": "Hang Seng",
+      "sym": "%5EHSI",
+      "value": "22,663.35",
+      "hist": [
+       24796.9805,
+       24481.8594,
+       24448.9492,
+       24557.0391,
+       24315.9199,
+       24008.5508,
+       23637.5996,
+       23753.8398,
+       23508.1699,
+       23294.75,
+       22841.6191,
+       22410.8008,
+       22383.7402,
+       22219.6504,
+       21966.0098,
+       22226.8809,
+       22694.7695,
+       22902.4297,
+       22800.8906,
+       22663.3496
+      ],
+      "chg": -0.6,
+      "note": "Fell while other Asian markets rose; this is Wednesday's close and no single driver was confirmed"
+     }
+    ]
+   },
+   {
+    "group": "Rates & currencies",
+    "items": [
+     {
+      "name": "US 10-year yield",
+      "sym": "%5ETNX",
+      "value": "5.08%",
+      "hist": [
+       4.894,
+       4.837,
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076
+      ],
+      "chgText": "+2bp",
+      "dir": 1,
+      "note": "Edged up as markets priced a Fed hike next week, even though private hiring came in weaker"
+     },
+     {
+      "name": "EUR/USD",
+      "sym": "EURUSD%3DX",
+      "value": "1.0858",
+      "hist": [
+       1.1235,
+       1.1228,
+       1.1147,
+       1.1222,
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858
+      ],
+      "chg": -0.22,
+      "note": "The euro slipped as US yields stayed above 5% and the dollar firmed"
+     },
+     {
+      "name": "Dollar index",
+      "sym": "DX-Y.NYB",
+      "value": "104.84",
+      "hist": [
+       101.51,
+       101.55,
+       102.3,
+       101.65,
+       102.23,
+       102.91,
+       103.17,
+       103.41,
+       103.55,
+       103.49,
+       103.86,
+       103.9,
+       103.81,
+       104.32,
+       103.81,
+       103.67,
+       104.01,
+       104.39,
+       104.72,
+       104.84
+      ],
+      "chg": 0.11,
+      "note": "Edged up as US yields stayed high ahead of Friday's jobs report"
+     }
+    ]
+   },
+   {
+    "group": "Commodities & crypto",
+    "items": [
+     {
+      "name": "Brent crude",
+      "sym": "BZ%3DF",
+      "value": "$95.33",
+      "hist": [
+       94.62,
+       98.29,
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33
+      ],
+      "chg": 0.57,
+      "note": "Extended Tuesday's near-5% jump as attacks on ships near the Strait of Hormuz kept supply worries alive"
+     },
+     {
+      "name": "WTI crude",
+      "sym": "CL%3DF",
+      "value": "$86.99",
+      "hist": [
+       88.12,
+       90.52,
+       90.83,
+       86.85,
+       86.04,
+       86.53,
+       88.74,
+       88.56,
+       85.72,
+       86.01,
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99
+      ],
+      "chg": 0.67,
+      "note": "Rose with Brent on the same Hormuz supply worries"
+     },
+     {
+      "name": "Gold",
+      "sym": "GC%3DF",
+      "value": "$3,679.50",
+      "hist": [
+       4073.0,
+       4113.5,
+       4074.8999,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.8999,
+       3685.5,
+       3515.3999,
+       3651.3999,
+       3561.8999,
+       3535.8,
+       3639.6001,
+       3665.8,
+       3627.7,
+       3679.5
+      ],
+      "chg": 1.43,
+      "note": "Jumped after weak ADP jobs data eased worries about a bigger Fed hike, even with the 10-year yield above 5%"
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "value": "$59,622",
+      "hist": [
+       71342.9688,
+       68249.2734,
+       64128.0508,
+       65305.0625,
+       64855.8438,
+       64893.9453,
+       62987.2656,
+       61901.8203,
+       58798.9805,
+       60094.0898,
+       61161.9102,
+       61210.9844,
+       59747.7656,
+       60378.1992,
+       60494.7109,
+       59866.3711,
+       59321.4219,
+       59959.4844,
+       59535.6602,
+       59621.582
+      ],
+      "chg": 0.14,
+      "note": "Barely moved on Monday's close; ETF outflows and extreme fear kept weighing"
+     }
+    ]
+   }
+  ],
+  "stories": [
+   {
+    "id": "rotation-dow",
+    "kicker": "Markets",
+    "title": "Dow rises for a seventh day while the Nasdaq slips on Nvidia",
+    "chain": [
+     "Nvidia fell about 3% as Huang's congressional testimony raised new questions",
+     "Money rotated out of big tech into healthcare and defensive shares",
+     "The Dow rose 0.63% to 51,257.32, while the Nasdaq fell 0.45% to 24,689.01",
+     "The S&P 500 ended almost flat at 7,401.26, so the AI rebound has paused"
+    ],
+    "depth": {
+     "simple": "On Wednesday the market split in two. The Dow, which holds many older, steadier companies, rose for a seventh day in a row. The Nasdaq, packed with tech shares, fell. Investors sold some big tech, mainly Nvidia, which dropped about 3%, and bought healthcare and defensive companies. The S&P 500 mixes both groups, so it barely moved.",
+     "standard": "The Dow closed up 0.63% at 51,257.32, its seventh straight gain and longest run since May 2025. The Nasdaq Composite fell 0.45% to 24,689.01 and the S&P 500 slipped 0.04% to 7,401.26. Nvidia fell about 3% after scrutiny of Jensen Huang's testimony on chip flows to China. The 10-year yield stayed above 5%, which also weighs on tech shares. Reports on exact closes differ slightly; these figures come from the price file.",
+     "pro": "This was a rotation, not a risk-off day: the equal-weight, value-heavy Dow gained while mega-cap growth lost ground, leaving the cap-weighted S&P flat. With the 10-year at 5.08%, the discount rate on long-duration earnings is high, so tech needs good news to hold gains, and Nvidia's headline risk supplied the opposite. Professionals are watching whether the rotation widens into a broader tech de-rating after Salesforce's guidance miss, and whether Friday's payrolls change Fed hike pricing."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Motley Fool: Stock Market Today, Dec. 2",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
+     },
+     {
+      "l": "247 Wall St: S&P 500 closes nearly flat as the Dow and Nasdaq split sharply",
+      "u": "https://247wallst.com/cards/money-rotated-inside-the-market-the-dow-added-364-points-wh-gspc-market-bell-01m8w95bej9pdr49dcrybjgv7q"
+     },
+     {
+      "l": "Anadolu: US stocks end mixed as chipmakers slide",
+      "u": "https://aa.com.tr/en/economy/us-stocks-end-mixed-as-chipmakers-slide/4146031"
+     }
+    ]
+   },
+   {
+    "id": "salesforce-guide",
+    "kicker": "Earnings",
+    "title": "Salesforce falls about 11% after hours on weak guidance",
+    "chain": [
+     "Salesforce beat estimates with revenue of $11.63bn, up 13%",
+     "But it guided fourth-quarter revenue to $12.14bn-$12.29bn, below the $12.34bn analysts expected",
+     "Investors had priced in a very strong outlook, so a miss hurt",
+     "The shares fell about 10.9% after hours to roughly $171, from a $192.37 close"
+    ],
+    "depth": {
+     "simple": "Salesforce sells business software. Its latest quarter was better than analysts expected. But shares still fell about 11% after trading closed, because the company's forecast for the next three months was lower than hoped. Markets care more about what comes next than about what already happened. When a share is expected to deliver a lot, even a small disappointment can cause a big drop.",
+     "standard": "Salesforce reported fiscal third-quarter revenue of $11.63bn, up 13%, and adjusted earnings of $4.14 a share, both ahead of forecasts. Its fourth-quarter guidance was revenue of $12.14bn-$12.29bn and adjusted EPS of $3.39-$3.41, against expectations of about $12.34bn and $3.55. It raised its full-year EPS guidance. Shares closed at $192.37 and fell roughly 10.7% to 11.5% in after-hours trading, depending on the source. The move is after hours, so Thursday's regular session may differ.",
+     "pro": "A clean beat with a soft guide is the classic setup where positioning matters more than results: options implied a move of about 10% and the stock fell by roughly that. The read-across is whether enterprise AI spending is flowing to software vendors or to chips and cloud infrastructure. Professionals will watch whether other software names are marked down on Thursday, and how much of the drop reflects Salesforce-specific guidance conservatism versus a broader slowdown in AI software monetisation."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Benzinga: Salesforce stock tanks despite earnings beat",
+      "u": "https://benzinga.com/markets/earnings/26/12/63815066/salesforce-stock-sinks-as-soft-outlook-overshadows-q3-double-beat"
+     },
+     {
+      "l": "SiliconANGLE: Salesforce's stock nosedives as soft guidance undermines a stellar quarter",
+      "u": "https://siliconangle.com/2026/12/02/salesforces-stock-nosedives-as-soft-guidance-undermines-a-stellar-quarter/"
+     },
+     {
+      "l": "Investing.com: Salesforce beats Q3 estimates, shares tumble after hours",
+      "u": "https://ph.investing.com/news/stock-market-news/earnings-call-transcript-salesforce-beats-q3-2026-estimates-shares-tumble-after-hours-93CH-2732047"
+     }
+    ]
+   },
+   {
+    "id": "huang-senate",
+    "kicker": "Nvidia",
+    "title": "Huang faces the Senate today on chip exports to China",
+    "chain": [
+     "Nvidia fell about 3% on Wednesday as scrutiny of chip flows to China grew",
+     "Huang testifies alone at a Senate Banking hearing on Thursday, after about 11-12 hours behind closed doors at the House",
+     "One outlet reports that his written statement dropped a line saying Nvidia complied with all export-control laws",
+     "Whatever he says today can move Nvidia and the AI chip shares tied to it"
+    ],
+    "depth": {
+     "simple": "The US limits which advanced AI chips can be sold to China. Lawmakers want to know whether some Nvidia chips still ended up there. Nvidia's boss, Jensen Huang, answers senators in public on Thursday afternoon, after a long closed-door session with House members. Nvidia's share price has already dropped on the worries, so investors are waiting to see how he handles the questions.",
+     "standard": "Huang is the only witness at the Senate Banking Committee hearing on export controls, set for 10:00 ET (15:00 Dublin). He was already questioned behind closed doors by House committees, reports say for roughly 11-12 hours. One outlet reports that the written statement he submitted for Thursday drops a sentence from his 1 December statement saying Nvidia had complied with all applicable export-control laws; that is a single-source account. Nvidia fell about 3% on Wednesday. Senator Warren has said Nvidia still owes Congress answers.",
+     "pro": "The risk is less the hearing itself than what follows: possible tighter licensing, enforcement action, or a government stake in the company, an idea floated earlier this week. Changed wording in written testimony is the kind of detail that gets read as a legal signal. Professionals will watch the SEC accounting examination that remains open, any new compliance commitments, and read-across to AI chip peers and to Asian suppliers such as SK hynix and Samsung, which trade on the same demand story."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "TechCrunch: Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+      "u": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes"
+     },
+     {
+      "l": "The Hill: Senate Banking panel sets Huang testimony for Dec. 3",
+      "u": "https://thehill.com/homenews/senate/6238064-nvidia-ceo-ai-hearing-december/"
+     },
+     {
+      "l": "Bloomingbit: Huang drops compliance claim from Senate statement",
+      "u": "https://en.bloomingbit.io/feed/news/125775"
+     }
+    ]
+   },
+   {
+    "id": "adp-fed",
+    "kicker": "Fed",
+    "title": "Weak private hiring barely dents bets on a Fed hike",
+    "chain": [
+     "ADP showed 76,000 private jobs added in November, below the roughly 80,000 expected",
+     "October was also revised down sharply",
+     "Even so, markets still priced about a 91% chance of a quarter-point hike on 9 December",
+     "The 10-year yield edged up 2bp to 5.08%, and Friday's official jobs report is the next test"
+    ],
+    "depth": {
+     "simple": "ADP counts jobs added by private companies. For November it showed 76,000, a little under what experts expected, and October was lowered too. That suggests hiring is cooling. But traders still think the US central bank, the Fed, will raise interest rates by a quarter of a point on 9 December, because inflation is the bigger worry. The yield on 10-year government bonds, which is the return investors get for lending to the government, rose slightly to 5.08%.",
+     "standard": "ADP reported 76,000 private-sector jobs for November against about 80,000 expected, with October revised down. CME FedWatch pricing showed roughly 91% odds of a 25bp hike on 9 December, with the rest on a 50bp move, and about 89% after the ADP release in one report. The 10-year yield closed at 5.08%, up 2bp, and the dollar index rose 0.11% to 104.84. The official November payrolls report is due Friday at 13:30 Dublin, with consensus at about 90,000 jobs and unemployment at 4.1%.",
+     "pro": "ADP is a noisy predictor of the official payrolls figure, so the market treated it as a small signal and kept the hike priced. The key question is whether cooler hiring can offset hot inflation in the Fed's reaction function; with core inflation still well above target, a soft jobs number lowers the odds of a 50bp move rather than the 25bp hike. Professionals are watching the term premium, real yields above 5% and whether the dollar and long yields rise together, which would tighten financial conditions further."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "KuCoin News: ADP reports 76,000 private jobs in November",
+      "u": "https://www.kucoin.com/news/flash/adp-reports-76-000-private-jobs-in-november-impact-on-bitcoin-uncertain"
+     },
+     {
+      "l": "TokenPost: Markets price 90.9% chance of December Fed rate increase",
+      "u": "https://www.tokenpost.com/news/investing/66919"
+     },
+     {
+      "l": "FX Broker Trust: November ADP report due, 80K expected",
+      "u": "https://www.fxbrokertrust.com/insights/us-november-adp-jobs-report-due-tonight-80k-expected-ahead-of-fed-meeting"
+     }
+    ]
+   },
+   {
+    "id": "oil-gold",
+    "kicker": "Geopolitics",
+    "title": "Hormuz attacks keep oil near $95 as gold rebounds",
+    "chain": [
+     "Attacks on ships near the Strait of Hormuz kept supply fears alive after Tuesday's near-5% jump",
+     "Brent rose 0.57% to $95.33 and WTI 0.67% to $86.99",
+     "Gold rose 1.43% to $3,679.50 as weak ADP data eased worries about a bigger Fed hike",
+     "For Europe, which imports most of its energy, oil near $95 keeps inflation and the ECB in focus"
+    ],
+    "depth": {
+     "simple": "A big share of the world's oil ships through the Strait of Hormuz. Attacks on tankers there have pushed oil prices up, and Brent, the international benchmark, is now around $95 a barrel. Gold also rose, partly because weak US hiring numbers made traders a little less worried about a big rate hike. Higher oil matters for Europe because it buys most of its energy abroad, and that feeds into inflation and interest-rate decisions.",
+     "standard": "Brent February futures settled at $95.33, up 0.57%, and WTI at $86.99, up 0.67%, after Tuesday's near-5% surge. Iran's claims of mined tankers are unverified, as are reports of Hormuz flows near half of normal. Gold rose 1.43% to $3,679.50 as the ADP miss eased hike worries, even though the 10-year yield stayed above 5%. The euro-area ECB is widely expected to raise rates by 25bp on 17 December, and oil is a main risk to its inflation outlook.",
+     "pro": "Oil's move is a supply-risk premium rather than a confirmed physical shortage, which is why headlines move it more than data. Gold's rise against a 5.08% yield breaks its usual inverse link with real yields, suggesting haven demand or position-squaring after the previous week's drop. For the ECB, energy inflation is the swing factor: euro-area headline inflation fell to 3.7% but oil near $95 threatens to stall that decline. Professionals are watching verified flow data, insurance rates for tankers and any US-Iran talks."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Energy / ECB"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Oilprice.com: Oil prices climb as Iran intensifies attacks on tankers",
+      "u": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html"
+     },
+     {
+      "l": "Mining.com.au: Gold price jumps as soft US payrolls data tempers rate hike bets",
+      "u": "https://mining.com.au/gold-price-jumps-us-payrolls-data/"
+     },
+     {
+      "l": "Mitrade: Gold defies 5% US Treasury yields as ADP miss lifts bullion",
+      "u": "https://www.mitrade.com/au/insights/news/live-news/article-2-2291390-20261203"
+     }
+    ]
+   },
+   {
+    "id": "europe-asia",
+    "kicker": "Europe & Asia",
+    "title": "Europe hits a two-week high and Asian chip shares jump",
+    "chain": [
+     "Euro-area inflation fell to 3.7% and an ECB hike on 17 December is still widely expected",
+     "The Stoxx 600 rose 1.12% to 656.02, led by banks and airlines, and the IBEX 35 rose 0.91%",
+     "On Thursday Asian chip shares rallied, with SK hynix and Samsung lifting the Kospi",
+     "The Kospi rose 2.69% to 5,492.93 and the Nikkei 1.66% to 61,637.60"
+    ],
+    "depth": {
+     "simple": "European shares rose on Wednesday, helped by banks and airlines, and Spain's IBEX 35 gained 0.91%. Inditex, the owner of Zara, added almost 2% after reporting higher profit. On Thursday, Asian markets also rose, led by chip makers. The Kospi, South Korea's main index, jumped 2.69%, and Japan's Nikkei gained 1.66%. Markets in Asia partly shrugged off Wall Street's tech dip.",
+     "standard": "The Stoxx Europe 600 closed up 1.12% at 656.02 and the IBEX 35 up 0.91% at 19,647.10, with the DAX up 0.95% and the Euro Stoxx 50 up 1.19%. Inditex rose almost 2% after a 7.8% rise in nine-month net profit. In Asia the Kospi closed up 2.69% at 5,492.93 on SK hynix and Samsung, and the Nikkei up 1.66% at 61,637.60 on chip and AI names. The Hang Seng fell 0.6% on Wednesday. Markets expect the ECB to raise rates by 25bp on 17 December.",
+     "pro": "Asia's chip rally despite Nvidia's drop shows the AI trade is separating into suppliers of memory and equipment versus the US platform names facing political scrutiny. Korea's stabilization fund is still a support for the Kospi, which makes the rally partly policy-driven. In Europe, banks benefit from higher rates while the ECB's path depends on whether energy prices undo November's cooling inflation. Professionals are watching the euro, which slipped to 1.0858, and Euribor pricing for 17 December."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "ECB / IBEX"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Yahoo Finance: European stocks trade near two-week highs",
+      "u": "https://uk.finance.yahoo.com/news/european-stocks-trade-near-two-095334722.html"
+     },
+     {
+      "l": "MLQ: European stocks close 1.2% higher",
+      "u": "https://mlq.ai/news/european-stocks-close-12-higher-as-argenx-soars-17-and-berkeley-slumps/"
+     },
+     {
+      "l": "Finimize: Nikkei climbs on chip stocks, but AI nerves linger",
+      "u": "https://finimize.com/content/nikkei-climbs-on-chip-stocks-but-ai-nerves-linger"
+     }
+    ]
+   }
+  ],
+  "number": {
+   "value": "76,000",
+   "label": "US private jobs added in November, per ADP",
+   "context": "Economists expected about 80,000 and October was revised down. A weak number can lower rate-hike odds, but the Fed is still focused on inflation, so a December hike stayed priced at about 91%."
+  },
+  "word": {
+   "term": "Rotation",
+   "def": "When investors sell one group of shares and buy another, rather than leaving the stock market. It can move parts of an index in opposite directions while the overall index barely changes.",
+   "inToday": "The Dow rose for a seventh day while the Nasdaq fell, as money moved from tech to defensive shares."
+  },
+  "threads": [
+   {
+    "id": "ai-selloff",
+    "name": "AI sell-off",
+    "status": "Building",
+    "events": [
+     {
+      "d": "26 Nov",
+      "t": "Europe +2%, Kospi +4.16% on Friday as chip shares rebound; US shut Thursday"
+     },
+     {
+      "d": "27 Nov",
+      "t": "S&P 500 +1.60% to 7,297.49, Nasdaq +2.31%; S&P up 5.6% on the week, its best since April 2025"
+     },
+     {
+      "d": "30 Nov",
+      "t": "S&P 500 +0.65%, Nasdaq +1.45%, but worst November since 2008"
+     },
+     {
+      "d": "1 Dec",
+      "t": "S&P 500 +0.81% to 7,404.20 and Nasdaq +1.31%, a third straight gain, despite the 10-year yield at 5.05%"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Nasdaq -0.45% while the Dow rose a seventh day; Salesforce falls about 11% after hours on soft guidance",
+      "today": true
+     },
+     {
+      "d": "4 Dec",
+      "t": "US jobs report, 13:30 Dublin",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "nvidia-ceo",
+    "name": "Nvidia under pressure",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "Nvidia -3.9% as the chip sell-off continues"
+     },
+     {
+      "d": "27 Nov",
+      "t": "Chip shares rebound as the Philadelphia semiconductor index rises about 4.7%; SEC accounting probe still open"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Nvidia +1.4%, still down 30%+ in a month; new compliance chief reports to Huang; SEC probe open"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Huang testifies 8+ hours to House committees; Trump floats a government stake; Nvidia +2.7%"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Nvidia -3% on scrutiny of chip flows to China; one outlet says Huang's Senate statement drops a compliance line",
+      "today": true
+     },
+     {
+      "d": "3 Dec",
+      "t": "Huang Senate Banking hearing, 15:00 Dublin",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "fed-hikes",
+    "name": "Fed hiking again",
+    "status": "Building",
+    "events": [
+     {
+      "d": "26 Nov",
+      "t": "Hike odds about 93-98% for 9 Dec; ECB account backs its own December hike"
+     },
+     {
+      "d": "27 Nov",
+      "t": "10-year yield +9bp to 4.94%; December hike about 98% priced (CME FedWatch)"
+     },
+     {
+      "d": "30 Nov",
+      "t": "10-year yield -1bp to 4.92%; dollar index +0.37%; December hike about 98% priced"
+     },
+     {
+      "d": "1 Dec",
+      "t": "10-year yield +13bp to 5.05% on hike expectations; dollar index +0.32%"
+     },
+     {
+      "d": "2 Dec",
+      "t": "ADP 76,000 vs about 80,000 expected; 10-year yield +2bp to 5.08%; December hike about 91% priced",
+      "today": true
+     },
+     {
+      "d": "4 Dec",
+      "t": "US jobs report 13:30 Dublin; Fed decision 9 Dec",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "hormuz",
+    "name": "Iran and the Strait of Hormuz",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "26 Nov",
+      "t": "Iran says two tankers hit mines near Khasab; Houthis claim Ras Tanura strike; Hormuz flows reported near 49% of normal"
+     },
+     {
+      "d": "29 Nov",
+      "t": "OPEC+ sets no 2027 quotas, defers to June 2027; Brent $95.44 on Friday; Iran mine claims unverified"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Oil's first monthly drop since June; Brent Feb $90.44, then up on tanker attacks Tuesday"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Iran reports mined tankers and threatens a response to a US blockade; WTI +4.87% to $86.41; claims unverified"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Brent +0.57% to $95.33 and WTI +0.67% to $86.99, after Tuesday's near-5% jump; Iran claims unverified",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Verified flow data or US-Iran talks would move oil",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-ipo",
+    "name": "Anthropic IPO",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "ANT reported at about $82.79 at Wednesday's close, still below the $83 IPO price (one source; others differ)"
+     },
+     {
+      "d": "27 Nov",
+      "t": "ANT +11% to $91.88, back above the $83 IPO price (secondary reports)"
+     },
+     {
+      "d": "30 Nov",
+      "t": "ANT +16% to $106.45, highest close since the IPO (secondary reports)"
+     },
+     {
+      "d": "1 Dec",
+      "t": "ANT swings after Monday's jump: reports say an intraday high of $112.34, or a 3% fall; close unconfirmed"
+     },
+     {
+      "d": "Next",
+      "t": "Does ANT hold above its $83 IPO price? Index additions and lockup step reported",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "gold-slide",
+    "name": "Gold's slide",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "24 Nov",
+      "t": "Gold -2.45% to $3,561.90, giving back Monday's bounce"
+     },
+     {
+      "d": "26 Nov",
+      "t": "Gold +1.81% to $3,599.80 after falling on rate-hike worries"
+     },
+     {
+      "d": "27 Nov",
+      "t": "Gold +2.94% to $3,639.60 even as the 10-year yield rose 9bp"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Gold -1.04% to $3,627.70 as the 10-year yield rises above 5%"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Gold +1.43% to $3,679.50 as weak ADP data eased hike worries, despite the 10-year at 5.08%",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does gold hold above $3,500 as rate-hike bets stay high?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "asia-stress",
+    "name": "Asia market stress",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "26 Nov",
+      "t": "Bank of Korea hikes to 3.25%; Nikkei +0.75% and Kospi +0.28% after Wednesday's Kospi -6%"
+     },
+     {
+      "d": "27 Nov",
+      "t": "Kospi +4.16% and Nikkei +2.10% on Friday after Wednesday's Kospi -6%"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Kospi +4.87% to 5,155.03 on stabilization-fund hopes; Nikkei +2.26% above 60,000"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Kospi +0.88% to 5,331.10 and Nikkei +0.46% to 60,631.01; Hang Seng -0.44% on Tuesday"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Kospi +2.69% to 5,492.93 and Nikkei +1.66% to 61,637.60 on chip shares; Hang Seng -0.6% on Wednesday",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Watch whether Korean chip stocks hold their rebound",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tariffs",
+    "name": "US tariff proposal",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "USTR proposes Section 301 tariffs on 14 economies; rates reported up to 15% for the EU and 20% for China, unconfirmed"
+     },
+     {
+      "d": "Next",
+      "t": "Final rates and start date (reportedly January) still unconfirmed",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ecb-hike",
+    "name": "ECB tightening",
+    "status": "Building",
+    "events": [
+     {
+      "d": "26 Nov",
+      "t": "Account of the October meeting: broad support for a hike, 'only a question of timing'"
+     },
+     {
+      "d": "27 Nov",
+      "t": "Spain flash inflation falls to 4.1% from 4.9%; core 2.6%"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Lagarde: a measured approach remains appropriate; 17 Dec hike fully priced (Reuters)"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Euro-area inflation 3.7% vs 4.0% and 3.8-3.9% expected; core 2.4%; a 17 Dec hike is still expected"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Stoxx 600 +1.12% and Euro Stoxx 50 +1.19%; ECB 25bp hike on 17 Dec still widely expected (LSEG)",
+      "today": true
+     },
+     {
+      "d": "17 Dec",
+      "t": "ECB decision and new projections",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "spain-politics",
+    "name": "Spain after the election",
+    "status": "Building",
+    "events": [
+     {
+      "d": "29 Nov",
+      "t": "PP wins about 132 seats, Vox 52; Sánchez concedes"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Sánchez resigns as PSOE leader; IBEX 35 +0.04%"
+     },
+     {
+      "d": "1 Dec",
+      "t": "IBEX 35 +0.39% to 19,469.30; PP-Vox talks not yet reported to have started"
+     },
+     {
+      "d": "Next",
+      "t": "PP and Vox must agree a government deal",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-software",
+    "name": "AI software spending",
+    "status": "Building",
+    "events": [
+     {
+      "d": "2 Dec",
+      "t": "Salesforce beats on revenue ($11.63bn, +13%) but guides below forecasts; shares -10.9% after hours",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do other software shares follow Salesforce lower?",
+      "next": true
+     }
+    ]
+   }
+  ],
+  "meter": {
+   "value": 52,
+   "label": "Rotation out of tech",
+   "summary": "Tech lost ground while the Dow rose, and Salesforce's guidance miss adds doubt about AI software spending. But Asian chip shares rallied and the S&P 500 barely moved, so the AI trade is bending rather than breaking.",
+   "deflating": [
+    "The Nasdaq fell 0.45% and Nvidia dropped about 3% on Huang scrutiny",
+    "Salesforce fell about 11% after hours despite beating estimates, because its guidance was soft",
+    "The 10-year yield rose to 5.08%, which keeps pressure on long-duration growth shares",
+    "Weak ADP hiring and a likely Fed hike raise the risk of a growth slowdown"
+   ],
+   "inflating": [
+    "The S&P 500 ended almost flat, down just 0.04%, so the rebound is intact",
+    "The Kospi rose 2.69% and the Nikkei 1.66% on chip shares",
+    "Salesforce still grew revenue 13% and raised full-year EPS guidance",
+    "The Dow's seventh gain shows money rotating, not leaving equities"
+   ]
+  },
+  "calendar": [
+   {
+    "day": "Thu 3",
+    "date": "2026-12-03",
+    "items": [
+     {
+      "what": "Huang testifies to the Senate Banking Committee",
+      "why": "Public hearing on AI chip export controls; Huang is the only witness",
+      "time": "15:00 Dublin",
+      "link": "https://www.banking.senate.gov/hearings"
+     },
+     {
+      "what": "US ISM services survey",
+      "why": "Shows whether the larger services side of the US economy is still growing",
+      "time": "15:00 Dublin",
+      "link": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/"
+     },
+     {
+      "what": "Salesforce shares react to its guidance",
+      "why": "Tests whether the 11% after-hours drop spreads to other software shares",
+      "link": "https://investor.salesforce.com/"
+     }
+    ]
+   },
+   {
+    "day": "Fri 4",
+    "date": "2026-12-04",
+    "items": [
+     {
+      "what": "US November jobs report",
+      "why": "The last big data point before the Fed meets on 8-9 December; consensus is about 90,000 jobs and 4.1% unemployment",
+      "time": "13:30 Dublin",
+      "link": "https://www.bls.gov/schedule/news_release/empsit.htm"
+     }
+    ]
+   }
+  ],
+  "call": {
+   "id": "2026-12-03-nasdaq-fri",
+   "question": "Will the Nasdaq Composite close higher on Thursday 3 Dec than Wednesday's 24,689.01?",
+   "options": [
+    "Higher on Thursday",
+    "Lower or flat on Thursday"
+   ],
+   "resolvesLabel": "Friday's brief"
+  },
+  "resolutions": [
+   {
+    "id": "2026-11-30-sp-tue",
+    "question": "Will the S&P 500 close higher on Tuesday 1 Dec than Friday's 7,297.49?",
+    "answer": "Higher on Tuesday",
+    "note": "The S&P 500 closed at 7,404.20 on Tuesday, up 0.81%."
+   },
+   {
+    "id": "2026-12-01-sp-wed",
+    "question": "Will the S&P 500 close higher on Wednesday 2 Dec than Monday's 7,344.73?",
+    "answer": "Higher on Wednesday",
+    "note": "The S&P 500 closed at 7,401.26 on Wednesday, which is above Monday's 7,344.73 even though it slipped 0.04% on the day."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Dow rose 0.63% on Wednesday while the Nasdaq fell 0.45%, and the S&P 500 barely moved. What best explains the S&P 500's flat close?",
+    "o": [
+     "Gains in older, defensive companies roughly offset losses in big tech, which both sit in the S&P 500",
+     "The Fed's expected hike made all US indices move by the same small amount",
+     "Salesforce's drop after hours had already lowered the S&P 500 during the day",
+     "Bond yields fell sharply, which cancelled the effect of the Nvidia sell-off"
+    ],
+    "a": 0,
+    "why": "The S&P 500 holds both kinds of companies, so a rotation from tech to defensives nets out near zero. Salesforce's fall came after the close, and the 10-year yield actually rose 2bp, so the other options do not fit."
+   },
+   {
+    "q": "Salesforce beat revenue and profit forecasts yet fell about 11% after hours. Which factor mattered most for the drop?",
+    "o": [
+     "Revenue growth of 13% was the slowest in the company's history",
+     "Its fourth-quarter guidance of $12.14bn-$12.29bn was below the $12.34bn analysts expected",
+     "It cut its full-year profit guidance after the quarter ended",
+     "Adjusted EPS of $4.14 fell short of forecasts, which showed higher costs"
+    ],
+    "a": 1,
+    "why": "Markets price the future, so a guide below expectations outweighed a beat on the past quarter. Salesforce actually raised full-year EPS guidance, and EPS beat, so the tempting 'results disappointed' answers are wrong."
+   },
+   {
+    "q": "ADP showed only 76,000 private jobs, yet markets still priced about a 91% chance of a Fed hike on 9 December. Why did weak hiring not change that?",
+    "o": [
+     "ADP is a perfect predictor, and 76,000 jobs is still strong enough to justify a hike",
+     "Inflation is the Fed's bigger concern, and ADP is a noisy guide to Friday's official report",
+     "The Fed always raises rates in December regardless of data",
+     "A weak ADP number raised the chance of a 50bp hike, not lower"
+    ],
+    "a": 1,
+    "why": "The Fed is focused on inflation, and ADP often differs from the official payrolls figure due Friday. The tempting wrong answer is that weak jobs mean a bigger hike; if anything, a soft report makes a 50bp move less likely."
+   }
+  ],
+  "coffee": "Wall Street's rebound paused on Wednesday as money rotated out of tech, Salesforce was punished for soft guidance and a Fed hike next week stays almost fully priced, so the AI trade now depends on Huang's Senate hearing and Friday's jobs report.",
+  "sources": [
+   {
+    "l": "Motley Fool: Stock Market Today, Dec. 2",
+    "u": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
+   },
+   {
+    "l": "Benzinga: Salesforce stock tanks despite earnings beat",
+    "u": "https://benzinga.com/markets/earnings/26/12/63815066/salesforce-stock-sinks-as-soft-outlook-overshadows-q3-double-beat"
+   },
+   {
+    "l": "TechCrunch: Huang's hearing",
+    "u": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes"
+   },
+   {
+    "l": "KuCoin News: ADP reports 76,000 private jobs",
+    "u": "https://www.kucoin.com/news/flash/adp-reports-76-000-private-jobs-in-november-impact-on-bitcoin-uncertain"
+   },
+   {
+    "l": "Oilprice.com: Oil prices climb as Iran intensifies attacks on tankers",
+    "u": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html"
+   }
+  ]
+ },
+ {
   "date": "2026-12-02",
   "dateLabel": "Wednesday 2 December 2026",
   "readMins": 6,
