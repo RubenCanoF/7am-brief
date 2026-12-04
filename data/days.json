@@ -1,5 +1,1238 @@
 [
  {
+  "date": "2026-12-04",
+  "dateLabel": "Friday 4 December 2026",
+  "readMins": 6,
+  "asOf": "US & Europe: Thursday 3 Dec close · Asia: Kospi Friday 4 Dec close, Nikkei and Hang Seng Thursday 3 Dec close · Bitcoin: Wednesday 2 Dec close",
+  "sixty": [
+   "US shares ended almost unchanged on Thursday, with the S&P 500 up 0.06% to 7,405.98, as cybersecurity shares surged after an NSA encryption warning and Salesforce and banks fell.",
+   "The same warning pushed bitcoin to a two-year low near $51,000, and on Friday a report that OpenAI is missing revenue goals sent the Kospi down 5.16%.",
+   "Brent fell 2.51% to $92.94 on rising US supply despite Hormuz attacks, and today's jobs report at 13:30 Dublin is the last big test before the Fed is expected to hike on 9 December."
+  ],
+  "markets": [
+   {
+    "group": "United States",
+    "items": [
+     {
+      "name": "S&P 500",
+      "sym": "%5EGSPC",
+      "value": "7,405.98",
+      "hist": [
+       7353.73,
+       7376.8599,
+       7549.9399,
+       7520.9302,
+       7619.3799,
+       7592.3999,
+       7561.6699,
+       7416.5898,
+       7340.5298,
+       7323.6299,
+       7175.8301,
+       6910.3901,
+       7237.1699,
+       7201.0898,
+       7182.7798,
+       7297.4902,
+       7344.73,
+       7404.2002,
+       7401.2598,
+       7405.98
+      ],
+      "chg": 0.06,
+      "note": "Edged up as cybersecurity shares rose and offset a sell-off in banks"
+     },
+     {
+      "name": "Nasdaq Composite",
+      "sym": "%5EIXIC",
+      "value": "24,773.02",
+      "hist": [
+       24315.0,
+       24579.4297,
+       25253.1406,
+       25065.8691,
+       25466.1895,
+       25366.0898,
+       25136.2695,
+       24509.7598,
+       24328.3809,
+       24429.8809,
+       23879.1992,
+       22617.7305,
+       24089.5605,
+       23733.5391,
+       23585.8008,
+       24129.5,
+       24479.2109,
+       24800.0508,
+       24689.0098,
+       24773.0195
+      ],
+      "chg": 0.34,
+      "note": "Rose as cybersecurity and chip shares gained despite Salesforce and Nvidia weakness"
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "%5EDJI",
+      "value": "51,156.87",
+      "hist": [
+       51523.0586,
+       51285.7305,
+       52389.75,
+       52231.8906,
+       52486.4883,
+       52297.0898,
+       52347.5508,
+       51608.1719,
+       50759.4219,
+       50198.1719,
+       49097.0586,
+       48147.3281,
+       49595.3086,
+       50018.6992,
+       50182.9492,
+       50774.9414,
+       50823.7305,
+       50935.3281,
+       51257.3203,
+       51156.8711
+      ],
+      "chg": -0.2,
+      "note": "Fell as Salesforce dropped on weak guidance and bank shares slid"
+     }
+    ]
+   },
+   {
+    "group": "Europe",
+    "items": [
+     {
+      "name": "Stoxx Europe 600",
+      "sym": "%5ESTOXX",
+      "value": "656.67",
+      "hist": [
+       648.33,
+       656.52,
+       658.32,
+       663.05,
+       664.01,
+       664.14,
+       662.31,
+       650.72,
+       644.05,
+       638.41,
+       625.65,
+       636.97,
+       632.74,
+       626.03,
+       636.98,
+       643.85,
+       643.92,
+       648.76,
+       656.02,
+       656.67
+      ],
+      "chg": 0.1,
+      "note": "Barely moved as chipmakers rose and banks fell before the US jobs report"
+     },
+     {
+      "name": "IBEX 35",
+      "sym": "%5EIBEX",
+      "value": "19,590.00",
+      "hist": [
+       19369.5,
+       19742.5,
+       19936.4004,
+       20027.9004,
+       19965.5,
+       20020.0996,
+       19946.5996,
+       19625.3008,
+       19373.3008,
+       19186.1992,
+       18873.0996,
+       19181.0996,
+       19015.8008,
+       18635.8008,
+       19057.9004,
+       19386.5996,
+       19394.0996,
+       19469.3008,
+       19647.0996,
+       19590.0
+      ],
+      "chg": -0.29,
+      "note": "Slipped as Spanish banks lost ground"
+     },
+     {
+      "name": "DAX",
+      "sym": "%5EGDAXI",
+      "value": "25,812.68",
+      "hist": [
+       25820.3594,
+       26267.1895,
+       26347.4492,
+       26662.7695,
+       26771.8809,
+       26749.9492,
+       26598.6406,
+       26045.3691,
+       25736.2402,
+       25463.8105,
+       24802.7793,
+       25337.2695,
+       25017.8105,
+       24702.1309,
+       25215.5195,
+       25441.2402,
+       25373.6797,
+       25558.8008,
+       25801.2402,
+       25812.6797
+      ],
+      "chg": 0.04,
+      "note": "Almost flat, with chip gains offset by weaker banks"
+     },
+     {
+      "name": "Euro Stoxx 50",
+      "sym": "%5ESTOXX50E",
+      "value": "6,221.01",
+      "hist": [
+       6170.4902,
+       6290.4502,
+       6327.8701,
+       6393.3901,
+       6398.98,
+       6386.8599,
+       6348.3501,
+       6212.1099,
+       6154.3901,
+       6113.8599,
+       5941.9502,
+       6074.4702,
+       6003.7598,
+       5894.46,
+       6014.7402,
+       6089.2002,
+       6092.0898,
+       6137.3599,
+       6210.5898,
+       6221.0098
+      ],
+      "chg": 0.17,
+      "note": "Edged up, helped by chip-linked shares"
+     }
+    ]
+   },
+   {
+    "group": "Asia",
+    "items": [
+     {
+      "name": "Nikkei 225",
+      "sym": "%5EN225",
+      "value": "59,993.66",
+      "hist": [
+       57434.7695,
+       58775.5,
+       60459.5781,
+       61248.5898,
+       60819.3594,
+       61142.3516,
+       59662.0195,
+       58860.4297,
+       59024.2812,
+       59444.2109,
+       56436.6484,
+       58644.6289,
+       57011.6211,
+       57499.1602,
+       58711.1094,
+       60070.75,
+       60355.8516,
+       60632.7305,
+       61609.8984,
+       59993.6602
+      ],
+      "chg": -2.62,
+      "note": "Rose on Thursday as chip shares stayed strong; the file shows Thursday's close"
+     },
+     {
+      "name": "Kospi",
+      "sym": "%5EKS11",
+      "value": "5,258.95",
+      "hist": [
+       5018.8501,
+       5239.1299,
+       5375.3599,
+       5342.73,
+       5290.5298,
+       5100.5,
+       4968.48,
+       5067.4399,
+       5137.8901,
+       4869.96,
+       4708.54,
+       5006.0298,
+       4697.5098,
+       4711.21,
+       4915.6802,
+       5221.1699,
+       5284.5801,
+       5348.8599,
+       5518.27,
+       5258.9502
+      ],
+      "chg": -4.7,
+      "note": "Fell hard on Friday after a report that OpenAI is missing revenue targets hit Samsung and SK hynix"
+     },
+     {
+      "name": "Hang Seng",
+      "sym": "%5EHSI",
+      "value": "22,536.62",
+      "hist": [
+       24481.8594,
+       24448.9492,
+       24557.0391,
+       24315.9199,
+       24008.5508,
+       23637.5996,
+       23753.8398,
+       23508.1699,
+       23294.75,
+       22841.6191,
+       22410.8008,
+       22383.7402,
+       22219.6504,
+       21966.0098,
+       22226.8809,
+       22694.7695,
+       22902.4297,
+       22800.8906,
+       22663.3496,
+       22536.6191
+      ],
+      "chg": -0.56,
+      "note": "Slipped on Thursday; the file shows Thursday's close"
+     }
+    ]
+   },
+   {
+    "group": "Rates & currencies",
+    "items": [
+     {
+      "name": "US 10-year yield",
+      "sym": "%5ETNX",
+      "value": "5.08%",
+      "hist": [
+       4.837,
+       4.859,
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076
+      ],
+      "chgText": "0bp",
+      "dir": 0,
+      "note": "Unchanged on the day as traders waited for the jobs report"
+     },
+     {
+      "name": "EUR/USD",
+      "sym": "EURUSD%3DX",
+      "value": "1.0844",
+      "hist": [
+       1.1228,
+       1.1147,
+       1.1222,
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844
+      ],
+      "chg": -0.13,
+      "note": "Euro softened as the dollar firmed ahead of US payrolls"
+     },
+     {
+      "name": "Dollar index",
+      "sym": "DX-Y.NYB",
+      "value": "105.04",
+      "hist": [
+       101.55,
+       102.3,
+       101.65,
+       102.23,
+       102.91,
+       103.17,
+       103.41,
+       103.55,
+       103.49,
+       103.86,
+       103.9,
+       103.81,
+       104.32,
+       103.81,
+       103.67,
+       104.01,
+       104.39,
+       104.72,
+       104.84,
+       105.04
+      ],
+      "chg": 0.19,
+      "note": "Firmed as strong US services data kept Fed hike bets high"
+     }
+    ]
+   },
+   {
+    "group": "Commodities & crypto",
+    "items": [
+     {
+      "name": "Brent crude",
+      "sym": "BZ%3DF",
+      "value": "$92.94",
+      "hist": [
+       98.29,
+       98.32,
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94
+      ],
+      "chg": -2.51,
+      "note": "Fell as a big US stock build and record US output outweighed Hormuz attacks"
+     },
+     {
+      "name": "WTI crude",
+      "sym": "CL%3DF",
+      "value": "$84.36",
+      "hist": [
+       90.52,
+       90.83,
+       86.85,
+       86.04,
+       86.53,
+       88.74,
+       88.56,
+       85.72,
+       86.01,
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36
+      ],
+      "chg": -3.02,
+      "note": "Fell more than Brent on the same US inventory build"
+     },
+     {
+      "name": "Gold",
+      "sym": "GC%3DF",
+      "value": "$3,770.90",
+      "hist": [
+       4113.5,
+       4074.8999,
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.8999,
+       3685.5,
+       3515.3999,
+       3651.3999,
+       3561.8999,
+       3535.8,
+       3639.6001,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.8999
+      ],
+      "chg": 2.48,
+      "note": "Jumped as a safe haven after fresh tanker attacks near Hormuz"
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "value": "$58,868",
+      "hist": [
+       68249.2734,
+       64128.0508,
+       65305.0625,
+       64855.8438,
+       64893.9453,
+       62987.2656,
+       61901.8203,
+       58798.9805,
+       60094.0898,
+       61161.9102,
+       61210.9844,
+       59747.7656,
+       60378.1992,
+       60494.7109,
+       59866.3711,
+       59321.4219,
+       59959.4844,
+       59535.6602,
+       59621.582,
+       58867.9922
+      ],
+      "chg": -1.26,
+      "note": "Wednesday close in the file; the NSA encryption warning then pushed it sharply lower on Thursday"
+     }
+    ]
+   }
+  ],
+  "stories": [
+   {
+    "id": "openai-miss",
+    "kicker": "AI",
+    "title": "OpenAI revenue miss shakes AI shares and sends the Kospi down 5%",
+    "chain": [
+     "The Wall Street Journal reported that OpenAI is falling short of its fourth-quarter revenue goal",
+     "Investors worried about the companies tied to its huge computing bills, such as Oracle and Nvidia",
+     "Oracle and Nvidia fell after hours, and Samsung and SK hynix dragged the Kospi down 5.16% to 5,233.63",
+     "The AI rally now depends on proof that customers will pay enough to cover the spending"
+    ],
+    "depth": {
+     "simple": "OpenAI, the maker of ChatGPT, has promised to spend hundreds of billions of dollars on computing power. That only works if its sales grow fast. A newspaper report says its sales are about a fifth below its own target. Companies that sell OpenAI the chips and cloud space, like Nvidia and Oracle, fell after the report. South Korea's market is packed with chipmakers, so the Kospi dropped more than 5% on Friday.",
+     "standard": "The WSJ reported that OpenAI's annualised revenue was about $50 billion at the end of November, nearly 20% below its internal plan, with growth flat since September. Oracle, which has a $300 billion cloud deal with OpenAI, fell more than 3% after hours and Nvidia nearly 3%. The Kospi closed down 5.16% at 5,233.63 after seven straight gains, and Korea's exchange paused program trading during the session. Samsung and SK hynix make up about half of the index. These are media reports based on unnamed sources, not company filings.",
+     "pro": "The channel is financing, not demand today: OpenAI's roughly $750 billion of compute commitments are only credible if revenue compounds, so a flat growth line raises counterparty risk for Oracle, CoreWeave and chip suppliers that built capacity against those contracts. The Kospi is a concentrated way to hold that risk because two memory makers are about half of its value, which turned a US after-hours move into a 5% drop and a sidecar halt. Professionals are watching Oracle's date for results, OpenAI's response and any change in its IPO timing, reportedly pushed to 2027."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Forbes Australia: OpenAI investors Nvidia and Oracle fall after AI giant misses revenue target",
+      "u": "https://www.forbes.com.au/news/investing/nvidia-and-oracle-fall-after-openai-giant-misses-revenue-target/"
+     },
+     {
+      "l": "Seoul Economic Daily: KOSPI plunges on OpenAI shock",
+      "u": "https://en.sedaily.com/market/2026/12/04/kospi-plunges-on-openai-shock-samsung-sk-hynix-swing-to-3"
+     },
+     {
+      "l": "MoneyToday: Foreign investors turn net sellers as OpenAI shock sends KOSPI tumbling",
+      "u": "https://www.mt.co.kr/en/stock/2026/12/04/2026120413384697494"
+     }
+    ]
+   },
+   {
+    "id": "nsa-bitcoin",
+    "kicker": "Crypto & security",
+    "title": "NSA encryption warning pushes bitcoin to a two-year low",
+    "chain": [
+     "The NSA warned that findings by AI companies, plus quantum computing, threaten today's encryption",
+     "Bitcoin relies on the same kind of cryptography, so traders sold it hard",
+     "Bitcoin fell about 14% to near $51,000 on Thursday, a two-year low, while cybersecurity shares jumped",
+     "Anthropic shares rose 8.3% to a record close of $121.04 as investors rotated into security themes"
+    ],
+    "depth": {
+     "simple": "Bitcoin and most websites protect data with maths problems that are hard to solve. The NSA said new findings from AI companies, together with quantum computers, could one day make some of those problems easier. It also said there is no immediate, widespread threat. Still, bitcoin fell about 14% to roughly $51,000, its lowest in two years, and shares of security companies jumped. The bitcoin price in the table is Wednesday's close, from before the drop.",
+     "standard": "On Wednesday the NSA, CISA and the White House cyber office said AI-company discoveries and quantum risks pose a significant threat to cryptography and urged a faster move to post-quantum encryption, while saying the threat is not immediate. Bitcoin fell from above $59,000 to about $51,000 on Thursday, its lowest since August 2024, and CrowdStrike and Palo Alto Networks rose more than 13%. Anthropic closed up 8.3% at $121.04, a record. Reports tie the warning to disclosures from OpenAI and Anthropic. Price figures for bitcoin on Thursday vary by source.",
+     "pro": "Bitcoin and Ethereum use elliptic-curve signatures, which are the part quantum attacks would target, so the market priced a tail risk it had mostly ignored. The official statement is deliberately calm, which suggests the sell-off is about how fast the network could migrate to post-quantum signatures, not about a break today. Cybersecurity shares priced the opposite: a long upgrade cycle for governments and banks. Some commentators think the cyber rally overshoots. Watch for protocol-upgrade proposals, exchange outflows and whether the S&P 500's shrug persists if bitcoin keeps falling."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Quartz: Bitcoin hits two-year low after NSA warns AI threatens encryption",
+      "u": "https://qz.com/bitcoin-two-year-low-nsa-ai-encryption-warning-120326"
+     },
+     {
+      "l": "CBS News: Bitcoin is tanking amid rising quantum computing risks",
+      "u": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/"
+     },
+     {
+      "l": "Motley Fool: The NSA just lit a fire under cyber stocks",
+      "u": "https://www.fool.com/investing/2026/12/03/the-nsa-just-lit-a-fire-under-cyber-stocks/"
+     }
+    ],
+    "disclosure": "This brief is written by Claude, which is made by Anthropic. It covers Anthropic like any other company and takes no view on buying the shares."
+   },
+   {
+    "id": "wall-street-thu",
+    "kicker": "Markets",
+    "title": "S&P 500 edges up as cyber shares rise and Salesforce slips",
+    "chain": [
+     "Cybersecurity shares surged after the NSA encryption warning",
+     "Salesforce fell on weak guidance and bank shares slid, which weighed on the Dow",
+     "The Nasdaq rose 0.34% to 24,773.02 and the S&P 500 gained 0.06% to 7,405.98, while the Dow fell 0.20% to 51,156.87",
+     "Huang's nearly four-hour Senate hearing moved Nvidia only about 1%, so the market now waits for the jobs report"
+    ],
+    "depth": {
+     "simple": "US shares ended almost unchanged. Security companies jumped after the NSA warning, which pushed the Nasdaq up. Salesforce, a big software company, fell after giving a weak outlook, and that pulled down the Dow. Nvidia's boss, Jensen Huang, spent almost four hours answering senators' questions about chip sales to China. The share price barely reacted.",
+     "standard": "The S&P 500 closed at 7,405.98 (+0.06%), the Nasdaq at 24,773.02 (+0.34%) and the Dow at 51,156.87 (-0.20%), ending the Dow's seven-day winning run. Salesforce guided fourth-quarter adjusted EPS of $3.39-$3.41 against about $3.55 expected, and one source puts its Thursday close down 4.8%, a smaller fall than the 11% after-hours drop. Docusign and Guidewire also fell. Huang's hearing ended with Nvidia about 1% lower, and the committee voted to subpoena Commerce Secretary Howard Lutnick.",
+     "pro": "Index-level calm hid heavy rotation: cyber and quantum names rallied on a policy headline while software, which has to show AI is monetising, sold off on Salesforce's guide. With the 10-year at 5.08%, the market is giving little credit for anything except near-term earnings visibility. The Huang hearing removed one tail risk without resolving the SEC probe or the Lutnick subpoena. Next test: payrolls and the Fed's 9 December decision."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Motley Fool: Stock Market Today, Dec. 3",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+     },
+     {
+      "l": "CBS News: Huang faces skeptical senators",
+      "u": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+     },
+     {
+      "l": "Yahoo Finance: Salesforce stock falls sharply after guidance miss",
+      "u": "https://finance.yahoo.com/markets/article/salesforce-stock-falls-sharply-after-q4-revenue-profit-guidance-miss-estimates-211629593.html"
+     }
+    ]
+   },
+   {
+    "id": "jobs-fed",
+    "kicker": "Rates",
+    "title": "Jobs report today decides how sure a Fed hike really is",
+    "chain": [
+     "ISM services rose to 55.8 and weekly jobless claims fell to 181,000, signs of a firm economy",
+     "Firm data keeps a quarter-point Fed hike on 9 December about 92% priced",
+     "The 10-year yield stayed at 5.08% and the dollar index rose 0.19% to 105.04",
+     "Today's payrolls, expected near 86,000-90,000, can nudge that bet either way"
+    ],
+    "depth": {
+     "simple": "The Fed is expected to raise interest rates next week. Thursday's data did not argue against that: the services economy grew faster than forecast, and fewer people than at any time since 1969 applied for jobless benefits. Today at 13:30 Dublin time the US publishes November jobs numbers. Economists expect about 90,000 new jobs and unemployment of 4.1%.",
+     "standard": "ISM services rose 1.3 points to 55.8 against 54.7 expected, and jobless claims fell to 181,000, the lowest since May 1969. Futures put the chance of a 25bp hike on 9 December at about 92%. Consensus for November payrolls is 86,000-90,000 after October's 165,000, with unemployment at 4.1%. ADP showed 76,000 private jobs, but it often differs from the official figure. Challenger job cuts rose to 75,321, up 71% from October.",
+     "pro": "The report matters less for the December decision, which is nearly priced, than for the guidance: a strong print supports a higher path into 2027 and more pressure on long-duration equities at a 10-year near 5.1%. A weak print would test whether the market treats bad jobs news as relief or as a growth scare given inflation. Mixed signals, such as record-low claims but rising layoffs announcements, make revisions and wage growth the details to watch."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Admiral Markets: NFP preview 4 December 2026",
+      "u": "https://admiralmarkets.com/education/articles/fundamental-analysys/nonfarm-payrolls-preview-4-december-2026"
+     },
+     {
+      "l": "Stock Titan: November 2026 jobs report preview",
+      "u": "https://www.stocktitan.net/articles/november-2026-jobs-report-preview"
+     },
+     {
+      "l": "Motley Fool: Stock Market Today, Dec. 3",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+     }
+    ]
+   },
+   {
+    "id": "oil-gold-hormuz",
+    "kicker": "Geopolitics",
+    "title": "Oil falls on US supply even as Hormuz attacks continue",
+    "chain": [
+     "Iran says more tankers hit mines in the Strait of Hormuz, and a US-Iran deal looks stalled",
+     "Gold rose 2.48% to $3,770.90 as investors sought safety",
+     "Meanwhile a 3.3 million barrel US stock build and record US output weighed on crude",
+     "Brent fell 2.51% to $92.94, and the IEA expects a fourth-quarter surplus"
+    ],
+    "depth": {
+     "simple": "Fighting near the Strait of Hormuz, a key route for oil tankers, continues. Iran says more ships hit sea mines, though those claims are not independently confirmed, and talks with the US look stuck. Yet oil fell, because the US has more oil in storage than expected and is producing record amounts. Gold, which investors buy in scary times, jumped.",
+     "standard": "Brent settled at $92.94 (-2.51%) and WTI at $84.36 (-3.02%) after EIA data showed a 3.3 million barrel crude build and record US production. Kpler data show Hormuz flows at about 53% of pre-war volume. Iran claims more mine strikes; Saudi Arabia intercepted a Houthi missile over Riyadh. Gold rose 2.48%. The IEA said the market should swing into surplus in the fourth quarter as Gulf exports recover faster than demand.",
+     "pro": "Two forces pull against each other: a physical disruption that raises the risk premium and a rising US supply response that caps price. Prices are falling because inventory data is verified while Iran's mine claims are not. A diplomatic stalemate keeps the tail alive, which is why gold bid while crude fell. For Europe, Brent near $93 still feeds into energy costs and ECB inflation projections. Watch verified Hormuz flow data, tanker insurance rates and any US-Iran talks."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Energy / ECB"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Quartz: Oil slides over 2% as U.S. crude buildup outweighs Hormuz fears",
+      "u": "https://qz.com/oil-slides-us-crude-buildup-hormuz-shipping-fears-120326"
+     },
+     {
+      "l": "Al Jazeera: Iran war live",
+      "u": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
+     },
+     {
+      "l": "TT News: Oil prices ease as traders assess fighting over Hormuz",
+      "u": "https://www.ttnews.com/articles/oil-prices-fighting-hormuz"
+     }
+    ]
+   },
+   {
+    "id": "europe-ecb",
+    "kicker": "Europe",
+    "title": "Europe stalls near a two-week high before the ECB meets",
+    "chain": [
+     "Chip shares rose in Europe while bank shares fell",
+     "The Stoxx 600 rose 0.10% to 656.67 and the IBEX 35 fell 0.29% to 19,590.00",
+     "Traders still expect both the Fed and the ECB to raise rates this month",
+     "The ECB decides on 17 December, so oil and inflation data stay in focus"
+    ],
+    "depth": {
+     "simple": "European shares barely moved. Chip-linked companies gained, banks lost ground, and Spain's IBEX 35 slipped. Investors expect the European Central Bank to raise interest rates by a quarter of a percentage point on 17 December, so they are waiting for the US jobs report before taking bigger bets.",
+     "standard": "The Stoxx 600 closed at 656.67 (+0.10%), the DAX at 25,812.68 (+0.04%), the Euro Stoxx 50 at 6,221.01 (+0.17%) and the IBEX 35 at 19,590.00 (-0.29%). EUR/USD slipped 0.13% to 1.0844. A 25bp ECB hike on 17 December is widely expected according to LSEG data. Spain's PP and Vox have not been reported to have agreed a government.",
+     "pro": "Europe is trading sector rotation, not direction: semiconductors and equipment led while banks, which had run on hike expectations, gave some back. A firmer dollar and Brent near $93 keep imported inflation in the ECB's mind, and a Fed hike next week would narrow the room for the ECB to wait. For the IBEX, weight in banks makes it more sensitive to rate-path swings than the Euro Stoxx 50."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "ECB / IBEX"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Euronext: European market reports",
+      "u": "https://live.euronext.com/en/financial-news"
+     },
+     {
+      "l": "BigGo Finance: European stocks stall near two-week high",
+      "u": "https://finance.biggo.com/news/78775a47-252d-41ab-961d-dc3e809e1324"
+     }
+    ]
+   }
+  ],
+  "number": {
+   "value": "5.16%",
+   "label": "Kospi fall on Friday to 5,233.63",
+   "context": "It ended a seven-day winning run after a report that OpenAI is missing revenue targets. Samsung and SK hynix are about half the index, so AI worries move it sharply."
+  },
+  "word": {
+   "term": "Counterparty risk",
+   "def": "The risk that the other side of a deal cannot pay what it owes. It matters when one customer, such as OpenAI, has promised huge payments to its suppliers.",
+   "inToday": "Oracle and Nvidia fell because they rely on OpenAI being able to pay for computing power."
+  },
+  "threads": [
+   {
+    "id": "ai-selloff",
+    "name": "AI sell-off",
+    "status": "Building",
+    "events": [
+     {
+      "d": "30 Nov",
+      "t": "S&P 500 +0.65%, Nasdaq +1.45%, but worst November since 2008"
+     },
+     {
+      "d": "1 Dec",
+      "t": "S&P 500 +0.81% to 7,404.20 and Nasdaq +1.31%, a third straight gain, despite the 10-year yield at 5.05%"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Nasdaq -0.45% while the Dow rose a seventh day; Salesforce falls about 11% after hours on soft guidance"
+     },
+     {
+      "d": "3 Dec",
+      "t": "S&P 500 +0.06% to 7,405.98 and Nasdaq +0.34%; WSJ report that OpenAI misses revenue goal follows after hours"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Kospi -5.16% to 5,233.63 on the OpenAI report",
+      "today": true
+     },
+     {
+      "d": "4 Dec",
+      "t": "US jobs report, 13:30 Dublin",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "nvidia-ceo",
+    "name": "Nvidia under pressure",
+    "status": "Building",
+    "events": [
+     {
+      "d": "27 Nov",
+      "t": "Chip shares rebound as the Philadelphia semiconductor index rises about 4.7%; SEC accounting probe still open"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Nvidia +1.4%, still down 30%+ in a month; new compliance chief reports to Huang; SEC probe open"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Huang testifies 8+ hours to House committees; Trump floats a government stake; Nvidia +2.7%"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Nvidia -3% on scrutiny of chip flows to China; one outlet says Huang's Senate statement drops a compliance line"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Huang testifies nearly 4 hours at Senate Banking; Nvidia about -1%; committee votes to subpoena Lutnick",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "SEC probe still open; Lutnick subpoena",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "fed-hikes",
+    "name": "Fed hiking again",
+    "status": "Building",
+    "events": [
+     {
+      "d": "27 Nov",
+      "t": "10-year yield +9bp to 4.94%; December hike about 98% priced (CME FedWatch)"
+     },
+     {
+      "d": "30 Nov",
+      "t": "10-year yield -1bp to 4.92%; dollar index +0.37%; December hike about 98% priced"
+     },
+     {
+      "d": "1 Dec",
+      "t": "10-year yield +13bp to 5.05% on hike expectations; dollar index +0.32%"
+     },
+     {
+      "d": "2 Dec",
+      "t": "ADP 76,000 vs about 80,000 expected; 10-year yield +2bp to 5.08%; December hike about 91% priced"
+     },
+     {
+      "d": "3 Dec",
+      "t": "ISM services 55.8 vs 54.7 expected, claims 181,000; 10-year at 5.08%; December hike about 92% priced",
+      "today": true
+     },
+     {
+      "d": "4 Dec",
+      "t": "US jobs report 13:30 Dublin; Fed decision 9 Dec 19:00 Dublin",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "hormuz",
+    "name": "Iran and the Strait of Hormuz",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "29 Nov",
+      "t": "OPEC+ sets no 2027 quotas, defers to June 2027; Brent $95.44 on Friday; Iran mine claims unverified"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Oil's first monthly drop since June; Brent Feb $90.44, then up on tanker attacks Tuesday"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Iran reports mined tankers and threatens a response to a US blockade; WTI +4.87% to $86.41; claims unverified"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Brent +0.57% to $95.33 and WTI +0.67% to $86.99, after Tuesday's near-5% jump; Iran claims unverified"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Brent -2.51% to $92.94 and WTI -3.02% on US stock build; Iran claims more mine strikes; flows about 53% of normal (Kpler)",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Verified flow data or US-Iran talks would move oil",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-ipo",
+    "name": "Anthropic IPO",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "ANT reported at about $82.79 at Wednesday's close, still below the $83 IPO price (one source; others differ)"
+     },
+     {
+      "d": "27 Nov",
+      "t": "ANT +11% to $91.88, back above the $83 IPO price (secondary reports)"
+     },
+     {
+      "d": "30 Nov",
+      "t": "ANT +16% to $106.45, highest close since the IPO (secondary reports)"
+     },
+     {
+      "d": "1 Dec",
+      "t": "ANT swings after Monday's jump: reports say an intraday high of $112.34, or a 3% fall; close unconfirmed"
+     },
+     {
+      "d": "3 Dec",
+      "t": "ANT +8.3% to a record close of $121.04 on the cyber rally; Nasdaq-100 entry reported for 21 Dec",
+      "today": true
+     },
+     {
+      "d": "21 Dec",
+      "t": "Reported Nasdaq-100 inclusion",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "gold-slide",
+    "name": "Gold's slide",
+    "status": "Resolved",
+    "events": [
+     {
+      "d": "24 Nov",
+      "t": "Gold -2.45% to $3,561.90, giving back Monday's bounce"
+     },
+     {
+      "d": "26 Nov",
+      "t": "Gold +1.81% to $3,599.80 after falling on rate-hike worries"
+     },
+     {
+      "d": "27 Nov",
+      "t": "Gold +2.94% to $3,639.60 even as the 10-year yield rose 9bp"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Gold -1.04% to $3,627.70 as the 10-year yield rises above 5%"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Gold +1.43% to $3,679.50 as weak ADP data eased hike worries, despite the 10-year at 5.08%"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Gold +2.48% to $3,770.90 on Hormuz safe-haven demand, well above the November lows",
+      "today": true
+     }
+    ]
+   },
+   {
+    "id": "asia-stress",
+    "name": "Asia market stress",
+    "status": "Building",
+    "events": [
+     {
+      "d": "27 Nov",
+      "t": "Kospi +4.16% and Nikkei +2.10% on Friday after Wednesday's Kospi -6%"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Kospi +4.87% to 5,155.03 on stabilization-fund hopes; Nikkei +2.26% above 60,000"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Kospi +0.88% to 5,331.10 and Nikkei +0.46% to 60,631.01; Hang Seng -0.44% on Tuesday"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Kospi +2.69% to 5,492.93 and Nikkei +1.66% to 61,637.60 on chip shares; Hang Seng -0.6% on Wednesday"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Kospi -5.16% to 5,233.63 after seven gains; Korea pauses program trading during the session",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do foreign investors keep selling Korean chip shares?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tariffs",
+    "name": "US tariff proposal",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "USTR proposes Section 301 tariffs on 14 economies; rates reported up to 15% for the EU and 20% for China, unconfirmed"
+     },
+     {
+      "d": "Next",
+      "t": "Final rates and start date (reportedly January) still unconfirmed",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ecb-hike",
+    "name": "ECB tightening",
+    "status": "Building",
+    "events": [
+     {
+      "d": "27 Nov",
+      "t": "Spain flash inflation falls to 4.1% from 4.9%; core 2.6%"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Lagarde: a measured approach remains appropriate; 17 Dec hike fully priced (Reuters)"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Euro-area inflation 3.7% vs 4.0% and 3.8-3.9% expected; core 2.4%; a 17 Dec hike is still expected"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Stoxx 600 +1.12% and Euro Stoxx 50 +1.19%; ECB 25bp hike on 17 Dec still widely expected (LSEG)"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Stoxx 600 +0.10%; both the Fed and ECB expected to hike this month",
+      "today": true
+     },
+     {
+      "d": "17 Dec",
+      "t": "ECB decision and new projections",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "spain-politics",
+    "name": "Spain after the election",
+    "status": "Building",
+    "events": [
+     {
+      "d": "29 Nov",
+      "t": "PP wins about 132 seats, Vox 52; Sánchez concedes"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Sánchez resigns as PSOE leader; IBEX 35 +0.04%"
+     },
+     {
+      "d": "1 Dec",
+      "t": "IBEX 35 +0.39% to 19,469.30; PP-Vox talks not yet reported to have started"
+     },
+     {
+      "d": "Next",
+      "t": "PP and Vox must agree a government deal",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-software",
+    "name": "AI software spending",
+    "status": "Building",
+    "events": [
+     {
+      "d": "2 Dec",
+      "t": "Salesforce beats on revenue ($11.63bn, +13%) but guides below forecasts; shares -10.9% after hours"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Salesforce closes down about 5% on weak guidance; Docusign and Guidewire also fall",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do other software shares follow Salesforce lower?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "openai-miss",
+    "name": "OpenAI revenue worries",
+    "status": "Building",
+    "events": [
+     {
+      "d": "3 Dec",
+      "t": "WSJ: OpenAI annualised revenue about $50bn, nearly 20% below Q4 target; Oracle and Nvidia fall after hours"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Samsung and SK hynix lead the Kospi down 5.16%",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does OpenAI respond, and what does Oracle say about the contract?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "crypto-quantum",
+    "name": "Encryption scare and bitcoin",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "2 Dec",
+      "t": "Bitcoin closes at $58,868 (-1.26%)"
+     },
+     {
+      "d": "3 Dec",
+      "t": "NSA, CISA warn AI and quantum threaten encryption; bitcoin falls about 14% to near $51,000, a two-year low; cyber shares +13%",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do wallets and exchanges announce post-quantum upgrades?",
+      "next": true
+     }
+    ]
+   }
+  ],
+  "meter": {
+   "value": 58,
+   "label": "AI doubts return",
+   "summary": "A report that OpenAI is missing revenue goals hit Oracle, Nvidia and the Kospi, and bitcoin fell on the encryption scare. But US indices held up and Anthropic closed at a record, so the doubts are about who gets paid, not about AI demand ending.",
+   "deflating": [
+    "WSJ: OpenAI revenue is nearly 20% below its Q4 target, with growth flat since September",
+    "The Kospi fell 5.16% as Samsung and SK hynix sold off",
+    "Oracle and Nvidia fell after hours on exposure to OpenAI's spending plans",
+    "Salesforce guided below forecasts, adding doubt about AI software spending"
+   ],
+   "inflating": [
+    "The S&P 500 and Nasdaq still rose on Thursday",
+    "Anthropic closed at a record $121.04 on the cyber rally",
+    "ISM services rose to 55.8, showing a firm economy",
+    "Cybersecurity demand is rising on AI-related threats"
+   ]
+  },
+  "calendar": [
+   {
+    "day": "Fri 4",
+    "date": "2026-12-04",
+    "items": [
+     {
+      "what": "US November jobs report",
+      "why": "Last big data point before the Fed decides; consensus is about 86,000-90,000 jobs and 4.1% unemployment",
+      "time": "13:30 Dublin",
+      "link": "https://www.bls.gov/schedule/news_release/empsit.htm"
+     },
+     {
+      "what": "Kospi and Korean chip shares after Friday's fall",
+      "why": "Tests whether the OpenAI-driven sell-off spreads to other Asian chip markets"
+     }
+    ]
+   },
+   {
+    "day": "Wed 9",
+    "date": "2026-12-09",
+    "items": [
+     {
+      "what": "Federal Reserve rate decision",
+      "why": "A quarter-point hike is about 92% priced",
+      "time": "19:00 Dublin",
+      "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+     }
+    ]
+   }
+  ],
+  "call": {
+   "id": "2026-12-04-nasdaq-mon",
+   "question": "Will the Nasdaq Composite close higher on Monday 7 Dec than Thursday's 24,773.02?",
+   "options": [
+    "Higher on Monday",
+    "Lower or flat on Monday"
+   ],
+   "resolvesLabel": "Tuesday's brief"
+  },
+  "resolutions": [
+   {
+    "id": "2026-12-03-nasdaq-fri",
+    "question": "Will the Nasdaq Composite close higher on Thursday 3 Dec than Wednesday's 24,689.01?",
+    "answer": "Higher on Thursday",
+    "note": "The Nasdaq closed at 24,773.02 on Thursday, up 0.34%."
+   },
+   {
+    "id": "2026-12-02-yield-thu",
+    "question": "Will the US 10-year yield close above 5.05% on Thursday 3 Dec?",
+    "answer": "Above 5.05% on Thursday",
+    "note": "The 10-year yield closed at 5.08% (5.076%) on Thursday, above 5.05%."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Kospi fell 5.16% on an OpenAI revenue report while the S&P 500 barely moved on Thursday. What best explains the size of the Korean drop?",
+    "o": [
+     "OpenAI is a Korean company, so its news is domestic news",
+     "Korea's central bank raised interest rates by a full point on Friday",
+     "Samsung and SK hynix make up about half of the index, so one AI worry hits it directly",
+     "The Kospi fell because the US jobs report was weak"
+    ],
+    "a": 2,
+    "why": "Two memory chipmakers are about half the index value, so AI spending worries hit it more than a broad index like the S&P 500. The jobs report had not been published yet, and OpenAI is American."
+   },
+   {
+    "q": "Brent fell 2.51% to $92.94 even though Iran claimed more tanker mine strikes. Which factor mattered more for the price that day?",
+    "o": [
+     "Gold's jump, which pulled money out of oil",
+     "Verified US data: a 3.3 million barrel stock build and record US production",
+     "The IEA confirming that Hormuz flows were back to normal",
+     "A drop in the dollar index, which makes oil cheaper to buy"
+    ],
+    "a": 1,
+    "why": "Hard inventory and production data outweighed unverified Iranian claims. Flows are still near 53% of normal, so the IEA did not say they had recovered, and the dollar index actually rose 0.19%."
+   },
+   {
+    "q": "Bitcoin fell about 14% after an NSA warning about encryption, while the S&P 500 barely moved. Why was bitcoin exposed in particular?",
+    "o": [
+     "Cybersecurity shares rose, which means investors had to sell bitcoin to buy them",
+     "The NSA said bitcoin would be banned in the US",
+     "Higher Fed rate expectations hit bitcoin harder than any other asset",
+     "Bitcoin's transactions rely on cryptography of the kind the warning concerned"
+    ],
+    "a": 3,
+    "why": "Bitcoin signatures use elliptic-curve cryptography, the area the warning concerned. The agencies also said the threat was not immediate, and no ban was mentioned. The rate-expectation link is tempting but yields were unchanged on the day."
+   }
+  ],
+  "coffee": "The AI trade is wobbling not because demand disappeared but because investors now ask whether customers like OpenAI can pay for the spending that suppliers like Oracle and Nvidia are building.",
+  "sources": [
+   {
+    "l": "Motley Fool: Stock Market Today, Dec. 3",
+    "u": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+   },
+   {
+    "l": "Seoul Economic Daily: KOSPI plunges on OpenAI shock",
+    "u": "https://en.sedaily.com/market/2026/12/04/kospi-plunges-on-openai-shock-samsung-sk-hynix-swing-to-3"
+   },
+   {
+    "l": "Quartz: Bitcoin hits two-year low after NSA warning",
+    "u": "https://qz.com/bitcoin-two-year-low-nsa-ai-encryption-warning-120326"
+   },
+   {
+    "l": "Quartz: Oil slides as U.S. crude buildup outweighs Hormuz fears",
+    "u": "https://qz.com/oil-slides-us-crude-buildup-hormuz-shipping-fears-120326"
+   },
+   {
+    "l": "Admiral Markets: NFP preview 4 December 2026",
+    "u": "https://admiralmarkets.com/education/articles/fundamental-analysys/nonfarm-payrolls-preview-4-december-2026"
+   }
+  ]
+ },
+ {
   "date": "2026-12-03",
   "dateLabel": "Thursday 3 December 2026",
   "readMins": 6,
