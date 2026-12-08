@@ -1,5 +1,1279 @@
 [
  {
+  "date": "2026-12-08",
+  "dateLabel": "Tuesday 8 December 2026",
+  "readMins": 6,
+  "asOf": "US & Europe: Monday 7 Dec close · Asia: Nikkei and Kospi Tuesday 8 Dec close, Hang Seng Monday 7 Dec close · Bitcoin: Sunday 6 Dec close",
+  "sixty": [
+   "US shares fell again on Monday, with the S&P 500 down 1.02% to 7,222.54 and the Nasdaq down 1.49%, as Nvidia dropped 5.72% after flagging weak internal controls and Tesla fell about 10% when SpaceX merger talks ended.",
+   "The Fed is about 95% expected to raise rates by a quarter point on Wednesday at 19:00 Dublin, while Bundesbank chief Nagel said an ECB hike on 17 December should not surprise anyone.",
+   "Brent fell 1.9% to $89.89 despite more unverified Iranian tanker claims, bitcoin rebounded 7.88% to $46,409, and Asia bounced on Tuesday with the Kospi up 1.84%."
+  ],
+  "markets": [
+   {
+    "group": "United States",
+    "items": [
+     {
+      "name": "S&P 500",
+      "sym": "%5EGSPC",
+      "value": "7,222.54",
+      "hist": [
+       7549.9399,
+       7520.9302,
+       7619.3799,
+       7592.3999,
+       7561.6699,
+       7416.5898,
+       7340.5298,
+       7323.6299,
+       7175.8301,
+       6910.3901,
+       7237.1699,
+       7201.0898,
+       7182.7798,
+       7297.4902,
+       7344.73,
+       7404.2002,
+       7401.2598,
+       7405.98,
+       7297.0698,
+       7222.54
+      ],
+      "chg": -1.02,
+      "note": "Fell as chip shares dropped again and traders waited for the Fed"
+     },
+     {
+      "name": "Nasdaq Composite",
+      "sym": "%5EIXIC",
+      "value": "23,826.04",
+      "hist": [
+       25253.1406,
+       25065.8691,
+       25466.1895,
+       25366.0898,
+       25136.2695,
+       24509.7598,
+       24328.3809,
+       24429.8809,
+       23879.1992,
+       22617.7305,
+       24089.5605,
+       23733.5391,
+       23585.8008,
+       24129.5,
+       24479.2109,
+       24800.0508,
+       24689.0098,
+       24773.0195,
+       24186.7793,
+       23826.0391
+      ],
+      "chg": -1.49,
+      "note": "Fell more than the Dow because Nvidia and other chip stocks led the drop"
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "%5EDJI",
+      "value": "50,420.61",
+      "hist": [
+       52389.75,
+       52231.8906,
+       52486.4883,
+       52297.0898,
+       52347.5508,
+       51608.1719,
+       50759.4219,
+       50198.1719,
+       49097.0586,
+       48147.3281,
+       49595.3086,
+       50018.6992,
+       50182.9492,
+       50774.9414,
+       50823.7305,
+       50935.3281,
+       51257.3203,
+       51156.8711,
+       50760.7891,
+       50420.6094
+      ],
+      "chg": -0.67,
+      "note": "Fell less than the Nasdaq as it holds fewer tech names"
+     }
+    ]
+   },
+   {
+    "group": "Europe",
+    "items": [
+     {
+      "name": "Stoxx Europe 600",
+      "sym": "%5ESTOXX",
+      "value": "654.99",
+      "hist": [
+       658.32,
+       663.05,
+       664.01,
+       664.14,
+       662.31,
+       650.72,
+       644.05,
+       638.41,
+       625.65,
+       636.97,
+       632.74,
+       626.03,
+       636.98,
+       643.85,
+       643.92,
+       648.76,
+       656.02,
+       656.67,
+       656.6,
+       654.99
+      ],
+      "chg": -0.25,
+      "note": "Slipped as tech and industrial shares fell, Vestas down about 18%"
+     },
+     {
+      "name": "IBEX 35",
+      "sym": "%5EIBEX",
+      "value": "19,498.40",
+      "hist": [
+       19936.4004,
+       20027.9004,
+       19965.5,
+       20020.0996,
+       19946.5996,
+       19625.3008,
+       19373.3008,
+       19186.1992,
+       18873.0996,
+       19181.0996,
+       19015.8008,
+       18635.8008,
+       19057.9004,
+       19386.5996,
+       19394.0996,
+       19469.3008,
+       19647.0996,
+       19590.0,
+       19466.3008,
+       19498.4004
+      ],
+      "chg": 0.16,
+      "note": "Edged up while most European indices fell"
+     },
+     {
+      "name": "DAX",
+      "sym": "%5EGDAXI",
+      "value": "25,799.36",
+      "hist": [
+       26347.4492,
+       26662.7695,
+       26771.8809,
+       26749.9492,
+       26598.6406,
+       26045.3691,
+       25736.2402,
+       25463.8105,
+       24802.7793,
+       25337.2695,
+       25017.8105,
+       24702.1309,
+       25215.5195,
+       25441.2402,
+       25373.6797,
+       25558.8008,
+       25801.2402,
+       25812.6797,
+       25917.0508,
+       25799.3594
+      ],
+      "chg": -0.45,
+      "note": "Fell the most of the big European indices on tech and industrial weakness"
+     },
+     {
+      "name": "Euro Stoxx 50",
+      "sym": "%5ESTOXX50E",
+      "value": "6,188.39",
+      "hist": [
+       6327.8701,
+       6393.3901,
+       6398.98,
+       6386.8599,
+       6348.3501,
+       6212.1099,
+       6154.3901,
+       6113.8599,
+       5941.9502,
+       6074.4702,
+       6003.7598,
+       5894.46,
+       6014.7402,
+       6089.2002,
+       6092.0898,
+       6137.3599,
+       6210.5898,
+       6221.0098,
+       6201.54,
+       6188.3901
+      ],
+      "chg": -0.21,
+      "note": "Dipped with the wider European market"
+     }
+    ]
+   },
+   {
+    "group": "Asia",
+    "items": [
+     {
+      "name": "Nikkei 225",
+      "sym": "%5EN225",
+      "value": "60,003.58",
+      "hist": [
+       60459.5781,
+       61248.5898,
+       60819.3594,
+       61142.3516,
+       59662.0195,
+       58860.4297,
+       59024.2812,
+       59444.2109,
+       56436.6484,
+       58644.6289,
+       57011.6211,
+       57499.1602,
+       58711.1094,
+       60070.75,
+       60355.8516,
+       60632.7305,
+       61609.8984,
+       59944.7305,
+       59623.3594,
+       60003.5781
+      ],
+      "chg": 0.64,
+      "note": "Rose on Tuesday after Friday's sharp fall"
+     },
+     {
+      "name": "Kospi",
+      "sym": "%5EKS11",
+      "value": "5,320.11",
+      "hist": [
+       5375.3599,
+       5342.73,
+       5290.5298,
+       5100.5,
+       4968.48,
+       5067.4399,
+       5137.8901,
+       4869.96,
+       4708.54,
+       5006.0298,
+       4697.5098,
+       4711.21,
+       4915.6802,
+       5221.1699,
+       5284.5801,
+       5348.8599,
+       5518.27,
+       5241.5498,
+       5223.9399,
+       5320.1099
+      ],
+      "chg": 1.84,
+      "note": "Bounced on Tuesday after Friday's 5% drop"
+     },
+     {
+      "name": "Hang Seng",
+      "sym": "%5EHSI",
+      "value": "22,351.86",
+      "hist": [
+       24557.0391,
+       24315.9199,
+       24008.5508,
+       23637.5996,
+       23753.8398,
+       23508.1699,
+       23294.75,
+       22841.6191,
+       22410.8008,
+       22383.7402,
+       22219.6504,
+       21966.0098,
+       22226.8809,
+       22694.7695,
+       22902.4297,
+       22800.8906,
+       22663.3496,
+       22536.6191,
+       22272.5195,
+       22351.8594
+      ],
+      "chg": 0.36,
+      "note": "Rose slightly after Friday's fall"
+     }
+    ]
+   },
+   {
+    "group": "Rates & currencies",
+    "items": [
+     {
+      "name": "US 10-year yield",
+      "sym": "%5ETNX",
+      "value": "5.00%",
+      "hist": [
+       4.864,
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004
+      ],
+      "chgText": "−2bp",
+      "dir": -1,
+      "note": "Eased slightly as traders waited for the Fed decision"
+     },
+     {
+      "name": "EUR/USD",
+      "sym": "EURUSD%3DX",
+      "value": "1.0822",
+      "hist": [
+       1.1222,
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0822
+      ],
+      "chg": 0.08,
+      "note": "Edged up as the dollar softened"
+     },
+     {
+      "name": "Dollar index",
+      "sym": "DX-Y.NYB",
+      "value": "104.64",
+      "hist": [
+       101.65,
+       102.23,
+       102.91,
+       103.17,
+       103.41,
+       103.55,
+       103.49,
+       103.86,
+       103.9,
+       103.81,
+       104.32,
+       103.81,
+       103.67,
+       104.01,
+       104.39,
+       104.72,
+       104.84,
+       105.04,
+       104.9,
+       104.64
+      ],
+      "chg": -0.25,
+      "note": "Slipped as traders waited for the Fed"
+     }
+    ]
+   },
+   {
+    "group": "Commodities & crypto",
+    "items": [
+     {
+      "name": "Brent crude",
+      "sym": "BZ%3DF",
+      "value": "$89.89",
+      "hist": [
+       92.57,
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89
+      ],
+      "chg": -1.9,
+      "note": "Fell as traders discounted unverified Iranian claims of tanker strikes"
+     },
+     {
+      "name": "WTI crude",
+      "sym": "CL%3DF",
+      "value": "$81.59",
+      "hist": [
+       86.85,
+       86.04,
+       86.53,
+       88.74,
+       88.56,
+       85.72,
+       86.01,
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59
+      ],
+      "chg": -1.88,
+      "note": "Fell with Brent"
+     },
+     {
+      "name": "Gold",
+      "sym": "GC%3DF",
+      "value": "$3,784.80",
+      "hist": [
+       4114.5,
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.8999,
+       3685.5,
+       3515.3999,
+       3651.3999,
+       3561.8999,
+       3535.8,
+       3639.6001,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.8999,
+       3783.3,
+       3784.8
+      ],
+      "chg": 0.04,
+      "note": "Barely moved ahead of the Fed decision"
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "value": "$46,409",
+      "hist": [
+       64893.9453,
+       62987.2656,
+       61901.8203,
+       58798.9805,
+       60094.0898,
+       61161.9102,
+       61210.9844,
+       59747.7656,
+       60378.1992,
+       60494.7109,
+       59866.3711,
+       59321.4219,
+       59959.4844,
+       59535.6602,
+       59621.582,
+       58867.9922,
+       52760.8906,
+       45358.2891,
+       43018.3359,
+       46408.9492
+      ],
+      "chg": 7.88,
+      "note": "Rebounded from its two-year low as AI firms played down the encryption threat"
+     }
+    ]
+   }
+  ],
+  "stories": [
+   {
+    "id": "nvidia-10q",
+    "kicker": "Markets",
+    "title": "Nvidia falls again after its delayed filing flags weak internal controls",
+    "chain": [
+     "Nvidia filed a late-filing notice on Friday for its quarterly report, citing material weaknesses in internal controls",
+     "The weaknesses are tied to a board probe into CEO Jensen Huang's links to a former Megaspeed executive",
+     "Nvidia closed Monday down 5.72% at $130.87 and the Nasdaq fell 1.49%",
+     "The risk now is that investors trust Nvidia's numbers less, and the whole AI trade is priced on them"
+    ],
+    "depth": {
+     "simple": "Public companies must file a detailed financial report every quarter. Nvidia said it needs more time, and it admitted its own checks on its accounting did not work well enough. Nvidia says none of its past results were wrong. But investors hate uncertainty about the numbers behind a company worth hundreds of billions, so the shares fell again, and other tech shares fell with them.",
+     "standard": "Nvidia filed a Form NT 10-Q on Friday 4 December for the quarter ended 25 October, saying it had identified material weaknesses in internal control over financial reporting. Its audit committee concluded on 3 December that management's earlier internal-control assessment, and PwC's opinion on those controls, should no longer be relied on. The weaknesses are linked to an independent board investigation, opened on 8 November, into Huang's relationship with a former executive of Megaspeed International. Nvidia says none of its past financial statements contain misstatements. The stock closed Monday at $130.87, down 5.72%, after roughly 8% on Friday. The Nasdaq Composite fell 1.49% to 23,826.04 and the S&P 500 fell 1.02% to 7,222.54. The VIX rose about 7.5% to 23.29.",
+     "pro": "A material weakness is not a restatement, but an adverse view on controls raises the cost of capital for the largest index weight in the AI trade. Watch three things: the eventual 10-Q date and whether it shows any numbers changing, how the SEC probe and the congressional hearings interact with the board investigation, and whether customers and suppliers tied to Nvidia (cloud buyers, Korean memory makers, Broadcom) trade as proxies. Index concentration amplifies it: a few percent in one stock moves the Nasdaq-100 by more than a typical sector."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Motley Fool: Nvidia falls after delayed 10-Q",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/"
+     },
+     {
+      "l": "Yahoo Finance: Nvidia sinks 7% on delayed 10-Q",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html"
+     }
+    ]
+   },
+   {
+    "id": "fed-wed",
+    "kicker": "Rates",
+    "title": "Fed decides on Wednesday: a quarter-point hike is about 95% priced",
+    "chain": [
+     "US inflation is running near 3.8% and oil is high after the Iran conflict",
+     "The Fed meets on 8-9 December and a 25bp hike to 4.00-4.25% is the near-certain outcome",
+     "The 10-year yield sits at 5.00% and the dollar index at 104.64 while traders wait",
+     "The real market mover is the signal for January, where roughly 71% of one outlook expects another hike"
+    ],
+    "depth": {
+     "simple": "The Fed is the US central bank. It sets the price of borrowing money. Because prices are rising too fast, almost everyone expects it to raise rates by a quarter of a point on Wednesday. That part is already in market prices. What can still surprise is what the Fed says about next month and next year, because that changes what loans, mortgages and shares are worth today.",
+     "standard": "CME FedWatch showed about a 95% chance of a 25bp hike on Monday, down from 99% in late November after November payrolls fell by 6,000. A Financial Times survey found 84% of economists expect 25bp, while 42% wanted a bigger step. The decision and new projections are due at 14:00 ET, which is 19:00 Dublin, with the press conference after. The 10-year yield closed at 5.00%, down 2bp, and the dollar index fell 0.25% to 104.64. US November CPI follows on Thursday: one preview has headline near 3.7% year on year and core near 2.9%.",
+     "pro": "With the December move priced, the information is in the dot plot, the statement's guidance and the dissent pattern. A hawkish projection for 2027 with soft payrolls would push real yields and the dollar up and pressure long-duration assets, while a hint of a pause would steepen the curve. Energy is the swing factor: a supply-driven inflation spike is harder for a hike to fix, so the Fed's treatment of second-round effects, the same point Bundesbank's Nagel is making in Europe, is the key reading."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "CNBC: Fed December hike and borrowers",
+      "u": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+     },
+     {
+      "l": "FXEmpire: December Fed hike likely despite weak jobs",
+      "u": "https://www.fxempire.com/forecasts/article/interest-rate-forecast-december-fed-hike-likely-despite-weak-jobs-1650052"
+     }
+    ]
+   },
+   {
+    "id": "tesla-spacex",
+    "kicker": "Markets",
+    "title": "Tesla falls about 10% as SpaceX merger talks collapse",
+    "chain": [
+     "Tesla and SpaceX had held talks on what would have been the largest deal ever",
+     "Their special committees could not agree on valuation and other terms",
+     "Both ended the talks and dissolved the committees, and Tesla fell about 10% on Monday",
+     "The drop added to Monday's pressure on the Nasdaq"
+    ],
+    "depth": {
+     "simple": "Tesla and SpaceX, both led by Elon Musk, were talking about combining into one company. Each side had an independent group of board members to protect its own shareholders. Those groups could not agree on what each company was worth, so the talks ended. Tesla shares had risen on the hope of a deal, and they dropped sharply when it vanished.",
+     "standard": "Tesla said in an SEC filing that the special committees could not agree on valuation and other deal terms, and that talks are over. Tesla fell about 10.3% on Monday, with an intraday low near $367.95, roughly $168 billion of market value. SpaceX said it will focus on its stand-alone plan, and reports put its shares down less than 3%. Neither company said whether talks could resume. Musk owns roughly a fifth of Tesla and holds more than 80% of SpaceX's voting power.",
+     "pro": "The collapse shows independent committees binding a controlling holder, which some read as a governance positive. For Tesla, the premium for a SpaceX link is removed; for index funds, a mega-merger would have forced large rebalancing in the Nasdaq-100 and S&P 500, now off the table. Watch for whether Tesla's weight pulls consumer discretionary lower this week and whether talks are revived on new terms."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Fox Business: Tesla and SpaceX end talks",
+      "u": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"
+     },
+     {
+      "l": "Al Jazeera: Tesla-SpaceX merger fails",
+      "u": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
+     }
+    ]
+   },
+   {
+    "id": "oil-hormuz-dec8",
+    "kicker": "Geopolitics",
+    "title": "Iran again claims tanker mine strikes, but Brent falls below $90",
+    "chain": [
+     "Iran's Revolutionary Guards said two more tankers hit mines near Musandam and Khasab",
+     "Reuters and others could not verify earlier mine claims",
+     "Brent fell 1.9% to $89.89 on Monday and WTI fell 1.88% to $81.59",
+     "Traders are weighting confirmed supply over claims, but flows through Hormuz remain far below normal"
+    ],
+    "depth": {
+     "simple": "The Strait of Hormuz is a narrow sea lane that carries a large share of the world's oil. Iran says more ships have hit mines there. Normally that would push oil up. This time oil fell, because nobody has independently confirmed the claims and oil is still arriving, even if less than before the conflict. Oil stays jumpy: confirmed attacks or a deal could move it quickly.",
+     "standard": "Brent closed Monday at $89.89, down 1.9%, and WTI at $81.59, down 1.88%. Iran's Revolutionary Guards said two tankers exploded after hitting mines near Musandam and Khasab. Earlier claims from 4 December could not be verified by Reuters. Hormuz clearances averaged about 9 million barrels a day in the week to 1 December, roughly 53% of the pre-war 17.1 million. US-Iran talks are reported stalled. Euro-area inflation hit 4% in October, so oil also feeds directly into the ECB decision.",
+     "pro": "The price action shows a market discounting headline risk while physical flows are already impaired: the geopolitical premium is partly in the curve already, and front-month Brent moves track verification more than claims. Second-order effects run through freight and insurance, European energy-importing economies, and central banks that cannot fix supply-driven inflation with rates. A verified incident with casualties or a US-Iran breakthrough are the two tails to watch."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Energy / ECB"
+     }
+    ],
+    "sources": [
+     {
+      "l": "OilPrice: Brent slips below $90",
+      "u": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html"
+     },
+     {
+      "l": "Energy News: Brent tops $92 on Hormuz incidents",
+      "u": "https://energynews.pro/en/brent-tops-92-after-fresh-incidents-in-the-strait-of-hormuz"
+     }
+    ]
+   },
+   {
+    "id": "bitcoin-rebound",
+    "kicker": "Crypto",
+    "title": "Bitcoin rebounds 8% from its two-year low as AI firms play down the encryption scare",
+    "chain": [
+     "Bitcoin hit about $40,800 on Saturday, its lowest since January 2024, on fears AI could break encryption",
+     "OpenAI and Anthropic said the weaknesses found are not an immediate threat",
+     "Bitcoin closed Sunday at $46,409, up 7.88%",
+     "The rebound is large but the price is still far below last week's levels"
+    ],
+    "depth": {
+     "simple": "Bitcoin depends on cryptography, the maths that keeps coins safe. Last week a warning that AI and quantum computers could one day crack some of it made the price crash. Over the weekend two big AI companies said the flaws found are not an immediate danger. Bitcoin bounced back about 8%, but it is still well below where it started the week.",
+     "standard": "Bitcoin closed Sunday 6 December at $46,409, up 7.88%, after touching about $40,800 on Saturday, the lowest since January 2024. Coverage put the rebound from the low at more than 12%. The trigger for the fall was a warning from US agencies about AI and quantum risks to encryption. OpenAI and Anthropic said the cryptographic weaknesses found are not an immediate threat to the public. The bounce also came while US stock markets were closed for the weekend.",
+     "pro": "Weekend liquidity is thin, so moves can be exaggerated both ways, and forced liquidations of leveraged positions added to the fall. The durable questions are technical: how quickly wallets and exchanges can migrate to post-quantum signatures, and whether the narrative risk spills into other crypto assets. Correlation with the Nasdaq will test whether this is a crypto-specific or a risk-off move."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "CoinDesk: Bitcoin rebounds from two-year low",
+      "u": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
+     },
+     {
+      "l": "Wisevoter: Bitcoin rebounds as Nasdaq closed",
+      "u": "https://wisevoter.com/world/2026/12/07/bitcoin-rebounds-nasdaq-weekend-closure"
+     }
+    ]
+   },
+   {
+    "id": "europe-ecb",
+    "kicker": "Europe",
+    "title": "Europe splits as Vestas sinks 18%, and ECB hike talk firms up",
+    "chain": [
+     "The Stoxx 600 fell 0.25% and the DAX fell 0.45% as tech and industrial shares dropped",
+     "Vestas fell about 18% after a wind-farm incident in the Netherlands, dragging industrials",
+     "Spain's IBEX 35 rose 0.16% to 19,498.40 while London's FTSE 100 set a record close",
+     "Bundesbank chief Nagel said a rate hike next week should not surprise anyone"
+    ],
+    "depth": {
+     "simple": "Europe had a mixed day. Tech and industrial companies dropped, and wind-turbine maker Vestas fell about 18% after an accident at a wind farm. Spain's main index edged up while Germany's fell. Meanwhile a top European central banker said a rate rise next week should be no surprise, which fits with euro-area inflation at 4%.",
+     "standard": "The Stoxx Europe 600 closed at 654.99 (-0.25%), the Euro Stoxx 50 at 6,188.39 (-0.21%), the DAX at 25,799.36 (-0.45%) and the IBEX 35 at 19,498.40 (+0.16%). Industrials fell about 0.45% as Vestas dropped roughly 18.5%. Nagel said an ECB increase on Thursday 17 December should not be a surprise. Euro-area inflation reached 4% in October, core held at 2.5%, and the deposit rate is 2.50%. Some sources put the IBEX slightly higher at 19,514.30.",
+     "pro": "The ECB faces energy-driven headline inflation with steadier core, so the debate is whether a hike is an insurance move against second-round effects, which Nagel says are not yet visible. For Spanish equities, banks gain from higher rates while the energy bill pressures consumers. Watch euro-area November inflation detail, the Fed's tone on Wednesday and the euro against the dollar into 17 December."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "ECB / IBEX"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Edge: Europe market wrap 7 December",
+      "u": "https://edgeconsultancykw.com/europe-market-wrap-7-december-2026/"
+     },
+     {
+      "l": "Bloomberg: Nagel says ECB hike next week shouldn't surprise",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-07/ecb-rate-hike-next-week-shouldn-t-come-as-a-surprise-nagel-says"
+     }
+    ]
+   }
+  ],
+  "number": {
+   "value": "about 95%",
+   "label": "Chance of a 25bp Fed hike on Wednesday, per CME FedWatch on Monday",
+   "context": "It was 99% in late November. The small slip reflects the weak jobs report, but a hike is still the near-certain outcome, so the guidance on January is what can surprise."
+  },
+  "word": {
+   "term": "Material weakness",
+   "def": "A flaw in a company's internal checks on its own accounting that is serious enough that the financial reports could be wrong without anyone noticing. It is not the same as saying the numbers are wrong.",
+   "inToday": "Nvidia said it found material weaknesses in internal controls and delayed its quarterly report, which sent the shares down 5.72%."
+  },
+  "threads": [
+   {
+    "id": "ai-selloff",
+    "name": "AI sell-off",
+    "status": "Building",
+    "events": [
+     {
+      "d": "2 Dec",
+      "t": "Nasdaq -0.45% while the Dow rose a seventh day; Salesforce falls about 11% after hours on soft guidance"
+     },
+     {
+      "d": "3 Dec",
+      "t": "S&P 500 +0.06% to 7,405.98 and Nasdaq +0.34%; WSJ report that OpenAI misses revenue goal follows after hours"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Kospi -5.16% to 5,233.63 on the OpenAI report"
+     },
+     {
+      "d": "4 Dec",
+      "t": "S&P 500 -1.47% to 7,297.07 and Nasdaq -2.37% on the jobs shock and Nvidia's slide"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Nikkei -0.61% and Kospi -0.25% on Monday after Friday's AI sell-off"
+     },
+     {
+      "d": "7 Dec",
+      "t": "S&P 500 -1.02% to 7,222.54 and Nasdaq -1.49% to 23,826.04 as Nvidia and Tesla fall; Nikkei +0.64% and Kospi +1.84% rebound on Tuesday",
+      "today": true
+     },
+     {
+      "d": "9-10 Dec",
+      "t": "Fed decision 19:00 Dublin on 9 Dec; Broadcom results this week",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "nvidia-ceo",
+    "name": "Nvidia under pressure",
+    "status": "Building",
+    "events": [
+     {
+      "d": "30 Nov",
+      "t": "Nvidia +1.4%, still down 30%+ in a month; new compliance chief reports to Huang; SEC probe open"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Huang testifies 8+ hours to House committees; Trump floats a government stake; Nvidia +2.7%"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Nvidia -3% on scrutiny of chip flows to China; one outlet says Huang's Senate statement drops a compliance line"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Huang testifies nearly 4 hours at Senate Banking; Nvidia about -1%; committee votes to subpoena Lutnick"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Nvidia about -8% after the Senate hearing; Trump says 'nothing criminal'; a 10-Q delay to 9 Dec is reported, sources differ"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Nvidia -5.72% to $130.87 after its 10-Q notice flags material control weaknesses tied to the Huang probe",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Date of the delayed 10-Q is unconfirmed (earlier reports said 9 Dec); Lutnick due to testify 17 Dec",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "fed-hikes",
+    "name": "Fed hiking again",
+    "status": "Building",
+    "events": [
+     {
+      "d": "30 Nov",
+      "t": "10-year yield -1bp to 4.92%; dollar index +0.37%; December hike about 98% priced"
+     },
+     {
+      "d": "1 Dec",
+      "t": "10-year yield +13bp to 5.05% on hike expectations; dollar index +0.32%"
+     },
+     {
+      "d": "2 Dec",
+      "t": "ADP 76,000 vs about 80,000 expected; 10-year yield +2bp to 5.08%; December hike about 91% priced"
+     },
+     {
+      "d": "3 Dec",
+      "t": "ISM services 55.8 vs 54.7 expected, claims 181,000; 10-year at 5.08%; December hike about 92% priced"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Payrolls -6,000 vs about +86,000 expected, unemployment 4.0%; 10-year yield -5bp to 5.02%; December hike about 97% priced"
+     },
+     {
+      "d": "7 Dec",
+      "t": "10-year yield -2bp to 5.00%; CME FedWatch about 95% for a 25bp hike on Wednesday",
+      "today": true
+     },
+     {
+      "d": "9 Dec",
+      "t": "Fed decision 19:00 Dublin; US CPI on 10 Dec at 13:30 Dublin",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "hormuz",
+    "name": "Iran and the Strait of Hormuz",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "1 Dec",
+      "t": "Iran reports mined tankers and threatens a response to a US blockade; WTI +4.87% to $86.41; claims unverified"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Brent +0.57% to $95.33 and WTI +0.67% to $86.99, after Tuesday's near-5% jump; Iran claims unverified"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Brent -2.51% to $92.94 and WTI -3.02% on US stock build; Iran claims more mine strikes; flows about 53% of normal (Kpler)"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Brent -1.41% to $91.63; Iran claims three, later five, tankers hit by mines; unverified"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Brent -1.9% to $89.89 even as Iran claims more tanker mine strikes; claims unverified",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Verified flow data or US-Iran talks would move oil",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-ipo",
+    "name": "Anthropic IPO",
+    "status": "Building",
+    "events": [
+     {
+      "d": "27 Nov",
+      "t": "ANT +11% to $91.88, back above the $83 IPO price (secondary reports)"
+     },
+     {
+      "d": "30 Nov",
+      "t": "ANT +16% to $106.45, highest close since the IPO (secondary reports)"
+     },
+     {
+      "d": "1 Dec",
+      "t": "ANT swings after Monday's jump: reports say an intraday high of $112.34, or a 3% fall; close unconfirmed"
+     },
+     {
+      "d": "3 Dec",
+      "t": "ANT +8.3% to a record close of $121.04 on the cyber rally; Nasdaq-100 entry reported for 21 Dec"
+     },
+     {
+      "d": "4 Dec",
+      "t": "ANT +4.1% to a record close of $126.00; Nasdaq-100 entry confirmed for 21 Dec; JPMorgan sees about $12.7bn of index buying"
+     },
+     {
+      "d": "11 Dec",
+      "t": "Nasdaq publishes the full index changes after the close; entry 21 Dec",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "asia-stress",
+    "name": "Asia market stress",
+    "status": "Building",
+    "events": [
+     {
+      "d": "30 Nov",
+      "t": "Kospi +4.87% to 5,155.03 on stabilization-fund hopes; Nikkei +2.26% above 60,000"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Kospi +0.88% to 5,331.10 and Nikkei +0.46% to 60,631.01; Hang Seng -0.44% on Tuesday"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Kospi +2.69% to 5,492.93 and Nikkei +1.66% to 61,637.60 on chip shares; Hang Seng -0.6% on Wednesday"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Kospi -5.16% to 5,233.63 after seven gains; Korea pauses program trading during the session"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Nikkei -0.61% to 59,578.61, Kospi -0.25% to 5,228.20; Hang Seng -1.17% on Friday"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Kospi +1.84% to 5,320.11 and Nikkei +0.64% to 60,003.58 on Tuesday; Hang Seng +0.36% on Monday",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do foreign investors keep selling Korean chip shares?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tariffs",
+    "name": "US tariff proposal",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "USTR proposes Section 301 tariffs on 14 economies; rates reported up to 15% for the EU and 20% for China, unconfirmed"
+     },
+     {
+      "d": "Next",
+      "t": "Final rates and start date (reportedly January) still unconfirmed",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ecb-hike",
+    "name": "ECB tightening",
+    "status": "Building",
+    "events": [
+     {
+      "d": "30 Nov",
+      "t": "Lagarde: a measured approach remains appropriate; 17 Dec hike fully priced (Reuters)"
+     },
+     {
+      "d": "1 Dec",
+      "t": "Euro-area inflation 3.7% vs 4.0% and 3.8-3.9% expected; core 2.4%; a 17 Dec hike is still expected"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Stoxx 600 +1.12% and Euro Stoxx 50 +1.19%; ECB 25bp hike on 17 Dec still widely expected (LSEG)"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Stoxx 600 +0.10%; both the Fed and ECB expected to hike this month"
+     },
+     {
+      "d": "4 Dec",
+      "t": "DAX +0.40%, IBEX 35 -0.63%; ECB 25bp hike on 17 Dec still expected"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Bundesbank chief Nagel says a hike next week should not surprise; IBEX 35 +0.16%, DAX -0.45%",
+      "today": true
+     },
+     {
+      "d": "17 Dec",
+      "t": "ECB decision and new projections",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "spain-politics",
+    "name": "Spain after the election",
+    "status": "Building",
+    "events": [
+     {
+      "d": "29 Nov",
+      "t": "PP wins about 132 seats, Vox 52; Sánchez concedes"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Sánchez resigns as PSOE leader; IBEX 35 +0.04%"
+     },
+     {
+      "d": "1 Dec",
+      "t": "IBEX 35 +0.39% to 19,469.30; PP-Vox talks not yet reported to have started"
+     },
+     {
+      "d": "Next",
+      "t": "PP and Vox must agree a government deal",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-software",
+    "name": "AI software spending",
+    "status": "Building",
+    "events": [
+     {
+      "d": "2 Dec",
+      "t": "Salesforce beats on revenue ($11.63bn, +13%) but guides below forecasts; shares -10.9% after hours"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Salesforce closes down about 5% on weak guidance; Docusign and Guidewire also fall"
+     },
+     {
+      "d": "Next",
+      "t": "Do other software shares follow Salesforce lower?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "openai-miss",
+    "name": "OpenAI revenue worries",
+    "status": "Building",
+    "events": [
+     {
+      "d": "3 Dec",
+      "t": "WSJ: OpenAI annualised revenue about $50bn, nearly 20% below Q4 target; Oracle and Nvidia fall after hours"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Samsung and SK hynix lead the Kospi down 5.16%"
+     },
+     {
+      "d": "Next",
+      "t": "Does OpenAI respond, and what does Oracle say about the contract?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "crypto-quantum",
+    "name": "Encryption scare and bitcoin",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "2 Dec",
+      "t": "Bitcoin closes at $58,868 (-1.26%)"
+     },
+     {
+      "d": "3 Dec",
+      "t": "NSA, CISA warn AI and quantum threaten encryption; bitcoin falls about 14% to near $51,000, a two-year low; cyber shares +13%"
+     },
+     {
+      "d": "5 Dec",
+      "t": "Bitcoin hits $40,833, lowest since Jan 2024, then rebounds; closes at $43,018 (-5.16%), down about 25% on the week"
+     },
+     {
+      "d": "6 Dec",
+      "t": "Bitcoin rebounds 7.88% to $46,409 after OpenAI and Anthropic say the encryption flaws are not an immediate threat",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do wallets and exchanges announce post-quantum upgrades?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tesla-spacex",
+    "name": "Tesla and SpaceX",
+    "status": "Resolved",
+    "events": [
+     {
+      "d": "7 Dec",
+      "t": "Merger talks end over valuation and deal terms; Tesla falls about 10%; both firms dissolve their special committees",
+      "today": true
+     }
+    ]
+   }
+  ],
+  "meter": {
+   "value": 63,
+   "label": "AI doubts widen",
+   "summary": "Nvidia's control weaknesses and a second day of Nasdaq losses add to the doubts, while Tuesday's Asian rebound shows buyers still step in. Chip demand guidance and Anthropic's coming Nasdaq-100 entry keep the AI story alive for now.",
+   "deflating": [
+    "Nvidia fell 5.72% after flagging material weaknesses in internal controls and delaying its 10-Q",
+    "The Nasdaq has now fallen about 3.9% in two sessions (-2.37% Friday, -1.49% Monday)",
+    "The VIX fear gauge rose about 7.5% to 23.29 as traders braced for the Fed",
+    "US yields stay near 5% with a Fed hike expected, a high hurdle for AI valuations"
+   ],
+   "inflating": [
+    "Kospi rose 1.84% and Nikkei 0.64% on Tuesday, a rebound in Asian chip markets",
+    "Anthropic is set to join the Nasdaq-100 on 21 December, with index funds expected to buy",
+    "Broadcom reports this week, guided to strong AI chip sales"
+   ]
+  },
+  "calendar": [
+   {
+    "day": "Wed 9",
+    "date": "2026-12-09",
+    "items": [
+     {
+      "what": "Bank of Canada rate decision",
+      "why": "A second central bank decision before the Fed, with oil prices in focus",
+      "time": "14:45 Dublin"
+     },
+     {
+      "what": "Federal Reserve rate decision and new projections",
+      "why": "A quarter-point hike is about 95% priced; the signal for January matters more",
+      "time": "19:00 Dublin",
+      "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+     },
+     {
+      "what": "Nvidia's delayed quarterly filing (date reported, unconfirmed)",
+      "why": "Reports said 9 Dec, but Nvidia has not confirmed a date; it would show the control weaknesses in detail"
+     }
+    ]
+   },
+   {
+    "day": "Thu 10",
+    "date": "2026-12-10",
+    "items": [
+     {
+      "what": "Swiss National Bank policy assessment",
+      "why": "Another central bank reacting to energy-driven inflation",
+      "time": "08:30 Dublin"
+     },
+     {
+      "what": "US November consumer price index (CPI)",
+      "why": "First inflation read after the Fed decision; sets the January hike debate",
+      "time": "13:30 Dublin",
+      "link": "https://www.bls.gov/schedule/news_release/cpi.htm"
+     },
+     {
+      "what": "Broadcom quarterly results (date varies by source)",
+      "why": "A test of AI chip demand after the Nvidia scare",
+      "link": "https://investors.broadcom.com/"
+     },
+     {
+      "what": "Costco quarterly results",
+      "why": "Shows how US consumers are coping with higher prices",
+      "link": "https://investor.costco.com/"
+     }
+    ]
+   },
+   {
+    "day": "Fri 11",
+    "date": "2026-12-11",
+    "items": [
+     {
+      "what": "UK October GDP",
+      "why": "Shows whether Britain is slowing as rates and energy costs bite",
+      "time": "07:00 Dublin",
+      "link": "https://www.ons.gov.uk/releasecalendar"
+     },
+     {
+      "what": "Nasdaq publishes Nasdaq-100 additions and removals",
+      "why": "Confirms Anthropic's entry on 21 December and the index buying that follows"
+     }
+    ]
+   }
+  ],
+  "call": {
+   "id": "2026-12-08-nasdaq-wed",
+   "question": "Will the Nasdaq Composite close higher on Wednesday 9 Dec than Monday's 23,826.04?",
+   "options": [
+    "Higher on Wednesday",
+    "Lower or flat on Wednesday"
+   ],
+   "resolvesLabel": "Thursday's brief"
+  },
+  "resolutions": [
+   {
+    "id": "2026-12-04-nasdaq-mon",
+    "question": "Will the Nasdaq Composite close higher on Monday 7 Dec than Thursday's 24,773.02?",
+    "answer": "Lower or flat on Monday",
+    "note": "The Nasdaq closed at 23,826.04 on Monday, below 24,773.02."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Nvidia fell 5.72% on Monday after its delayed filing. What made the news worse than a simple late report?",
+    "o": [
+     "It said earlier audited results contained misstatements that must be restated",
+     "Its audit committee said the earlier internal-control assessment and PwC's opinion on controls could no longer be relied on",
+     "The SEC formally charged Jensen Huang over the Megaspeed link",
+     "It cut its AI chip sales outlook for the next quarter"
+    ],
+    "a": 1,
+    "why": "Nvidia says none of its past financial statements contain misstatements, so a restatement is wrong. The trust problem is in the controls assessment and the auditor's opinion on it. No SEC charge or sales cut was announced."
+   },
+   {
+    "q": "A 25bp Fed hike is about 95% priced for Wednesday. Why can the decision still move markets?",
+    "o": [
+     "A half-point hike is now the base case after the weak payrolls",
+     "The Fed could restart bond purchases at the same meeting",
+     "US CPI is published at the same time as the Fed statement",
+     "The new projections and guidance can change expectations for a January hike"
+    ],
+    "a": 3,
+    "why": "The half-point chance is only about 4-6%, and CPI comes on Thursday, not Wednesday. What is not yet priced is the guidance: roughly 71% in one outlook expect another hike in January, and the projections can change that."
+   },
+   {
+    "q": "Iran claimed more tankers hit mines near Hormuz, yet Brent fell 1.9% to $89.89. What best explains it?",
+    "o": [
+     "Traders gave more weight to unverified claims than to confirmed supply, and flows were still moving",
+     "Hormuz traffic had fully returned to its pre-war level of 17.1 million barrels a day",
+     "The Fed's expected hike was already cutting US oil demand sharply",
+     "US-Iran talks had produced a deal that reopened the strait"
+    ],
+    "a": 0,
+    "why": "Reuters could not verify earlier claims and oil was still flowing, though at about 53% of pre-war levels, not full. Talks are reported stalled, so there was no deal, and a Fed hike has not yet cut demand."
+   }
+  ],
+  "coffee": "The market is pricing a certain Fed hike, so the real risk this week is not the rate itself but whether Nvidia's trust problem and January guidance break the AI trade.",
+  "sources": [
+   {
+    "l": "Motley Fool: Nvidia falls after delayed 10-Q",
+    "u": "https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/"
+   },
+   {
+    "l": "Yahoo Finance: Nvidia sinks 7% on delayed 10-Q",
+    "u": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-7-delayed-10-143400075.html"
+   },
+   {
+    "l": "CNBC: Fed December hike and borrowers",
+    "u": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+   },
+   {
+    "l": "FXEmpire: December Fed hike likely despite weak jobs",
+    "u": "https://www.fxempire.com/forecasts/article/interest-rate-forecast-december-fed-hike-likely-despite-weak-jobs-1650052"
+   },
+   {
+    "l": "Fox Business: Tesla and SpaceX end talks",
+    "u": "https://www.foxbusiness.com/markets/tesla-spacex-end-talks-combine-companies-over-core-disagreement"
+   },
+   {
+    "l": "Al Jazeera: Tesla-SpaceX merger fails",
+    "u": "https://www.aljazeera.com/economy/2026/12/7/tesla-spacex-merger-fails-to-take-off-amid-valuation-roadblock"
+   },
+   {
+    "l": "OilPrice: Brent slips below $90",
+    "u": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Crude-Slips-Below-90-as-Traders-Shrug-Off-Tanker-Attacks.html"
+   },
+   {
+    "l": "Energy News: Brent tops $92 on Hormuz incidents",
+    "u": "https://energynews.pro/en/brent-tops-92-after-fresh-incidents-in-the-strait-of-hormuz"
+   },
+   {
+    "l": "CoinDesk: Bitcoin rebounds from two-year low",
+    "u": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat"
+   },
+   {
+    "l": "Wisevoter: Bitcoin rebounds as Nasdaq closed",
+    "u": "https://wisevoter.com/world/2026/12/07/bitcoin-rebounds-nasdaq-weekend-closure"
+   },
+   {
+    "l": "Edge: Europe market wrap 7 December",
+    "u": "https://edgeconsultancykw.com/europe-market-wrap-7-december-2026/"
+   },
+   {
+    "l": "Bloomberg: Nagel says ECB hike next week shouldn't surprise",
+    "u": "https://www.bloomberg.com/news/articles/2026-12-07/ecb-rate-hike-next-week-shouldn-t-come-as-a-surprise-nagel-says"
+   }
+  ]
+ },
+ {
   "date": "2026-12-07",
   "dateLabel": "Monday 7 December 2026",
   "readMins": 6,
