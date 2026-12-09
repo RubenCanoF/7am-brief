@@ -1,5 +1,1238 @@
 [
  {
+  "date": "2026-12-09",
+  "dateLabel": "Wednesday 9 December 2026",
+  "readMins": 6,
+  "asOf": "US & Europe: Tuesday 8 Dec close · Asia: Nikkei and Kospi Wednesday 9 Dec close, Hang Seng Tuesday 8 Dec close · Bitcoin: Monday 7 Dec close",
+  "sixty": [
+   "US shares rebounded on Tuesday, with the S&P 500 up 0.48% to 7,257.08 and the Nasdaq up 0.84%, after two days of AI-led losses, while Europe slipped and the IBEX 35 fell 0.51%.",
+   "The Fed decides at 19:00 Dublin today, with a quarter-point hike about 95% priced, so the guidance for January matters more than the rate itself, and US CPI follows on Thursday.",
+   "Brent rose 0.96% to $90.75 on reports of more tanker incidents near Hormuz, Nvidia faces a reported deadline for its delayed filing, and Asia fell on Wednesday with the Nikkei down 1.2%."
+  ],
+  "markets": [
+   {
+    "group": "United States",
+    "items": [
+     {
+      "name": "S&P 500",
+      "sym": "%5EGSPC",
+      "value": "7,257.08",
+      "hist": [
+       7520.9302,
+       7619.3799,
+       7592.3999,
+       7561.6699,
+       7416.5898,
+       7340.5298,
+       7323.6299,
+       7175.8301,
+       6910.3901,
+       7237.1699,
+       7201.0898,
+       7182.7798,
+       7297.4902,
+       7344.73,
+       7404.2002,
+       7401.2598,
+       7405.98,
+       7297.0698,
+       7222.54,
+       7257.0801
+      ],
+      "chg": 0.48,
+      "note": "Rose as tech rebounded after two sell-offs, with the Fed decision due Wednesday"
+     },
+     {
+      "name": "Nasdaq Composite",
+      "sym": "%5EIXIC",
+      "value": "24,026.11",
+      "hist": [
+       25065.8691,
+       25466.1895,
+       25366.0898,
+       25136.2695,
+       24509.7598,
+       24328.3809,
+       24429.8809,
+       23879.1992,
+       22617.7305,
+       24089.5605,
+       23733.5391,
+       23585.8008,
+       24129.5,
+       24479.2109,
+       24800.0508,
+       24689.0098,
+       24773.0195,
+       24186.7793,
+       23826.0391,
+       24026.1094
+      ],
+      "chg": 0.84,
+      "note": "Rebounded most as software and chip shares recovered"
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "%5EDJI",
+      "value": "50,738.80",
+      "hist": [
+       52231.8906,
+       52486.4883,
+       52297.0898,
+       52347.5508,
+       51608.1719,
+       50759.4219,
+       50198.1719,
+       49097.0586,
+       48147.3281,
+       49595.3086,
+       50018.6992,
+       50182.9492,
+       50774.9414,
+       50823.7305,
+       50935.3281,
+       51257.3203,
+       51156.8711,
+       50760.7891,
+       50420.6094,
+       50738.8008
+      ],
+      "chg": 0.63,
+      "note": "Rose as the rebound spread beyond tech"
+     }
+    ]
+   },
+   {
+    "group": "Europe",
+    "items": [
+     {
+      "name": "Stoxx Europe 600",
+      "sym": "%5ESTOXX",
+      "value": "653.23",
+      "hist": [
+       663.05,
+       664.01,
+       664.14,
+       662.31,
+       650.72,
+       644.05,
+       638.41,
+       625.65,
+       636.97,
+       632.74,
+       626.03,
+       636.98,
+       643.85,
+       643.92,
+       648.76,
+       656.02,
+       656.67,
+       656.6,
+       654.99,
+       653.23
+      ],
+      "chg": -0.27,
+      "note": "Slipped slightly while Wall Street rebounded later in the day"
+     },
+     {
+      "name": "IBEX 35",
+      "sym": "%5EIBEX",
+      "value": "19,399.80",
+      "hist": [
+       20027.9004,
+       19965.5,
+       20020.0996,
+       19946.5996,
+       19625.3008,
+       19373.3008,
+       19186.1992,
+       18873.0996,
+       19181.0996,
+       19015.8008,
+       18635.8008,
+       19057.9004,
+       19386.5996,
+       19394.0996,
+       19469.3008,
+       19647.0996,
+       19590.0,
+       19466.3008,
+       19498.4004,
+       19399.8008
+      ],
+      "chg": -0.51,
+      "note": "Fell as Spain's market gave back Monday's small gain"
+     },
+     {
+      "name": "DAX",
+      "sym": "%5EGDAXI",
+      "value": "25,758.99",
+      "hist": [
+       26662.7695,
+       26771.8809,
+       26749.9492,
+       26598.6406,
+       26045.3691,
+       25736.2402,
+       25463.8105,
+       24802.7793,
+       25337.2695,
+       25017.8105,
+       24702.1309,
+       25215.5195,
+       25441.2402,
+       25373.6797,
+       25558.8008,
+       25801.2402,
+       25812.6797,
+       25917.0508,
+       25799.3594,
+       25758.9902
+      ],
+      "chg": -0.16,
+      "note": "Edged lower in a quiet session before the Fed"
+     },
+     {
+      "name": "Euro Stoxx 50",
+      "sym": "%5ESTOXX50E",
+      "value": "6,173.87",
+      "hist": [
+       6393.3901,
+       6398.98,
+       6386.8599,
+       6348.3501,
+       6212.1099,
+       6154.3901,
+       6113.8599,
+       5941.9502,
+       6074.4702,
+       6003.7598,
+       5894.46,
+       6014.7402,
+       6089.2002,
+       6092.0898,
+       6137.3599,
+       6210.5898,
+       6221.0098,
+       6201.54,
+       6188.3901,
+       6173.8701
+      ],
+      "chg": -0.23,
+      "note": "Dipped with the wider European market"
+     }
+    ]
+   },
+   {
+    "group": "Asia",
+    "items": [
+     {
+      "name": "Nikkei 225",
+      "sym": "%5EN225",
+      "value": "59,294.07",
+      "hist": [
+       61248.5898,
+       60819.3594,
+       61142.3516,
+       59662.0195,
+       58860.4297,
+       59024.2812,
+       59444.2109,
+       56436.6484,
+       58644.6289,
+       57011.6211,
+       57499.1602,
+       58711.1094,
+       60070.75,
+       60355.8516,
+       60632.7305,
+       61609.8984,
+       59944.7305,
+       59623.3594,
+       60012.3281,
+       59294.0703
+      ],
+      "chg": -1.2,
+      "note": "Fell on Wednesday as traders waited for the Fed decision"
+     },
+     {
+      "name": "Kospi",
+      "sym": "%5EKS11",
+      "value": "5,258.36",
+      "hist": [
+       5342.73,
+       5290.5298,
+       5100.5,
+       4968.48,
+       5067.4399,
+       5137.8901,
+       4869.96,
+       4708.54,
+       5006.0298,
+       4697.5098,
+       4711.21,
+       4915.6802,
+       5221.1699,
+       5284.5801,
+       5348.8599,
+       5518.27,
+       5241.5498,
+       5223.9399,
+       5328.4102,
+       5258.3599
+      ],
+      "chg": -1.31,
+      "note": "Fell on Wednesday, giving back part of Tuesday's gain"
+     },
+     {
+      "name": "Hang Seng",
+      "sym": "%5EHSI",
+      "value": "22,552.78",
+      "hist": [
+       24315.9199,
+       24008.5508,
+       23637.5996,
+       23753.8398,
+       23508.1699,
+       23294.75,
+       22841.6191,
+       22410.8008,
+       22383.7402,
+       22219.6504,
+       21966.0098,
+       22226.8809,
+       22694.7695,
+       22902.4297,
+       22800.8906,
+       22663.3496,
+       22536.6191,
+       22272.5195,
+       22351.8594,
+       22552.7793
+      ],
+      "chg": 0.9,
+      "note": "Rose after China's Politburo called for market stability"
+     }
+    ]
+   },
+   {
+    "group": "Rates & currencies",
+    "items": [
+     {
+      "name": "US 10-year yield",
+      "sym": "%5ETNX",
+      "value": "5.00%",
+      "hist": [
+       4.983,
+       4.998,
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004
+      ],
+      "chgText": "0bp",
+      "dir": 0,
+      "note": "Held at 5.00% as traders waited for the Fed decision"
+     },
+     {
+      "name": "EUR/USD",
+      "sym": "EURUSD%3DX",
+      "value": "1.0871",
+      "hist": [
+       1.1169,
+       1.1095,
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0822,
+       1.0871
+      ],
+      "chg": 0.46,
+      "note": "Rose against a flat-to-firmer dollar index as traders waited for the Fed"
+     },
+     {
+      "name": "Dollar index",
+      "sym": "DX-Y.NYB",
+      "value": "104.74",
+      "hist": [
+       102.23,
+       102.91,
+       103.17,
+       103.41,
+       103.55,
+       103.49,
+       103.86,
+       103.9,
+       103.81,
+       104.32,
+       103.81,
+       103.67,
+       104.01,
+       104.39,
+       104.72,
+       104.84,
+       105.04,
+       104.9,
+       104.64,
+       104.74
+      ],
+      "chg": 0.1,
+      "note": "Edged up ahead of the Fed"
+     }
+    ]
+   },
+   {
+    "group": "Commodities & crypto",
+    "items": [
+     {
+      "name": "Brent crude",
+      "sym": "BZ%3DF",
+      "value": "$90.75",
+      "hist": [
+       91.49,
+       92.76,
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75
+      ],
+      "chg": 0.96,
+      "note": "Rebounded as Hormuz tanker incident reports continued"
+     },
+     {
+      "name": "WTI crude",
+      "sym": "CL%3DF",
+      "value": "$82.29",
+      "hist": [
+       86.04,
+       86.53,
+       88.74,
+       88.56,
+       85.72,
+       86.01,
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29
+      ],
+      "chg": 0.86,
+      "note": "Rose with Brent"
+     },
+     {
+      "name": "Gold",
+      "sym": "GC%3DF",
+      "value": "$3,797.10",
+      "hist": [
+       4030.2,
+       4000.5,
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.8999,
+       3685.5,
+       3515.3999,
+       3651.3999,
+       3561.8999,
+       3535.8,
+       3639.6001,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.8999,
+       3783.3,
+       3784.8,
+       3797.1001
+      ],
+      "chg": 0.32,
+      "note": "Edged up as traders waited for the Fed"
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "value": "$47,403",
+      "hist": [
+       62987.2656,
+       61901.8203,
+       58798.9805,
+       60094.0898,
+       61161.9102,
+       61210.9844,
+       59747.7656,
+       60378.1992,
+       60494.7109,
+       59866.3711,
+       59321.4219,
+       59959.4844,
+       59535.6602,
+       59621.582,
+       58867.9922,
+       52760.8906,
+       45358.2891,
+       43018.3359,
+       46408.9492,
+       47403.4336
+      ],
+      "chg": 2.14,
+      "note": "Extended its rebound from last week's two-year low"
+     }
+    ]
+   }
+  ],
+  "stories": [
+   {
+    "id": "fed-wed-dec9",
+    "kicker": "Central banks",
+    "title": "Fed decides today: a quarter-point hike is priced, so the signal for January is the story",
+    "chain": [
+     "Markets put about 95% odds on a quarter-point hike at 19:00 Dublin",
+     "November payrolls fell 6,000, yet inflation worries keep a hike on the table",
+     "The new projections and the press conference will show whether more hikes follow",
+     "The 10-year yield sits at 5.00%, so any hint of January shifts stocks and the dollar"
+    ],
+    "depth": {
+     "simple": "The Fed is the US central bank. Today it is expected to raise its main interest rate by a quarter of a percentage point, which makes borrowing dearer. Almost everyone expects this, so the rate itself will not surprise anyone. What can move markets is what the Fed says about the next meetings, because higher rates for longer weigh on share prices.",
+     "standard": "The Fed announces its decision at 19:00 Dublin (2pm ET), with new projections and a press conference from Chair Kevin Warsh. CME FedWatch put the chance of a quarter-point hike at about 95%. The economy lost 6,000 jobs in November, which makes the hike less obvious than it looked a month ago. The 10-year Treasury yield closed Tuesday at 5.00% and the dollar index at 104.74. US CPI follows on Thursday at 13:30 Dublin, with analysts expecting headline inflation of about 3.7% over the year. President Trump has also pressed the Fed for lower rates.",
+     "pro": "With the decision priced, the information is in the dot plot and the press conference. A hike alongside weak payrolls tests the committee's reaction function: if the median projection shows further tightening, front-end yields and the dollar reprice up, and long-duration equities such as AI names take the hit via the discount rate. A softer tone would steepen the curve and could trigger a relief rally. Thursday's CPI lands within hours of the new projections, so the two prints can reinforce or contradict each other. Political pressure adds tail risk to the Fed's credibility premium."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Schwab: Tech leads rebound ahead of likely Fed hike",
+      "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+     },
+     {
+      "l": "Heygotrade: Fed decision Dec 9 and CPI this week",
+      "u": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-07/"
+     },
+     {
+      "l": "Global Banking & Finance: Fed poised for 25bp hike",
+      "u": "https://globalbankingandfinance.com/morning-bid-poised-25-basis-points"
+     }
+    ]
+   },
+   {
+    "id": "tech-rebound-dec9",
+    "kicker": "Markets",
+    "title": "Wall Street rebounds as tech recovers, but Nvidia's filing deadline looms",
+    "chain": [
+     "The Nasdaq fell about 3.9% over Friday and Monday on AI worries and Nvidia's control problems",
+     "Software and chip shares recovered on Tuesday before the Fed",
+     "The Nasdaq rose 0.84% to 24,026.11 and the S&P 500 rose 0.48% to 7,257.08",
+     "Nvidia's delayed quarterly report, reportedly due Wednesday, could restart the worry"
+    ],
+    "depth": {
+     "simple": "After two bad days, US tech shares bounced back on Tuesday. That is normal after a sharp fall: some investors buy shares that now look cheaper. It does not mean the worries are gone. Nvidia, the biggest AI chip company, still has to publish a delayed financial report, and investors want to see whether its accounting problems are serious.",
+     "standard": "The S&P 500 rose 0.48% to 7,257.08, the Nasdaq Composite 0.84% to 24,026.11 and the Dow 0.63% to 50,738.80. Nvidia slipped less than 1% after Monday's 5.72% fall, with sources differing on the exact move. It reportedly faces a Wednesday deadline to file its delayed 10-Q, though the company has not confirmed the date. Broadcom reports on Wednesday after the close, according to market previews, with AI chip revenue and guidance the focus. The Nasdaq is still about 3% below Thursday's 24,773.02.",
+     "pro": "A one-day rebound into the Fed is a weak signal; breadth and the volatility index matter more. The binary events are Nvidia's 10-Q, which will show whether the control weaknesses touched reported numbers, and Broadcom's AI revenue guide, the cleanest read-through on custom-silicon demand outside Nvidia. A clean Broadcom print would help the argument that AI demand is intact even if one supplier has a governance problem; a miss would hit the same crowded positions that sold off on Friday and Monday."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "CNBC: Stock market news for Dec. 8, 2026",
+      "u": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+     },
+     {
+      "l": "Yahoo Finance: Dow, S&P 500, Nasdaq rebound as software stocks climb",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+     },
+     {
+      "l": "Vista: Wall Street closes higher as tech rebounds",
+      "u": "https://vistapglobal.com/wall-street-closes-higher-as-tech-rebounds-ahead-of-wednesdays-fed-decision-daily-market-summary-for-tuesday-december-8-2026-amzn-ant-bug-eprx-gs-googl-modd-nvda-okta-panw-sail-ser/"
+     }
+    ]
+   },
+   {
+    "id": "oil-hormuz-dec9",
+    "kicker": "Geopolitics",
+    "title": "Brent rebounds to $90.75 as tanker attacks near Hormuz continue",
+    "chain": [
+     "Iran says tankers were hit by mines near the Strait of Hormuz, claims not independently verified",
+     "Traders have discounted the claims and focused on a supply surplus, pushing Brent below $90 on Monday",
+     "Reports of more incidents lifted Brent 0.96% to $90.75 on Tuesday",
+     "Oil stays a swing factor for inflation, the Fed and Europe's energy costs"
+    ],
+    "depth": {
+     "simple": "A big share of the world's oil ships through the Strait of Hormuz, so any threat there can push oil up. Iran says more tankers were hit, but these claims are not confirmed, and oil has mostly been falling because there is plenty of supply. Tuesday's small rise shows how nervous the market stays. Oil matters for everyone because it feeds into fuel and heating prices.",
+     "standard": "Brent closed Tuesday at $90.75, up 0.96%, after Monday's $89.89, its lowest since 24 November. WTI rose 0.86% to $82.29. Reports say attacks near Hormuz are happening almost daily, while analysts point to a supply surplus as the reason prices have drifted down from about $95 last week. Iranian claims of mine strikes remain unverified. Higher oil would feed the inflation numbers central banks are watching, including Thursday's US CPI and the ECB's 17 December decision.",
+     "pro": "The risk premium is being repriced against fundamentals: physical flows reportedly well below normal have not stopped the curve from weakening, which suggests the market sees a supply surplus once flows resume. Watch for verified insurer and tracker data (war-risk premiums, Kpler transit counts) over claims, since unverified headlines produce one-day spikes that fade. Second-order effects run through energy-importing Europe and headline inflation prints, which shape central-bank tone."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Energy / ECB"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Finimize: Oil slipped even as Hormuz shipping attacks intensified",
+      "u": "https://finimize.com/content/oil-slipped-even-as-hormuz-shipping-attacks-intensified"
+     },
+     {
+      "l": "Finexus: Brent dips below $90 as tanker threats persist",
+      "u": "https://api.finexus.net/api/news/events/4e134e5b-219d-4f1b-9bc1-567d469b9b6c/html"
+     },
+     {
+      "l": "PIQ Markets: Brent trades at $90.89",
+      "u": "https://piqmarkets.com/story/brent-crude-trades-at-90-89-as-hormuz-shipping-attacks-continue"
+     }
+    ]
+   },
+   {
+    "id": "anthropic-ndx",
+    "kicker": "AI",
+    "title": "Anthropic's market value passes Tesla's ahead of its Nasdaq-100 entry on 21 December",
+    "chain": [
+     "Anthropic listed this month and is set to join the Nasdaq-100 on 21 December",
+     "Index funds that track the Nasdaq-100 must buy the shares in proportion to its weight",
+     "Its market value is reported at about $1.7 trillion, ahead of Tesla and behind SpaceX",
+     "The listing shows how much investors still pay for AI, even as doubts about Nvidia grow"
+    ],
+    "depth": {
+     "simple": "Anthropic, the AI company that makes Claude, is now listed on the stock market. Its total value has passed Tesla's. On 21 December it joins the Nasdaq-100, a list of big Nasdaq companies that many funds copy, so those funds will have to buy its shares.",
+     "standard": "Stocktwits reports Anthropic (ANT) is worth about $1.7 trillion, making it the seventh-largest US-listed company, above Tesla but below SpaceX. It joins the Nasdaq-100 before the open on 21 December under fast-entry rules for large new listings, and Nasdaq publishes the full index changes on 11 December. An earlier estimate from JPMorgan, carried in this brief last week, put index buying at about $12.7bn.",
+     "pro": "Fast-entry inclusion front-loads passive demand against a limited free float, which can distort price around the effective date, and the funds that rebalance must sell other members pro rata to fund it. For AI sentiment it is a counterweight to the Nvidia governance story: capital is still flowing to the frontier labs while the hardware supplier is questioned. Watch for lock-up expiries and float growth, which would reverse the supply imbalance."
+    },
+    "tags": [],
+    "disclosure": "This brief is written by Claude, which is made by Anthropic. It takes no view on buying Anthropic shares.",
+    "sources": [
+     {
+      "l": "Stocktwits: Anthropic overtakes Tesla at $1.7 trillion",
+      "u": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm"
+     },
+     {
+      "l": "Boerse-Express: Anthropic ahead of Nasdaq-100",
+      "u": "https://www.boerse-express.com/news/articles/anthropic-aktie-ueberholmanoever-vor-nasdaq-100-969367"
+     }
+    ]
+   },
+   {
+    "id": "europe-dec9",
+    "kicker": "Europe",
+    "title": "European shares slip before the Fed, with the IBEX 35 down 0.51%",
+    "chain": [
+     "European markets closed lower on Tuesday before US stocks rebounded",
+     "The IBEX 35 fell 0.51% to 19,399.80 and the Stoxx 600 fell 0.27%",
+     "Investors held back before the Fed and with an ECB decision on 17 December",
+     "A Fed hike would pressure the ECB's own choice, since euro weakness imports inflation"
+    ],
+    "depth": {
+     "simple": "European shares edged down on Tuesday. Many investors were waiting for the US central bank's decision before taking new bets. Spain's IBEX gave back Monday's small gain. The European Central Bank meets on 17 December, and some officials have said a rate rise would not be a surprise.",
+     "standard": "The IBEX 35 closed at 19,399.80 (-0.51%), the DAX at 25,758.99 (-0.16%), the Euro Stoxx 50 at 6,173.87 (-0.23%) and the Stoxx 600 at 653.23 (-0.27%). EUR/USD rose 0.46% to 1.0871. On Monday Bundesbank president Nagel said an ECB hike next week should not come as a surprise. The ECB decision and new projections are on 17 December.",
+     "pro": "With Europe closing before the US rebound, the session is mostly a pre-Fed hold. For the ECB, a Fed hike that lifts the dollar eases pressure on the euro and imported inflation, while a dovish Fed would do the opposite. The 17 December decision is the next domestic catalyst for banks, which benefit from higher rates, versus rate-sensitive cyclicals."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "ECB / IBEX"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Bloomberg: Nagel says ECB hike next week shouldn't surprise",
+      "u": "https://www.bloomberg.com/news/articles/2026-12-07/ecb-rate-hike-next-week-shouldn-t-come-as-a-surprise-nagel-says"
+     },
+     {
+      "l": "Yahoo Finance: Stock market today Tuesday Dec 8",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+     }
+    ]
+   }
+  ],
+  "number": {
+   "value": "about 3.7%",
+   "label": "Expected US headline inflation for November, due Thursday at 13:30 Dublin",
+   "context": "Analysts' consensus, not a result. A hot figure right after a Fed hike would raise the odds of another rise in January, and sources differ on the monthly change."
+  },
+  "word": {
+   "term": "Dot plot",
+   "def": "A chart in the Fed's quarterly projections where each official marks where they expect the key interest rate to be in future years. The middle dot shows the committee's rough path.",
+   "inToday": "Today's Fed projections will show whether officials expect more hikes after December, which matters more than the quarter-point move itself."
+  },
+  "threads": [
+   {
+    "id": "ai-selloff",
+    "name": "AI sell-off",
+    "status": "Building",
+    "events": [
+     {
+      "d": "3 Dec",
+      "t": "S&P 500 +0.06% to 7,405.98 and Nasdaq +0.34%; WSJ report that OpenAI misses revenue goal follows after hours"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Kospi -5.16% to 5,233.63 on the OpenAI report"
+     },
+     {
+      "d": "4 Dec",
+      "t": "S&P 500 -1.47% to 7,297.07 and Nasdaq -2.37% on the jobs shock and Nvidia's slide"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Nikkei -0.61% and Kospi -0.25% on Monday after Friday's AI sell-off"
+     },
+     {
+      "d": "7 Dec",
+      "t": "S&P 500 -1.02% to 7,222.54 and Nasdaq -1.49% to 23,826.04 as Nvidia and Tesla fall; Nikkei +0.64% and Kospi +1.84% rebound on Tuesday"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Nasdaq +0.84% to 24,026.11 and S&P 500 +0.48% to 7,257.08 in a pre-Fed rebound; Nikkei -1.2% and Kospi -1.31% on Wednesday",
+      "today": true
+     },
+     {
+      "d": "9 Dec",
+      "t": "Fed decision 19:00 Dublin; Broadcom reports after the close, per previews",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "nvidia-ceo",
+    "name": "Nvidia under pressure",
+    "status": "Building",
+    "events": [
+     {
+      "d": "1 Dec",
+      "t": "Huang testifies 8+ hours to House committees; Trump floats a government stake; Nvidia +2.7%"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Nvidia -3% on scrutiny of chip flows to China; one outlet says Huang's Senate statement drops a compliance line"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Huang testifies nearly 4 hours at Senate Banking; Nvidia about -1%; committee votes to subpoena Lutnick"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Nvidia about -8% after the Senate hearing; Trump says 'nothing criminal'; a 10-Q delay to 9 Dec is reported, sources differ"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Nvidia -5.72% to $130.87 after its 10-Q notice flags material control weaknesses tied to the Huang probe"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Nvidia slips less than 1% after Monday's drop; sources differ on the exact move",
+      "today": true
+     },
+     {
+      "d": "9 Dec",
+      "t": "Delayed 10-Q reportedly due, date unconfirmed; Lutnick due to testify 17 Dec",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "fed-hikes",
+    "name": "Fed hiking again",
+    "status": "Building",
+    "events": [
+     {
+      "d": "1 Dec",
+      "t": "10-year yield +13bp to 5.05% on hike expectations; dollar index +0.32%"
+     },
+     {
+      "d": "2 Dec",
+      "t": "ADP 76,000 vs about 80,000 expected; 10-year yield +2bp to 5.08%; December hike about 91% priced"
+     },
+     {
+      "d": "3 Dec",
+      "t": "ISM services 55.8 vs 54.7 expected, claims 181,000; 10-year at 5.08%; December hike about 92% priced"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Payrolls -6,000 vs about +86,000 expected, unemployment 4.0%; 10-year yield -5bp to 5.02%; December hike about 97% priced"
+     },
+     {
+      "d": "7 Dec",
+      "t": "10-year yield -2bp to 5.00%; CME FedWatch about 95% for a 25bp hike on Wednesday"
+     },
+     {
+      "d": "8 Dec",
+      "t": "10-year yield flat at 5.00%; CME FedWatch about 95% for a 25bp hike",
+      "today": true
+     },
+     {
+      "d": "9-10 Dec",
+      "t": "Fed decision 19:00 Dublin on 9 Dec; US CPI on 10 Dec at 13:30 Dublin",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "hormuz",
+    "name": "Iran and the Strait of Hormuz",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "1 Dec",
+      "t": "Iran reports mined tankers and threatens a response to a US blockade; WTI +4.87% to $86.41; claims unverified"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Brent +0.57% to $95.33 and WTI +0.67% to $86.99, after Tuesday's near-5% jump; Iran claims unverified"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Brent -2.51% to $92.94 and WTI -3.02% on US stock build; Iran claims more mine strikes; flows about 53% of normal (Kpler)"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Brent -1.41% to $91.63; Iran claims three, later five, tankers hit by mines; unverified"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Brent -1.9% to $89.89 even as Iran claims more tanker mine strikes; claims unverified"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Brent +0.96% to $90.75 on more reported tanker incidents; Iranian claims still unverified",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Verified flow data or US-Iran talks would move oil",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-ipo",
+    "name": "Anthropic IPO",
+    "status": "Building",
+    "events": [
+     {
+      "d": "27 Nov",
+      "t": "ANT +11% to $91.88, back above the $83 IPO price (secondary reports)"
+     },
+     {
+      "d": "30 Nov",
+      "t": "ANT +16% to $106.45, highest close since the IPO (secondary reports)"
+     },
+     {
+      "d": "1 Dec",
+      "t": "ANT swings after Monday's jump: reports say an intraday high of $112.34, or a 3% fall; close unconfirmed"
+     },
+     {
+      "d": "3 Dec",
+      "t": "ANT +8.3% to a record close of $121.04 on the cyber rally; Nasdaq-100 entry reported for 21 Dec"
+     },
+     {
+      "d": "4 Dec",
+      "t": "ANT +4.1% to a record close of $126.00; Nasdaq-100 entry confirmed for 21 Dec; JPMorgan sees about $12.7bn of index buying"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Anthropic's market value reported at about $1.7 trillion, passing Tesla",
+      "today": true
+     },
+     {
+      "d": "11 Dec",
+      "t": "Nasdaq publishes the full index changes after the close; entry 21 Dec",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "asia-stress",
+    "name": "Asia market stress",
+    "status": "Building",
+    "events": [
+     {
+      "d": "2 Dec",
+      "t": "Kospi +0.88% to 5,331.10 and Nikkei +0.46% to 60,631.01; Hang Seng -0.44% on Tuesday"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Kospi +2.69% to 5,492.93 and Nikkei +1.66% to 61,637.60 on chip shares; Hang Seng -0.6% on Wednesday"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Kospi -5.16% to 5,233.63 after seven gains; Korea pauses program trading during the session"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Nikkei -0.61% to 59,578.61, Kospi -0.25% to 5,228.20; Hang Seng -1.17% on Friday"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Kospi +1.84% to 5,320.11 and Nikkei +0.64% to 60,003.58 on Tuesday; Hang Seng +0.36% on Monday"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Nikkei -1.2% to 59,294.07 and Kospi -1.31% to 5,258.36 on Wednesday; Hang Seng +0.9% on Tuesday",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do foreign investors keep selling Korean chip shares?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tariffs",
+    "name": "US tariff proposal",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "USTR proposes Section 301 tariffs on 14 economies; rates reported up to 15% for the EU and 20% for China, unconfirmed"
+     },
+     {
+      "d": "Next",
+      "t": "Final rates and start date (reportedly January) still unconfirmed",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ecb-hike",
+    "name": "ECB tightening",
+    "status": "Building",
+    "events": [
+     {
+      "d": "1 Dec",
+      "t": "Euro-area inflation 3.7% vs 4.0% and 3.8-3.9% expected; core 2.4%; a 17 Dec hike is still expected"
+     },
+     {
+      "d": "2 Dec",
+      "t": "Stoxx 600 +1.12% and Euro Stoxx 50 +1.19%; ECB 25bp hike on 17 Dec still widely expected (LSEG)"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Stoxx 600 +0.10%; both the Fed and ECB expected to hike this month"
+     },
+     {
+      "d": "4 Dec",
+      "t": "DAX +0.40%, IBEX 35 -0.63%; ECB 25bp hike on 17 Dec still expected"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Bundesbank chief Nagel says a hike next week should not surprise; IBEX 35 +0.16%, DAX -0.45%"
+     },
+     {
+      "d": "8 Dec",
+      "t": "IBEX 35 -0.51%, DAX -0.16%, Stoxx 600 -0.27% before the Fed",
+      "today": true
+     },
+     {
+      "d": "17 Dec",
+      "t": "ECB decision and new projections",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "spain-politics",
+    "name": "Spain after the election",
+    "status": "Building",
+    "events": [
+     {
+      "d": "29 Nov",
+      "t": "PP wins about 132 seats, Vox 52; Sánchez concedes"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Sánchez resigns as PSOE leader; IBEX 35 +0.04%"
+     },
+     {
+      "d": "1 Dec",
+      "t": "IBEX 35 +0.39% to 19,469.30; PP-Vox talks not yet reported to have started"
+     },
+     {
+      "d": "Next",
+      "t": "PP and Vox must agree a government deal",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-software",
+    "name": "AI software spending",
+    "status": "Building",
+    "events": [
+     {
+      "d": "2 Dec",
+      "t": "Salesforce beats on revenue ($11.63bn, +13%) but guides below forecasts; shares -10.9% after hours"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Salesforce closes down about 5% on weak guidance; Docusign and Guidewire also fall"
+     },
+     {
+      "d": "Next",
+      "t": "Do other software shares follow Salesforce lower?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "openai-miss",
+    "name": "OpenAI revenue worries",
+    "status": "Building",
+    "events": [
+     {
+      "d": "3 Dec",
+      "t": "WSJ: OpenAI annualised revenue about $50bn, nearly 20% below Q4 target; Oracle and Nvidia fall after hours"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Samsung and SK hynix lead the Kospi down 5.16%"
+     },
+     {
+      "d": "Next",
+      "t": "Does OpenAI respond, and what does Oracle say about the contract?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "crypto-quantum",
+    "name": "Encryption scare and bitcoin",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "2 Dec",
+      "t": "Bitcoin closes at $58,868 (-1.26%)"
+     },
+     {
+      "d": "3 Dec",
+      "t": "NSA, CISA warn AI and quantum threaten encryption; bitcoin falls about 14% to near $51,000, a two-year low; cyber shares +13%"
+     },
+     {
+      "d": "5 Dec",
+      "t": "Bitcoin hits $40,833, lowest since Jan 2024, then rebounds; closes at $43,018 (-5.16%), down about 25% on the week"
+     },
+     {
+      "d": "6 Dec",
+      "t": "Bitcoin rebounds 7.88% to $46,409 after OpenAI and Anthropic say the encryption flaws are not an immediate threat"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Bitcoin +2.14% to $47,403, extending its rebound",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do wallets and exchanges announce post-quantum upgrades?",
+      "next": true
+     }
+    ]
+   }
+  ],
+  "meter": {
+   "value": 60,
+   "label": "Rebound, doubts remain",
+   "summary": "A one-day rebound eased the pressure, but Nvidia's control problems and a 5% yield remain. Anthropic's market value and the Nasdaq-100 entry show AI money is still flowing.",
+   "deflating": [
+    "Nvidia faces a delayed filing and unresolved control weaknesses after falling 5.72% on Monday",
+    "The Nasdaq is still about 3% below Thursday's 24,773.02 despite Tuesday's rebound",
+    "The US 10-year yield is at 5.00% with a Fed hike expected, a high hurdle for AI valuations",
+    "Nikkei and Kospi fell 1.2% and 1.31% on Wednesday, giving back part of the rebound"
+   ],
+   "inflating": [
+    "The Nasdaq rose 0.84% on Tuesday as software and chip shares recovered",
+    "Anthropic's market value is reported at about $1.7 trillion, passing Tesla, with Nasdaq-100 entry on 21 December",
+    "Broadcom reports AI chip results after the close today, per market previews"
+   ]
+  },
+  "calendar": [
+   {
+    "day": "Wed 9",
+    "date": "2026-12-09",
+    "items": [
+     {
+      "what": "Bank of Canada rate decision",
+      "why": "A central bank decision before the Fed, with oil prices in focus",
+      "time": "14:45 Dublin"
+     },
+     {
+      "what": "Federal Reserve rate decision and new projections",
+      "why": "A quarter-point hike is about 95% priced; the signal for January matters more",
+      "time": "19:00 Dublin",
+      "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+     },
+     {
+      "what": "Broadcom quarterly results (after the close, per previews)",
+      "why": "A test of AI chip demand after the Nvidia scare",
+      "link": "https://investors.broadcom.com/"
+     },
+     {
+      "what": "Nvidia's delayed quarterly filing (date reported, unconfirmed)",
+      "why": "It would show the control weaknesses in detail"
+     }
+    ]
+   },
+   {
+    "day": "Thu 10",
+    "date": "2026-12-10",
+    "items": [
+     {
+      "what": "Swiss National Bank policy assessment",
+      "why": "Another central bank reacting to energy-driven inflation",
+      "time": "08:30 Dublin"
+     },
+     {
+      "what": "US November consumer price index (CPI)",
+      "why": "First inflation read after the Fed decision; sets the January hike debate",
+      "time": "13:30 Dublin",
+      "link": "https://www.bls.gov/schedule/news_release/cpi.htm"
+     },
+     {
+      "what": "Costco quarterly results",
+      "why": "Shows how US consumers are coping with higher prices",
+      "link": "https://investor.costco.com/"
+     }
+    ]
+   },
+   {
+    "day": "Fri 11",
+    "date": "2026-12-11",
+    "items": [
+     {
+      "what": "UK October GDP",
+      "why": "Shows whether Britain is slowing as rates and energy costs bite",
+      "time": "07:00 Dublin",
+      "link": "https://www.ons.gov.uk/releasecalendar"
+     },
+     {
+      "what": "Nasdaq publishes Nasdaq-100 additions and removals",
+      "why": "Confirms Anthropic's entry on 21 December and the index buying that follows"
+     }
+    ]
+   }
+  ],
+  "call": {
+   "id": "2026-12-09-spx-thu",
+   "question": "Will the S&P 500 close above Tuesday's 7,257.08 on Thursday 10 Dec?",
+   "options": [
+    "Above 7,257.08 on Thursday",
+    "At or below 7,257.08 on Thursday"
+   ],
+   "resolvesLabel": "Friday's brief"
+  },
+  "resolutions": [
+   {
+    "id": "2026-12-07-yield-tue",
+    "question": "Will the US 10-year yield close above 5.02% on Tuesday 8 Dec?",
+    "answer": "At or below 5.02% on Tuesday",
+    "note": "The 10-year yield closed at 5.00% on Tuesday, below 5.02%."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "A quarter-point Fed hike is about 95% priced. Why can today's decision still move markets a lot?",
+    "o": [
+     "Because a hike larger than a quarter point is the likeliest surprise",
+     "Because a priced-in rate change has no effect, so only Warsh's election-year comments matter",
+     "Because the new projections and press conference can change expectations for January and beyond",
+     "Because the hike itself triggers automatic selling by index funds"
+    ],
+    "a": 2,
+    "why": "Prices already reflect the hike, so news comes from guidance. A bigger hike is not the base case, and index funds don't sell on rate moves. The second option is tempting but 'election-year' is invented."
+   },
+   {
+    "q": "Brent rose 0.96% to $90.75 even though Iranian claims of tanker strikes are unverified. Why has oil drifted down from about $95 despite those attacks?",
+    "o": [
+     "Hormuz shipping has returned to normal volumes, removing the risk",
+     "Traders discount unverified claims and focus on an expected supply surplus",
+     "A stronger euro is cutting dollar oil prices sharply",
+     "The Fed hike has already lifted US inventories"
+    ],
+    "a": 1,
+    "why": "Unverified claims produce short spikes while surplus expectations pull prices down. Flows have not reportedly normalised, EUR/USD rose only 0.46%, and a hike does not change inventories."
+   },
+   {
+    "q": "Anthropic joins the Nasdaq-100 on 21 December. Why does that matter for its shares?",
+    "o": [
+     "Funds that track the index must buy it in proportion to its weight, whatever the price",
+     "Nasdaq's inclusion works like an audit that vouches for the company's accounts",
+     "Index funds only buy after four quarters of profits, so demand arrives later",
+     "Funds must sell other members one-for-one, so the net effect on the index is neutral"
+    ],
+    "a": 0,
+    "why": "Passive funds hold the index weights mechanically, creating demand independent of valuation. Inclusion is no audit and no profit rule applies. Funds do sell other members to fund it, but that is spread thinly, and demand for the new name is new buying."
+   }
+  ],
+  "coffee": "The Fed's hike is priced in, so what matters now is whether its guidance and Thursday's inflation print keep AI valuations under pressure at a 5% yield.",
+  "sources": [
+   {
+    "l": "CNBC: Stock market news for Dec. 8, 2026",
+    "u": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html"
+   },
+   {
+    "l": "Schwab: Tech leads rebound ahead of likely Fed hike",
+    "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+   },
+   {
+    "l": "Heygotrade: Fed decision Dec 9 and CPI this week",
+    "u": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-07/"
+   },
+   {
+    "l": "Finimize: Oil slipped even as Hormuz shipping attacks intensified",
+    "u": "https://finimize.com/content/oil-slipped-even-as-hormuz-shipping-attacks-intensified"
+   },
+   {
+    "l": "Stocktwits: Anthropic overtakes Tesla",
+    "u": "https://stocktwits.com/news-articles/markets/equity/anthropic-overtakes-tesla-hitting-1-7-trillion-market-cap-but-still-trails-space-x/cN5IBqER9sm"
+   }
+  ]
+ },
+ {
   "date": "2026-12-08",
   "dateLabel": "Tuesday 8 December 2026",
   "readMins": 6,
