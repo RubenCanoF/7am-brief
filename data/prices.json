@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T19:26:49Z",
+ "generatedAt": "2026-12-09T20:41:06Z",
  "assets": [
   {
    "group": "United States",
@@ -315,11 +315,10 @@
    "group": "Rates & currencies",
    "name": "US 10-year yield",
    "sym": "%5ETNX",
-   "value": "5.00%",
-   "close": 5.004,
-   "closeDate": "2026-12-08",
+   "value": "4.94%",
+   "close": 4.937,
+   "closeDate": "2026-12-09",
    "hist": [
-    4.983,
     4.998,
     5.103,
     5.154,
@@ -338,10 +337,11 @@
     5.076,
     5.022,
     5.004,
-    5.004
+    5.004,
+    4.937
    ],
-   "chgText": "0bp",
-   "dir": 0
+   "chgText": "−7bp",
+   "dir": -1
   },
   {
    "group": "Rates & currencies",
