@@ -1,5 +1,1219 @@
 [
  {
+  "date": "2026-12-11",
+  "dateLabel": "Friday 11 December 2026",
+  "readMins": 6,
+  "asOf": "US & Europe: Thursday 10 Dec close · Asia: Nikkei and Kospi Friday 11 Dec close, Hang Seng Thursday 10 Dec close · Bitcoin: Wednesday 9 Dec close",
+  "sixty": [
+   "Wall Street lost almost 3% on Thursday, with the S&P 500 down 2.91% to 7,046.57, as core US inflation held at 2.9% a day after the Fed hiked and AI funding worries hit chip shares.",
+   "Nscale paused its Monarch data centre, tied to Anthropic's $45bn computing deal, which sent Nvidia down about 5% and left Asia lower on Friday, with the Kospi down 5.27% and the Nikkei down 3.74%.",
+   "The ECB is still expected to hike on 17 December, Brent edged up to $90.18, and Anthropic faces a share lock-up on 15 December ahead of its Nasdaq-100 entry on 21 December."
+  ],
+  "markets": [
+   {
+    "group": "United States",
+    "items": [
+     {
+      "name": "S&P 500",
+      "sym": "%5EGSPC",
+      "value": "7,046.57",
+      "hist": [
+       7592.3999,
+       7561.6699,
+       7416.5898,
+       7340.5298,
+       7323.6299,
+       7175.8301,
+       6910.3901,
+       7237.1699,
+       7201.0898,
+       7182.7798,
+       7297.4902,
+       7344.73,
+       7404.2002,
+       7401.2598,
+       7405.98,
+       7297.0698,
+       7222.54,
+       7257.0801,
+       7258.0698,
+       7046.5698
+      ],
+      "chg": -2.91,
+      "note": "Fell almost 3% as a firm core inflation reading and AI funding worries hit shares together; about 94% of its stocks fell"
+     },
+     {
+      "name": "Nasdaq Composite",
+      "sym": "%5EIXIC",
+      "value": "23,334.34",
+      "hist": [
+       25366.0898,
+       25136.2695,
+       24509.7598,
+       24328.3809,
+       24429.8809,
+       23879.1992,
+       22617.7305,
+       24089.5605,
+       23733.5391,
+       23585.8008,
+       24129.5,
+       24479.2109,
+       24800.0508,
+       24689.0098,
+       24773.0195,
+       24186.7793,
+       23826.0391,
+       24026.1094,
+       24063.3809,
+       23334.3398
+      ],
+      "chg": -3.03,
+      "note": "Fell with chip and AI names after Nscale paused a data centre site and Nvidia dropped about 5%"
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "%5EDJI",
+      "value": "49,148.59",
+      "hist": [
+       52297.0898,
+       52347.5508,
+       51608.1719,
+       50759.4219,
+       50198.1719,
+       49097.0586,
+       48147.3281,
+       49595.3086,
+       50018.6992,
+       50182.9492,
+       50774.9414,
+       50823.7305,
+       50935.3281,
+       51257.3203,
+       51156.8711,
+       50760.7891,
+       50420.6094,
+       50738.8008,
+       50735.1719,
+       49148.5898
+      ],
+      "chg": -3.13,
+      "note": "Lost about 1,590 points as the inflation report revived fears of more rate hikes"
+     }
+    ]
+   },
+   {
+    "group": "Europe",
+    "items": [
+     {
+      "name": "Stoxx Europe 600",
+      "sym": "%5ESTOXX",
+      "value": "647.81",
+      "hist": [
+       664.14,
+       662.31,
+       650.72,
+       644.05,
+       638.41,
+       625.65,
+       636.97,
+       632.74,
+       626.03,
+       636.98,
+       643.85,
+       643.92,
+       648.76,
+       656.02,
+       656.67,
+       656.6,
+       654.99,
+       653.23,
+       656.02,
+       647.81
+      ],
+      "chg": -1.25,
+      "note": "Fell with Wall Street as inflation and AI financing worries spread across Europe"
+     },
+     {
+      "name": "IBEX 35",
+      "sym": "%5EIBEX",
+      "value": "19,242.70",
+      "hist": [
+       20020.0996,
+       19946.5996,
+       19625.3008,
+       19373.3008,
+       19186.1992,
+       18873.0996,
+       19181.0996,
+       19015.8008,
+       18635.8008,
+       19057.9004,
+       19386.5996,
+       19394.0996,
+       19469.3008,
+       19647.0996,
+       19590.0,
+       19466.3008,
+       19498.4004,
+       19399.8008,
+       19467.1992,
+       19242.6992
+      ],
+      "chg": -1.15,
+      "note": "Fell with Europe after the Fed hike and US inflation data, ahead of the ECB's decision on 17 December"
+     },
+     {
+      "name": "DAX",
+      "sym": "%5EGDAXI",
+      "value": "25,605.05",
+      "hist": [
+       26749.9492,
+       26598.6406,
+       26045.3691,
+       25736.2402,
+       25463.8105,
+       24802.7793,
+       25337.2695,
+       25017.8105,
+       24702.1309,
+       25215.5195,
+       25441.2402,
+       25373.6797,
+       25558.8008,
+       25801.2402,
+       25812.6797,
+       25917.0508,
+       25799.3594,
+       25758.9902,
+       25975.2598,
+       25605.0508
+      ],
+      "chg": -1.43,
+      "note": "Fell the most of the big European indexes as tech and industrial shares slid"
+     },
+     {
+      "name": "Euro Stoxx 50",
+      "sym": "%5ESTOXX50E",
+      "value": "6,120.96",
+      "hist": [
+       6386.8599,
+       6348.3501,
+       6212.1099,
+       6154.3901,
+       6113.8599,
+       5941.9502,
+       6074.4702,
+       6003.7598,
+       5894.46,
+       6014.7402,
+       6089.2002,
+       6092.0898,
+       6137.3599,
+       6210.5898,
+       6221.0098,
+       6201.54,
+       6188.3901,
+       6173.8701,
+       6210.2998,
+       6120.96
+      ],
+      "chg": -1.44,
+      "note": "Dropped with the wider European market on inflation and AI worries"
+     }
+    ]
+   },
+   {
+    "group": "Asia",
+    "items": [
+     {
+      "name": "Nikkei 225",
+      "sym": "%5EN225",
+      "value": "57,576.48",
+      "hist": [
+       61142.3516,
+       59662.0195,
+       58860.4297,
+       59024.2812,
+       59444.2109,
+       56436.6484,
+       58644.6289,
+       57011.6211,
+       57499.1602,
+       58711.1094,
+       60070.75,
+       60355.8516,
+       60632.7305,
+       61609.8984,
+       59944.7305,
+       59623.3594,
+       60012.3281,
+       59354.9883,
+       59814.0391,
+       57576.4805
+      ],
+      "chg": -3.74,
+      "note": "Plunged on Friday as Wall Street's sell-off and AI financing doubts hit Japanese chip and tech shares"
+     },
+     {
+      "name": "Kospi",
+      "sym": "%5EKS11",
+      "value": "5,069.10",
+      "hist": [
+       5100.5,
+       4968.48,
+       5067.4399,
+       5137.8901,
+       4869.96,
+       4708.54,
+       5006.0298,
+       4697.5098,
+       4711.21,
+       4915.6802,
+       5221.1699,
+       5284.5801,
+       5348.8599,
+       5518.27,
+       5241.5498,
+       5223.9399,
+       5328.4102,
+       5260.8799,
+       5351.0898,
+       5069.1001
+      ],
+      "chg": -5.27,
+      "note": "Fell the most in Asia as chip shares were sold; reports say program trading was paused during the session"
+     },
+     {
+      "name": "Hang Seng",
+      "sym": "%5EHSI",
+      "value": "22,424.43",
+      "hist": [
+       23637.5996,
+       23753.8398,
+       23508.1699,
+       23294.75,
+       22841.6191,
+       22410.8008,
+       22383.7402,
+       22219.6504,
+       21966.0098,
+       22226.8809,
+       22694.7695,
+       22902.4297,
+       22800.8906,
+       22663.3496,
+       22536.6191,
+       22272.5195,
+       22351.8594,
+       22552.7793,
+       22443.2891,
+       22424.4297
+      ],
+      "chg": -0.08,
+      "note": "Barely moved in Thursday's session, before Friday's sell-off elsewhere in Asia"
+     }
+    ]
+   },
+   {
+    "group": "Rates & currencies",
+    "items": [
+     {
+      "name": "US 10-year yield",
+      "sym": "%5ETNX",
+      "value": "4.93%",
+      "hist": [
+       5.103,
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929
+      ],
+      "chgText": "−1bp",
+      "dir": -1,
+      "note": "Ended almost unchanged: inflation worries and a flight to safety pulled in opposite directions"
+     },
+     {
+      "name": "EUR/USD",
+      "sym": "EURUSD%3DX",
+      "value": "1.0892",
+      "hist": [
+       1.105,
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0822,
+       1.0871,
+       1.0866,
+       1.0892
+      ],
+      "chg": 0.24,
+      "note": "Edged up even though the dollar index rose, so the dollar's gain came mostly against other currencies"
+     },
+     {
+      "name": "Dollar index",
+      "sym": "DX-Y.NYB",
+      "value": "105.67",
+      "hist": [
+       103.17,
+       103.41,
+       103.55,
+       103.49,
+       103.86,
+       103.9,
+       103.81,
+       104.32,
+       103.81,
+       103.67,
+       104.01,
+       104.39,
+       104.72,
+       104.84,
+       105.04,
+       104.9,
+       104.64,
+       104.74,
+       104.65,
+       105.67
+      ],
+      "chg": 0.97,
+      "note": "Rose almost 1% as traders sought safety and bet on more Fed hikes"
+     }
+    ]
+   },
+   {
+    "group": "Commodities & crypto",
+    "items": [
+     {
+      "name": "Brent crude",
+      "sym": "BZ%3DF",
+      "value": "$90.18",
+      "hist": [
+       95.82,
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18
+      ],
+      "chg": 0.54,
+      "note": "Rose slightly as Hormuz shipping risks offset weak demand fears"
+     },
+     {
+      "name": "WTI crude",
+      "sym": "CL%3DF",
+      "value": "$81.91",
+      "hist": [
+       88.74,
+       88.56,
+       85.72,
+       86.01,
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91
+      ],
+      "chg": -0.12,
+      "note": "Slipped slightly after a choppy session"
+     },
+     {
+      "name": "Gold",
+      "sym": "GC%3DF",
+      "value": "$3,745.80",
+      "hist": [
+       3885.3,
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.8999,
+       3685.5,
+       3515.3999,
+       3651.3999,
+       3561.8999,
+       3535.8,
+       3639.6001,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.8999,
+       3783.3,
+       3784.8,
+       3797.1001,
+       3801.8,
+       3745.8
+      ],
+      "chg": -1.47,
+      "note": "Fell with the stock market as a stronger dollar and rate-hike bets raised the cost of holding it"
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "value": "$50,420",
+      "hist": [
+       58798.9805,
+       60094.0898,
+       61161.9102,
+       61210.9844,
+       59747.7656,
+       60378.1992,
+       60494.7109,
+       59866.3711,
+       59321.4219,
+       59959.4844,
+       59535.6602,
+       59621.582,
+       58867.9922,
+       52760.8906,
+       45358.2891,
+       43018.3359,
+       46408.9492,
+       47403.4336,
+       47297.5195,
+       50420.1289
+      ],
+      "chg": 6.6,
+      "note": "Rebounded on Wednesday (latest close in the file) while stocks were still holding up"
+     }
+    ]
+   }
+  ],
+  "stories": [
+   {
+    "id": "cpi-selloff-dec11",
+    "kicker": "Markets / Inflation",
+    "title": "Stocks lose almost 3% as sticky core inflation meets AI funding fears",
+    "chain": [
+     "US November CPI shows prices up 3.7% on the year, with core at 2.9%",
+     "A day after the Fed hiked, traders keep bets on another hike in January",
+     "AI funding worries hit chip and tech shares at the same time",
+     "The S&P 500 falls 2.91% to 7,046.57, the Dow 3.13% and the Nasdaq 3.03%"
+    ],
+    "depth": {
+     "simple": "Inflation measures how fast prices rise. In November, prices overall fell 0.1% from October because petrol got cheaper, but they were still 3.7% higher than a year ago. 'Core' inflation, which leaves out food and energy, was 2.9% over the year. That is too high for the Fed, which hiked rates only a day earlier. Shares fell hard, and about 94% of the stocks in the S&P 500 went down.",
+     "standard": "The S&P 500 fell 2.91% to 7,046.57, the Nasdaq Composite 3.03% to 23,334.34 and the Dow 3.13% to 49,148.59, a drop of roughly 1,590 points. Headline CPI fell 0.1% on the month and rose 3.7% on the year, in line with forecasts. Core CPI rose 0.2% on the month and 2.9% on the year, a six-month high according to one report. Traders reportedly priced about an 80% chance of another Fed hike in January. The S&P 500 now sits about 9.9% below its 6 October high, just short of the usual 10% definition of a correction. The 10-year yield ended 1bp lower at 4.93%.",
+     "pro": "The data was in line, so the damage came from what it did to the path of rates: with core stuck near 2.9% and the Fed projecting more hikes, there is little room to hope for a pause. Falling petrol hides the underlying pressure, which is why headline and core diverge. The sell-off was also about positioning and funding: a 94% breadth reading and a 0.97% jump in the dollar index point to forced de-risking, while the flat 10-year yield suggests safe-haven buying offset inflation fears in bonds. Watch next week's PPI, retail sales and the ECB for confirmation of the rate path."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Yahoo Finance: Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-over-1-500-195240205.html"
+     },
+     {
+      "l": "CoinDesk: US CPI fell in November, but core inflation pressures remained well above the Fed target",
+      "u": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
+     },
+     {
+      "l": "Morningstar: More Fed rate hikes still seen in play despite November CPI decline",
+      "u": "https://www.morningstar.com/economy/more-fed-rate-hikes-still-seen-play-despite-november-cpi-decline"
+     }
+    ]
+   },
+   {
+    "id": "nscale-ai-funding",
+    "kicker": "AI",
+    "title": "Nscale pauses a $45bn Anthropic data centre, and AI funding fears hit chip shares",
+    "chain": [
+     "Nscale halts work on its Monarch campus in West Virginia until it closes financing",
+     "The site is tied to a roughly $45bn computing deal with Anthropic",
+     "Investors worry that data centre funding, not chip demand, is the weak link",
+     "Nvidia falls about 5% and neocloud names such as Nebius and CoreWeave drop"
+    ],
+    "depth": {
+     "simple": "AI companies need huge data centres, and those cost a fortune. Nscale is a British company that builds and rents out AI computing power. It paused a big site in West Virginia because it has not yet raised the money to finish it. Anthropic had a roughly $45 billion deal to use that site. The news scared investors, because it suggests the money to build AI may run out before the chips do.",
+     "standard": "Nscale, backed by Nvidia, began a 'managed ramp-down' at its Monarch campus and said it expects financing in the first quarter of 2027. The site's planned capacity is 1.38 gigawatts, about a third of which was meant for Anthropic under a computing services agreement of about $44.6bn. Reports say Anthropic can exit the contract if capacity is late. Nvidia fell about 5%, Nebius lost about 7% and CoreWeave about 3%. Broadcom bucked the trend, rising about 2% after raising its fiscal 2027 AI chip revenue forecast to $125bn from $115bn, according to Reuters.",
+     "pro": "The pause matters less for Anthropic's capacity, where other sources exist, than as a signal on financing for neoclouds: leveraged builders that borrow against chips and contracts are the first to feel higher rates, with the Fed projecting more hikes. The risk is a loop in which tighter funding delays capacity, which delays chip orders and weighs on suppliers. UBS calls it AI capex indigestion, a timing risk and not a demand problem. Watch lender appetite for GPU-backed debt, contract terms on delivery delays, and whether Broadcom-style forecasts hold up."
+    },
+    "tags": [],
+    "disclosure": "The 7am Brief is written by Claude, which is made by Anthropic. This brief takes no view on buying Anthropic shares.",
+    "sources": [
+     {
+      "l": "TechCrunch: Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+      "u": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+     },
+     {
+      "l": "Stockanalysis: Nscale pauses Anthropic data center in West Virginia, expects financing in Q1 2027",
+      "u": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+     },
+     {
+      "l": "CNBC: Stocks making the biggest moves Thursday",
+      "u": "https://cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html"
+     }
+    ]
+   },
+   {
+    "id": "asia-rout-dec11",
+    "kicker": "Asia",
+    "title": "Kospi falls 5.3% and the Nikkei 3.7% as Wall Street's rout reaches Asia",
+    "chain": [
+     "Wall Street closes sharply lower on inflation and AI funding worries",
+     "Asian chip and tech shares open far lower on Friday",
+     "Reports say Korea paused program trading during the session",
+     "The Kospi closes down 5.27% and the Nikkei down 3.74%"
+    ],
+    "depth": {
+     "simple": "Asia trades first on Friday, so it had to react to Thursday's US sell-off. South Korea and Japan have many chip and tech companies, which are the shares most hurt by AI worries. The Kospi, South Korea's main index, fell 5.27%. Japan's Nikkei fell 3.74%. Korea's exchange can pause computer-driven trading when moves get too violent, and reports say it did.",
+     "standard": "The Kospi closed down 5.27% at 5,069.10 and the Nikkei 225 down 3.74% at 57,576.48 on Friday 11 December. The Hang Seng, which closed Thursday, was almost flat at 22,424.43, down 0.08%. Reports say Taiwan's Taiex fell about 5%. Mizuho pointed to tighter financial conditions and doubts over AI infrastructure funding. It follows a 5.16% fall on 4 December.",
+     "pro": "Korea and Taiwan are the most levered to the AI hardware cycle through Samsung, SK hynix and TSMC, so they take the biggest hit when funding for data centres is questioned. Program-trading curbs show how fast futures moved: a halt can slow selling but not change its direction. Foreign investor flows, the won and margin positions are the channels to watch, since the previous bounces in the Kospi faded quickly."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Business Standard: Asian stocks tumble as US inflation data, AI concerns trigger selloff",
+      "u": "https://www.business-standard.com/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html"
+     },
+     {
+      "l": "MLQ: Kospi sinks nearly 4% and Nikkei 2.7% as Wall Street's rout hits Asia",
+      "u": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/"
+     }
+    ]
+   },
+   {
+    "id": "europe-ecb-dec11",
+    "kicker": "Europe",
+    "title": "Europe falls with Wall Street, and the ECB hike on 17 December looks harder to avoid",
+    "chain": [
+     "US inflation stays high a day after the Fed hiked",
+     "European shares fall: Stoxx 600 -1.25%, DAX -1.43%, IBEX 35 -1.15%",
+     "The ECB is still expected to raise rates by 0.25 points next Thursday",
+     "Higher euro-area rates raise borrowing costs for Spanish banks, firms and mortgages"
+    ],
+    "depth": {
+     "simple": "European shares fell on Thursday because the US sell-off spread across the Atlantic. Spain's IBEX 35 lost 1.15% to 19,242.70. Next Thursday the European Central Bank, which sets rates for the euro area, is expected to raise its main rate by a quarter of a point. If it does, loans that follow euro interest rates, such as many Spanish mortgages, get more expensive.",
+     "standard": "The Stoxx Europe 600 fell 1.25% to 647.81, the DAX 1.43% to 25,605.05 and the Euro Stoxx 50 1.44% to 6,120.96. The IBEX 35 lost 1.15%, closing at 19,242.70. EUR/USD rose 0.24% to 1.0892 even as the dollar index jumped 0.97%. A Reuters poll earlier this week had all 73 economists expecting a quarter-point ECB hike on 17 December, which will come with new staff projections. The Bank of England also decides that day.",
+     "pro": "With US core inflation at 2.9% and the Fed projecting more hikes, the ECB has little room to signal a pause even as growth slows. Euro-area equity weakness is mostly beta to US tech and AI sentiment, while banks usually gain from higher rates but lose from slower credit demand. Euribor-linked mortgages in Spain reprice with a lag, so the real effect arrives over the following year. Watch the new ECB projections and any guidance on January."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "ECB / IBEX"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Investing.com: Spain stocks lower at close of trade; IBEX 35 down 1.15%",
+      "u": "https://investing.com/news/stock-market-news/spain-stocks-lower-at-close-of-trade-ibex-35-down-115-5080018"
+     },
+     {
+      "l": "elEconomista: La resaca de la Fed enfría a las bolsas europeas",
+      "u": "https://eleconomista.es/mercados-cotizaciones/noticias/14035006/12/26/la-resaca-de-la-fed-enfria-a-las-bolsas-europeas-y-pone-a-prueba-soportes-clave-en-el-ibex-35.html"
+     },
+     {
+      "l": "Reuters poll via Yahoo Finance: ECB to hike rates on December 17",
+      "u": "https://finance.yahoo.com/economy/policy/articles/ecb-hike-rates-december-17-144653662.html"
+     }
+    ]
+   },
+   {
+    "id": "oil-hormuz-dec11",
+    "kicker": "Energy / Geopolitics",
+    "title": "Oil holds near $90 as Hormuz shipping risk offsets US stock builds",
+    "chain": [
+     "Iran-linked tanker incidents keep Hormuz shipping on edge",
+     "Rising US crude and fuel stocks pull the other way",
+     "Brent edges up 0.54% to $90.18 while WTI slips 0.12% to $81.91",
+     "Falling petrol prices kept US headline inflation down 0.1% in November"
+    ],
+    "depth": {
+     "simple": "The Strait of Hormuz is a narrow sea route that a large share of the world's oil passes through. Attacks and mine reports on ships there keep traders nervous. But the US also has more oil in storage than expected, which pushes prices down. The two forces roughly cancelled out. Petrol getting cheaper is a big reason US prices fell 0.1% in November.",
+     "standard": "Brent rose 0.54% to $90.18 and WTI fell 0.12% to $81.91. Reports on Wednesday and Thursday cited tanker incidents and a projectile striking an LNG tanker, while US crude and fuel stocks rose. Iranian claims of mine strikes remain unverified. Brent is far below its $117 high of late October and has been trading in a $89-$96 range this month. Gasoline fell about 8.6% in the CPI report, which held headline inflation down.",
+     "pro": "The market is trading verified inventory data against unverifiable tanker claims, so each headline moves oil less than it did in October. A stable $90 Brent supports headline disinflation, but any verified loss of flows would reverse that quickly and feed back into core through transport costs. Watch Kpler flow estimates, insurance premiums for Gulf transits and the Brent time spreads."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Energy / ECB"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Stocktwits: Midweek oil wrap, Brent holds below $90 despite Iran's Hormuz threats",
+      "u": "https://stocktwits.com/news-articles/markets/equity/midweek-oil-wrap-brent-crude-holds-below-90-despite-iran-s-hormuz-threats-as-us-oil-inventories-climb/cN5Zn6gR9Di"
+     },
+     {
+      "l": "Kalkine: Why Strait of Hormuz jitters are keeping Brent elevated even as US inventories swell",
+      "u": "https://kalkine.com/news/energy/why-strait-of-hormuz-jitters-are-keeping-brent-crude-elevated-even-as-us-inventories-swell"
+     }
+    ]
+   },
+   {
+    "id": "anthropic-lockup-dec11",
+    "kicker": "IPOs",
+    "title": "Anthropic faces a share lock-up expiry on 15 December before its Nasdaq-100 entry",
+    "chain": [
+     "Up to 303 million Anthropic shares are reported to unlock on 15 December",
+     "Nasdaq publishes the full index changes after Friday's close",
+     "Anthropic joins the Nasdaq-100 before the open on 21 December",
+     "Index buying of an estimated $6bn-$12.7bn meets new supply and a weaker AI mood"
+    ],
+    "depth": {
+     "simple": "After a company goes public, early investors and staff are often barred from selling for a while. That ban is the 'lock-up'. Reports say it ends for up to 303 million Anthropic shares on 15 December, which means more shares could be for sale. Six days later, index funds that copy the Nasdaq-100 must buy the stock. Those two forces pull in opposite directions.",
+     "standard": "Nasdaq announced Anthropic (ANT) will join the Nasdaq-100 before the open on Monday 21 December and publishes the full list of changes after Friday's close. Estimates of passive buying range from about $6bn to JPMorgan's $12.7bn. The first lock-up release on 15 December frees up to 303 million shares, with another reported on 5 January. This week's AI funding worries, including the Nscale pause tied to Anthropic's $45bn computing deal, add to the uncertainty.",
+     "pro": "Index inclusion creates predictable demand that is often traded ahead, while an insider lock-up adds supply days earlier, so the net flow before 21 December depends on how much of the demand is already priced in. Weak AI sentiment and Nscale's pause raise the risk of a sell-the-news pattern. Watch borrow costs, options positioning, volume on 15 and 18 December, and disclosure on how much of the unlocked stock is actually sold."
+    },
+    "tags": [],
+    "disclosure": "The 7am Brief is written by Claude, which is made by Anthropic. This brief takes no view on buying Anthropic shares.",
+    "sources": [
+     {
+      "l": "Yahoo Finance: Anthropic is headed for the Nasdaq-100 as CoreWeave gets cut",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/anthropic-headed-nasdaq-100-coreweave-041411353.html"
+     },
+     {
+      "l": "Admiral Markets: Anthropic stock, Nasdaq-100 entry and lock-up key dates",
+      "u": "https://admiralmarkets.com/analytics/traders-blog/anthropic-stock-nasdaq-100-inclusion-lock-up-key-dates"
+     }
+    ]
+   }
+  ],
+  "number": {
+   "value": "2.9%",
+   "label": "US core inflation over the past year in November",
+   "context": "Headline inflation is 3.7% because it includes energy; core leaves out food and energy and is what the Fed watches for underlying pressure."
+  },
+  "word": {
+   "term": "Neocloud",
+   "def": "A company that rents out AI computing power from data centres, often built with borrowed money and bought chips. It can grow fast, but it depends on lenders staying willing to fund it.",
+   "inToday": "Nscale, a neocloud, paused its West Virginia site until it closes financing, which hit shares of other neoclouds such as Nebius and CoreWeave."
+  },
+  "threads": [
+   {
+    "id": "ai-selloff",
+    "name": "AI sell-off",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "7 Dec",
+      "t": "Nikkei -0.61% and Kospi -0.25% on Monday after Friday's AI sell-off"
+     },
+     {
+      "d": "7 Dec",
+      "t": "S&P 500 -1.02% to 7,222.54 and Nasdaq -1.49% to 23,826.04 as Nvidia and Tesla fall; Nikkei +0.64% and Kospi +1.84% rebound on Tuesday"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Nasdaq +0.84% to 24,026.11 and S&P 500 +0.48% to 7,257.08 in a pre-Fed rebound; Nikkei -1.2% and Kospi -1.31% on Wednesday"
+     },
+     {
+      "d": "9 Dec",
+      "t": "S&P 500 flat at 7,258.07 and Nasdaq +0.16% to 24,063.38 after the Fed hike; Broadcom's AI sales +245% lift after-hours trading"
+     },
+     {
+      "d": "10 Dec",
+      "t": "S&P 500 -2.91% to 7,046.57 and Nasdaq -3.03% on hot core inflation and AI funding fears; Nikkei -3.74% and Kospi -5.27% on Friday",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does Monday's Oracle report calm AI funding worries?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-funding",
+    "name": "AI funding strain",
+    "status": "Building",
+    "events": [
+     {
+      "d": "10 Dec",
+      "t": "Nscale pauses Monarch campus until financing closes (expected Q1 2027); Nebius -7%, CoreWeave -3%, Nvidia about -5%",
+      "today": true
+     },
+     {
+      "d": "14 Dec",
+      "t": "Oracle reports after the close",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "nvidia-ceo",
+    "name": "Nvidia under pressure",
+    "status": "Building",
+    "events": [
+     {
+      "d": "4 Dec",
+      "t": "Nvidia about -8% after the Senate hearing; Trump says 'nothing criminal'; a 10-Q delay to 9 Dec is reported, sources differ"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Nvidia -5.72% to $130.87 after its 10-Q notice flags material control weaknesses tied to the Huang probe"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Nvidia slips less than 1% after Monday's drop; sources differ on the exact move"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Nvidia files its 10-Q: material weaknesses, no restatement, SEC, DOJ and Commerce investigating; shares about +1% after hours"
+     },
+     {
+      "d": "10 Dec",
+      "t": "Huang appears before Congress behind closed doors; Nvidia falls about 5% as chip shares sell off",
+      "today": true
+     }
+    ]
+   },
+   {
+    "id": "fed-hikes",
+    "name": "Fed hiking again",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "4 Dec",
+      "t": "Payrolls -6,000 vs about +86,000 expected, unemployment 4.0%; 10-year yield -5bp to 5.02%; December hike about 97% priced"
+     },
+     {
+      "d": "7 Dec",
+      "t": "10-year yield -2bp to 5.00%; CME FedWatch about 95% for a 25bp hike on Wednesday"
+     },
+     {
+      "d": "8 Dec",
+      "t": "10-year yield flat at 5.00%; CME FedWatch about 95% for a 25bp hike"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Fed hikes 25bp, unanimous, and projects two more hikes in 2027; 10-year yield -7bp to 4.94%"
+     },
+     {
+      "d": "10 Dec",
+      "t": "CPI: headline -0.1% m/m, 3.7% y/y; core 0.2% m/m, 2.9% y/y; about 80% priced for a January hike; 10-year yield -1bp to 4.93%",
+      "today": true
+     },
+     {
+      "d": "15 Dec",
+      "t": "US PPI and later retail sales test the rate path",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "hormuz",
+    "name": "Iran and the Strait of Hormuz",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "4 Dec",
+      "t": "Brent -1.41% to $91.63; Iran claims three, later five, tankers hit by mines; unverified"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Brent -1.9% to $89.89 even as Iran claims more tanker mine strikes; claims unverified"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Brent +0.96% to $90.75 on more reported tanker incidents; Iranian claims still unverified"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Brent -1.16% to $89.70 on a US stock build; Iranian tanker-mine claims remain unverified and the US denies the seven-tanker figure"
+     },
+     {
+      "d": "10 Dec",
+      "t": "Brent +0.54% to $90.18, WTI -0.12% to $81.91; tanker incident reports vs rising US stocks; claims unverified",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Verified flow data or US-Iran talks would move oil",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-ipo",
+    "name": "Anthropic IPO",
+    "status": "Building",
+    "events": [
+     {
+      "d": "1 Dec",
+      "t": "ANT swings after Monday's jump: reports say an intraday high of $112.34, or a 3% fall; close unconfirmed"
+     },
+     {
+      "d": "3 Dec",
+      "t": "ANT +8.3% to a record close of $121.04 on the cyber rally; Nasdaq-100 entry reported for 21 Dec"
+     },
+     {
+      "d": "4 Dec",
+      "t": "ANT +4.1% to a record close of $126.00; Nasdaq-100 entry confirmed for 21 Dec; JPMorgan sees about $12.7bn of index buying"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Anthropic's market value reported at about $1.7 trillion, passing Tesla"
+     },
+     {
+      "d": "10 Dec",
+      "t": "Nscale pauses the Monarch campus tied to Anthropic's $45bn compute deal; Nasdaq-100 changes due after Friday's close",
+      "today": true
+     },
+     {
+      "d": "15 Dec",
+      "t": "Lock-up expiry for up to 303m shares; index entry 21 Dec",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "asia-stress",
+    "name": "Asia market stress",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "7 Dec",
+      "t": "Nikkei -0.61% to 59,578.61, Kospi -0.25% to 5,228.20; Hang Seng -1.17% on Friday"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Kospi +1.84% to 5,320.11 and Nikkei +0.64% to 60,003.58 on Tuesday; Hang Seng +0.36% on Monday"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Nikkei -1.2% to 59,294.07 and Kospi -1.31% to 5,258.36 on Wednesday; Hang Seng +0.9% on Tuesday"
+     },
+     {
+      "d": "10 Dec",
+      "t": "Nikkei +0.84% to 59,853.34 and Kospi +2.03% to 5,367.93 on Thursday; Hang Seng -0.49% on Wednesday"
+     },
+     {
+      "d": "11 Dec",
+      "t": "Nikkei -3.74% to 57,576.48 and Kospi -5.27% to 5,069.10 on Friday; Hang Seng -0.08% on Thursday",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do foreign investors keep selling Korean chip shares?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tariffs",
+    "name": "US tariff proposal",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "USTR proposes Section 301 tariffs on 14 economies; rates reported up to 15% for the EU and 20% for China, unconfirmed"
+     }
+    ]
+   },
+   {
+    "id": "ecb-hike",
+    "name": "ECB tightening",
+    "status": "Building",
+    "events": [
+     {
+      "d": "4 Dec",
+      "t": "DAX +0.40%, IBEX 35 -0.63%; ECB 25bp hike on 17 Dec still expected"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Bundesbank chief Nagel says a hike next week should not surprise; IBEX 35 +0.16%, DAX -0.45%"
+     },
+     {
+      "d": "8 Dec",
+      "t": "IBEX 35 -0.51%, DAX -0.16%, Stoxx 600 -0.27% before the Fed"
+     },
+     {
+      "d": "9 Dec",
+      "t": "IBEX 35 +0.35%, DAX +0.84%, Stoxx 600 +0.43%; Reuters poll: all 73 economists expect a 25bp hike"
+     },
+     {
+      "d": "10 Dec",
+      "t": "IBEX 35 -1.15%, DAX -1.43%, Stoxx 600 -1.25% after US CPI; ECB hike still expected",
+      "today": true
+     },
+     {
+      "d": "17 Dec",
+      "t": "ECB decision at 13:15 Dublin with new projections",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "spain-politics",
+    "name": "Spain after the election",
+    "status": "Building",
+    "events": [
+     {
+      "d": "29 Nov",
+      "t": "PP wins about 132 seats, Vox 52; Sánchez concedes"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Sánchez resigns as PSOE leader; IBEX 35 +0.04%"
+     },
+     {
+      "d": "1 Dec",
+      "t": "IBEX 35 +0.39% to 19,469.30; PP-Vox talks not yet reported to have started"
+     }
+    ]
+   },
+   {
+    "id": "ai-software",
+    "name": "AI software spending",
+    "status": "Building",
+    "events": [
+     {
+      "d": "2 Dec",
+      "t": "Salesforce beats on revenue ($11.63bn, +13%) but guides below forecasts; shares -10.9% after hours"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Salesforce closes down about 5% on weak guidance; Docusign and Guidewire also fall"
+     }
+    ]
+   },
+   {
+    "id": "openai-miss",
+    "name": "OpenAI revenue worries",
+    "status": "Building",
+    "events": [
+     {
+      "d": "3 Dec",
+      "t": "WSJ: OpenAI annualised revenue about $50bn, nearly 20% below Q4 target; Oracle and Nvidia fall after hours"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Samsung and SK hynix lead the Kospi down 5.16%"
+     }
+    ]
+   },
+   {
+    "id": "crypto-quantum",
+    "name": "Encryption scare and bitcoin",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "5 Dec",
+      "t": "Bitcoin hits $40,833, lowest since Jan 2024, then rebounds; closes at $43,018 (-5.16%), down about 25% on the week"
+     },
+     {
+      "d": "6 Dec",
+      "t": "Bitcoin rebounds 7.88% to $46,409 after OpenAI and Anthropic say the encryption flaws are not an immediate threat"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Bitcoin +2.14% to $47,403, extending its rebound"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Bitcoin -0.22% to $47,298 on Tuesday, holding most of its rebound"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Bitcoin +6.6% to $50,420 on Wednesday, its latest close in the data",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do wallets and exchanges announce post-quantum upgrades?",
+      "next": true
+     }
+    ]
+   }
+  ],
+  "meter": {
+   "value": 66,
+   "label": "Pressure is building",
+   "summary": "Funding doubts, a rate-hike path and a near-correction hit AI shares together. Broadcom and index demand for Anthropic show the spending story is not broken.",
+   "deflating": [
+    "Nscale paused a data centre tied to a $45bn Anthropic deal until financing closes",
+    "Nvidia fell about 5% and Nebius and CoreWeave also dropped",
+    "The S&P 500 is about 9.9% below its October high, and the Kospi fell 5.27% on Friday",
+    "Core inflation at 2.9% and a likely January hike raise the cost of funding AI builds"
+   ],
+   "inflating": [
+    "Broadcom rose about 2% after raising its fiscal 2027 AI chip revenue forecast to $125bn",
+    "UBS calls the funding strain a timing risk and not a demand problem",
+    "Anthropic joins the Nasdaq-100 on 21 December, which should bring index buying"
+   ]
+  },
+  "calendar": [
+   {
+    "day": "Fri 11",
+    "date": "2026-12-11",
+    "items": [
+     {
+      "what": "UK October GDP",
+      "why": "Shows whether Britain is slowing as rates and energy costs bite",
+      "time": "07:00 Dublin",
+      "link": "https://www.ons.gov.uk/releases/gdpmonthlyestimateukoctober2026"
+     },
+     {
+      "what": "Nasdaq publishes Nasdaq-100 additions and removals (after the close)",
+      "why": "Confirms Anthropic's entry on 21 December and the index buying that follows"
+     }
+    ]
+   },
+   {
+    "day": "Mon 14",
+    "date": "2026-12-14",
+    "items": [
+     {
+      "what": "Oracle quarterly results (after the US close)",
+      "why": "A test of whether AI data centre spending and funding plans are holding up",
+      "link": "https://investor.oracle.com/"
+     }
+    ]
+   }
+  ],
+  "call": {
+   "id": "2026-12-11-spx-fri",
+   "question": "Will the S&P 500 close above Thursday's 7,046.57 on Friday 11 Dec?",
+   "options": [
+    "Above 7,046.57 on Friday",
+    "At or below 7,046.57 on Friday"
+   ],
+   "resolvesLabel": "Monday's brief"
+  },
+  "resolutions": [
+   {
+    "id": "2026-12-10-yield-thu",
+    "question": "Will the US 10-year yield close above Wednesday's 4.94% on Thursday 10 Dec?",
+    "answer": "At or below 4.94% on Thursday",
+    "note": "The 10-year yield closed at 4.93% on Thursday, below 4.94%."
+   },
+   {
+    "id": "2026-12-09-spx-thu",
+    "question": "Will the S&P 500 close above Tuesday's 7,257.08 on Thursday 10 Dec?",
+    "answer": "At or below 7,257.08 on Thursday",
+    "note": "The S&P 500 closed at 7,046.57 on Thursday, below 7,257.08."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Headline CPI fell 0.1% in November and matched forecasts, yet the S&P 500 fell 2.91%. What best explains the drop?",
+    "o": [
+     "Headline CPI came in above forecasts, which surprised traders who expected a cooling",
+     "The 10-year yield jumped above 5%, which made bonds clearly more attractive than shares",
+     "Core inflation at 2.9% a year, a day after the Fed's hike, kept further hikes in play while AI funding worries hit tech shares",
+     "Petrol prices rose sharply, which pushed up costs for most S&P 500 companies"
+    ],
+    "a": 2,
+    "why": "Headline CPI matched forecasts and petrol fell about 8.6%, so those are wrong. The 10-year yield ended 1bp lower at 4.93%. The damage came from sticky core inflation and the rate path, together with AI funding fears."
+   },
+   {
+    "q": "Nscale paused its Monarch campus, and Nvidia, Nebius and CoreWeave fell. What is the main worry this raises for the AI trade?",
+    "o": [
+     "That funding for data centres, not demand for chips, may be the bottleneck as rates rise",
+     "That Anthropic has cancelled its $45bn computing agreement with Nscale",
+     "That Broadcom has cut its AI chip forecast after a weak quarter",
+     "That US export rules now stop Nvidia from selling chips to data centre builders"
+    ],
+    "a": 0,
+    "why": "Nscale said financing is not yet secured, and higher rates make that harder. Reports say Anthropic can exit if capacity is late, not that it cancelled, and Broadcom actually raised its AI forecast to $125bn. No new export rule was reported."
+   },
+   {
+    "q": "Gold fell 1.47% on a day when stocks plunged, while the dollar index rose 0.97%. Which explanation fits best?",
+    "o": [
+     "Investors sold gold to buy oil after Brent rose above $100",
+     "Gold miners reported falling output, which lowered the metal's price",
+     "Bitcoin's jump drew all safe-haven buyers away from gold",
+     "A stronger dollar and bets on more Fed hikes made non-yielding gold less attractive, outweighing any safe-haven demand"
+    ],
+    "a": 3,
+    "why": "A rising dollar makes gold dearer for other currencies, and higher expected rates raise the cost of holding an asset that pays no interest. Brent was about $90, not above $100, and miner output was not reported. Bitcoin's latest close in the data is from Wednesday, so it cannot explain Thursday's move."
+   }
+  ],
+  "coffee": "Sticky core inflation and a funding scare in AI data centres hit shares at the same time, which shows the AI boom now depends on cheap money as much as on chip demand.",
+  "sources": [
+   {
+    "l": "Yahoo Finance: Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+    "u": "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-over-1-500-195240205.html"
+   },
+   {
+    "l": "CoinDesk: US CPI fell in November, but core inflation pressures remained well above the Fed target",
+    "u": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
+   },
+   {
+    "l": "Morningstar: More Fed rate hikes still seen in play despite November CPI decline",
+    "u": "https://www.morningstar.com/economy/more-fed-rate-hikes-still-seen-play-despite-november-cpi-decline"
+   },
+   {
+    "l": "TechCrunch: Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+    "u": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+   },
+   {
+    "l": "Stockanalysis: Nscale pauses Anthropic data center in West Virginia, expects financing in Q1 2027",
+    "u": "https://stockanalysis.com/news/nscale-pauses-anthropic-data-center-west-virginia/"
+   },
+   {
+    "l": "CNBC: Stocks making the biggest moves Thursday",
+    "u": "https://cnbc.com/2026/12/10/stocks-moving-the-most-today-live-updates.html"
+   },
+   {
+    "l": "Business Standard: Asian stocks tumble as US inflation data, AI concerns trigger selloff",
+    "u": "https://www.business-standard.com/markets/news/asian-stocks-tumble-as-us-inflation-data-ai-concerns-trigger-selloff-126121100282_1.html"
+   },
+   {
+    "l": "MLQ: Kospi sinks nearly 4% and Nikkei 2.7% as Wall Street's rout hits Asia",
+    "u": "https://mlq.ai/news/kospi-sinks-nearly-4-and-nikkei-27-as-wall-streets-rout-hits-asia/"
+   },
+   {
+    "l": "Reuters poll via Yahoo Finance: ECB to hike rates on December 17",
+    "u": "https://finance.yahoo.com/economy/policy/articles/ecb-hike-rates-december-17-144653662.html"
+   },
+   {
+    "l": "Yahoo Finance: Anthropic is headed for the Nasdaq-100 as CoreWeave gets cut",
+    "u": "https://finance.yahoo.com/markets/stocks/articles/anthropic-headed-nasdaq-100-coreweave-041411353.html"
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "dateLabel": "Thursday 10 December 2026",
   "readMins": 6,
