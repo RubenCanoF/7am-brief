@@ -1,5 +1,1243 @@
 [
  {
+  "date": "2026-12-14",
+  "dateLabel": "Monday 14 December 2026",
+  "readMins": 6,
+  "asOf": "US & Europe: Friday 11 Dec close · Asia: Nikkei and Kospi Monday 14 Dec close, Hang Seng Friday 11 Dec close · Bitcoin: Saturday 12 Dec close",
+  "sixty": [
+   "Wall Street rebounded on Friday, with the Nasdaq up 1.09% and the S&P 500 up 0.28% to 7,066.17, but the S&P 500 still lost 3.2% on the week after the Fed hike and AI funding worries.",
+   "Brent fell about 6% to $84.77, its lowest close since August, as Iran peace hopes grew, and Japan and Korea bounced on Monday, with the Nikkei up 1.91% and the Kospi up 1.54%.",
+   "This week's tests are Oracle's results tonight, Anthropic's lock-up expiry on Tuesday and the ECB's expected rate hike on Thursday."
+  ],
+  "markets": [
+   {
+    "group": "United States",
+    "items": [
+     {
+      "name": "S&P 500",
+      "sym": "%5EGSPC",
+      "value": "7,066.17",
+      "hist": [
+       7561.6699,
+       7416.5898,
+       7340.5298,
+       7323.6299,
+       7175.8301,
+       6910.3901,
+       7237.1699,
+       7201.0898,
+       7182.7798,
+       7297.4902,
+       7344.73,
+       7404.2002,
+       7401.2598,
+       7405.98,
+       7297.0698,
+       7222.54,
+       7257.0801,
+       7258.0698,
+       7046.5698,
+       7066.1699
+      ],
+      "chg": 0.28,
+      "note": "Rose a little as buyers returned to chip shares and oil fell, but it still ended the week down 3.2%"
+     },
+     {
+      "name": "Nasdaq Composite",
+      "sym": "%5EIXIC",
+      "value": "23,587.96",
+      "hist": [
+       25136.2695,
+       24509.7598,
+       24328.3809,
+       24429.8809,
+       23879.1992,
+       22617.7305,
+       24089.5605,
+       23733.5391,
+       23585.8008,
+       24129.5,
+       24479.2109,
+       24800.0508,
+       24689.0098,
+       24773.0195,
+       24186.7793,
+       23826.0391,
+       24026.1094,
+       24063.3809,
+       23334.3398,
+       23587.9609
+      ],
+      "chg": 1.09,
+      "note": "Led the rebound as investors judged Thursday's chip sell-off overdone"
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "%5EDJI",
+      "value": "48,993.88",
+      "hist": [
+       52347.5508,
+       51608.1719,
+       50759.4219,
+       50198.1719,
+       49097.0586,
+       48147.3281,
+       49595.3086,
+       50018.6992,
+       50182.9492,
+       50774.9414,
+       50823.7305,
+       50935.3281,
+       51257.3203,
+       51156.8711,
+       50760.7891,
+       50420.6094,
+       50738.8008,
+       50735.1719,
+       49148.5898,
+       48993.8789
+      ],
+      "chg": -0.31,
+      "note": "Slipped while tech rebounded; it lost about 3.5% over the week"
+     }
+    ]
+   },
+   {
+    "group": "Europe",
+    "items": [
+     {
+      "name": "Stoxx Europe 600",
+      "sym": "%5ESTOXX",
+      "value": "643.67",
+      "hist": [
+       662.31,
+       650.72,
+       644.05,
+       638.41,
+       625.65,
+       636.97,
+       632.74,
+       626.03,
+       636.98,
+       643.85,
+       643.92,
+       648.76,
+       656.02,
+       656.67,
+       656.6,
+       654.99,
+       653.23,
+       656.02,
+       647.81,
+       643.67
+      ],
+      "chg": -0.64,
+      "note": "Fell again as rate-hike worries ahead of Thursday's ECB meeting weighed"
+     },
+     {
+      "name": "IBEX 35",
+      "sym": "%5EIBEX",
+      "value": "19,042.40",
+      "hist": [
+       19946.5996,
+       19625.3008,
+       19373.3008,
+       19186.1992,
+       18873.0996,
+       19181.0996,
+       19015.8008,
+       18635.8008,
+       19057.9004,
+       19386.5996,
+       19394.0996,
+       19469.3008,
+       19647.0996,
+       19590.0,
+       19466.3008,
+       19498.4004,
+       19399.8008,
+       19467.1992,
+       19242.6992,
+       19042.4004
+      ],
+      "chg": -1.04,
+      "note": "Fell with Europe ahead of the ECB's decision on 17 December"
+     },
+     {
+      "name": "DAX",
+      "sym": "%5EGDAXI",
+      "value": "25,315.60",
+      "hist": [
+       26598.6406,
+       26045.3691,
+       25736.2402,
+       25463.8105,
+       24802.7793,
+       25337.2695,
+       25017.8105,
+       24702.1309,
+       25215.5195,
+       25441.2402,
+       25373.6797,
+       25558.8008,
+       25801.2402,
+       25812.6797,
+       25917.0508,
+       25799.3594,
+       25758.9902,
+       25975.2598,
+       25605.0508,
+       25315.5996
+      ],
+      "chg": -1.13,
+      "note": "Slid with the rest of Europe as rate jitters and AI doubts lingered"
+     },
+     {
+      "name": "Euro Stoxx 50",
+      "sym": "%5ESTOXX50E",
+      "value": "6,075.43",
+      "hist": [
+       6348.3501,
+       6212.1099,
+       6154.3901,
+       6113.8599,
+       5941.9502,
+       6074.4702,
+       6003.7598,
+       5894.46,
+       6014.7402,
+       6089.2002,
+       6092.0898,
+       6137.3599,
+       6210.5898,
+       6221.0098,
+       6201.54,
+       6188.3901,
+       6173.8701,
+       6210.2998,
+       6120.96,
+       6075.4302
+      ],
+      "chg": -0.74,
+      "note": "Dropped with the wider European market before the ECB meeting"
+     }
+    ]
+   },
+   {
+    "group": "Asia",
+    "items": [
+     {
+      "name": "Nikkei 225",
+      "sym": "%5EN225",
+      "value": "58,665.82",
+      "hist": [
+       59662.0195,
+       58860.4297,
+       59024.2812,
+       59444.2109,
+       56436.6484,
+       58644.6289,
+       57011.6211,
+       57499.1602,
+       58711.1094,
+       60070.75,
+       60355.8516,
+       60632.7305,
+       61609.8984,
+       59944.7305,
+       59623.3594,
+       60012.3281,
+       59354.9883,
+       59814.0391,
+       57564.6094,
+       58665.8203
+      ],
+      "chg": 1.91,
+      "note": "Rebounded on Monday as chip shares recovered and a Bank of Japan survey showed big manufacturers upbeat"
+     },
+     {
+      "name": "Kospi",
+      "sym": "%5EKS11",
+      "value": "5,142.45",
+      "hist": [
+       4968.48,
+       5067.4399,
+       5137.8901,
+       4869.96,
+       4708.54,
+       5006.0298,
+       4697.5098,
+       4711.21,
+       4915.6802,
+       5221.1699,
+       5284.5801,
+       5348.8599,
+       5518.27,
+       5241.5498,
+       5223.9399,
+       5328.4102,
+       5260.8799,
+       5351.0898,
+       5064.3198,
+       5142.4502
+      ],
+      "chg": 1.54,
+      "note": "Recovered part of Friday's 5% drop as chip shares such as SK Hynix bounced"
+     },
+     {
+      "name": "Hang Seng",
+      "sym": "%5EHSI",
+      "value": "22,227.41",
+      "hist": [
+       23753.8398,
+       23508.1699,
+       23294.75,
+       22841.6191,
+       22410.8008,
+       22383.7402,
+       22219.6504,
+       21966.0098,
+       22226.8809,
+       22694.7695,
+       22902.4297,
+       22800.8906,
+       22663.3496,
+       22536.6191,
+       22272.5195,
+       22351.8594,
+       22552.7793,
+       22443.2891,
+       22424.4297,
+       22227.4102
+      ],
+      "chg": -0.88,
+      "note": "Fell on Friday while Japan and Korea were still catching up to the sell-off; Monday's close is not in the data"
+     }
+    ]
+   },
+   {
+    "group": "Rates & currencies",
+    "items": [
+     {
+      "name": "US 10-year yield",
+      "sym": "%5ETNX",
+      "value": "4.88%",
+      "hist": [
+       5.154,
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883
+      ],
+      "chgText": "−5bp",
+      "dir": -1,
+      "note": "Fell 5bp as oil dropped and inflation fears eased a little"
+     },
+     {
+      "name": "EUR/USD",
+      "sym": "EURUSD%3DX",
+      "value": "1.0762",
+      "hist": [
+       1.1025,
+       1.0998,
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0822,
+       1.0871,
+       1.0866,
+       1.0892,
+       1.0762
+      ],
+      "chg": -1.19,
+      "note": "Fell 1.19% against the dollar, although the dollar index slipped 0.15%, so the two gauges disagree"
+     },
+     {
+      "name": "Dollar index",
+      "sym": "DX-Y.NYB",
+      "value": "105.51",
+      "hist": [
+       103.41,
+       103.55,
+       103.49,
+       103.86,
+       103.9,
+       103.81,
+       104.32,
+       103.81,
+       103.67,
+       104.01,
+       104.39,
+       104.72,
+       104.84,
+       105.04,
+       104.9,
+       104.64,
+       104.74,
+       104.65,
+       105.67,
+       105.51
+      ],
+      "chg": -0.15,
+      "note": "Edged down after Thursday's 0.97% jump"
+     }
+    ]
+   },
+   {
+    "group": "Commodities & crypto",
+    "items": [
+     {
+      "name": "Brent crude",
+      "sym": "BZ%3DF",
+      "value": "$84.77",
+      "hist": [
+       95.84,
+       92.44,
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77
+      ],
+      "chg": -6.0,
+      "note": "Fell about 6% to its lowest close since August as traders priced in Iran de-escalation and a bigger US stock build"
+     },
+     {
+      "name": "WTI crude",
+      "sym": "CL%3DF",
+      "value": "$77.20",
+      "hist": [
+       88.56,
+       85.72,
+       86.01,
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2
+      ],
+      "chg": -5.75,
+      "note": "Fell almost 6% with Brent on the same peace hopes and a larger US inventory build"
+     },
+     {
+      "name": "Gold",
+      "sym": "GC%3DF",
+      "value": "$3,743.70",
+      "hist": [
+       3886.3,
+       3853.0,
+       3864.2,
+       3741.8999,
+       3685.5,
+       3515.3999,
+       3651.3999,
+       3561.8999,
+       3535.8,
+       3639.6001,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.8999,
+       3783.3,
+       3784.8,
+       3797.1001,
+       3801.8,
+       3745.8,
+       3743.7
+      ],
+      "chg": -0.06,
+      "note": "Barely moved, as a firmer dollar and rate-hike bets offset a little safe-haven buying"
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "value": "$47,602",
+      "hist": [
+       61210.9844,
+       59747.7656,
+       60378.1992,
+       60494.7109,
+       59866.3711,
+       59321.4219,
+       59959.4844,
+       59535.6602,
+       59621.582,
+       58867.9922,
+       52760.8906,
+       45358.2891,
+       43018.3359,
+       46408.9492,
+       47403.4336,
+       47297.5195,
+       50420.1289,
+       46876.6289,
+       46930.4453,
+       47602.0625
+      ],
+      "chg": 1.43,
+      "note": "Rose 1.4% in weekend trading (Saturday's close is the latest in the data)"
+     }
+    ]
+   }
+  ],
+  "stories": [
+   {
+    "id": "oil-iran-dec14",
+    "kicker": "Geopolitics / Oil",
+    "title": "Oil falls 6% to a four-month low as Iran peace hopes grow",
+    "chain": [
+     "The US House votes to curb US involvement in the Iran war, and traders see less risk of a wider conflict",
+     "Traders cut the 'risk premium' they had built into oil prices",
+     "A bigger-than-expected US stock build adds to the supply picture",
+     "Brent closes down about 6% at $84.77, its lowest close since August"
+    ],
+    "depth": {
+     "simple": "Oil prices include a 'risk premium': extra money traders pay in case war disrupts supply. On Friday that premium shrank. A US House vote to limit American involvement in the Iran war made a wider conflict look less likely, and US oil stockpiles grew by nearly twice what analysts expected. Brent, the global benchmark, fell about 6% to $84.77. Cheaper oil is good news for fuel bills and for inflation, but there is still no confirmed end to the conflict.",
+     "standard": "Brent fell 6.0% to $84.77 and WTI fell 5.75% to $77.20, the lowest Brent close since August. Reports cite the House vote to curb US involvement in the Iran war and hopes of de-escalation. US crude inventories rose 2.4 million barrels in the week to 4 December, nearly double the forecast. The IEA trimmed its 2027 surplus forecast to 2.5 million barrels a day, which did not stop the fall. Brent is still above the roughly $72 level seen before the conflict began in late February. Sources differ on exact settlement levels; the figures here come from the price file.",
+     "pro": "This is a risk-premium unwind rather than a change in physical supply: no verified flow data changed, and reports say physical crude stayed expensive while futures fell. That makes the move fragile if tanker incident reports resume. Lower oil helps the inflation path that central banks are fighting (the 10-year yield fell 5bp to 4.88%), but it also hits energy shares and partly reflects growth worries tied to the AI sell-off. Watch the Brent time spreads, verified tanker flows and any US-Iran talks."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Cheaper energy helps European inflation"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Nation Thailand: Brent falls 6% after US House votes to curb involvement in Iran war",
+      "u": "https://www.nationthailand.com/news/world/40074539"
+     },
+     {
+      "l": "Narrowit: Oil plunges 6% to four-month lows as Iran de-escalation hopes grow",
+      "u": "https://www.narrowit.com/news/oil-plunges-six-percent-iran-de-escalation-hopes-2026-12-11"
+     },
+     {
+      "l": "Globaleye24: Oil settles about 6% lower on Friday",
+      "u": "https://globaleye24.com/news/oil-settles-about-6-pct-lower-on-friday-4845"
+     },
+     {
+      "l": "Discovery Alert: Oil prices fall 6% to four-month low despite IEA surplus cut",
+      "u": "https://discoveryalert.com/news/oil-prices-four-month-low-december-2026/"
+     }
+    ]
+   },
+   {
+    "id": "ai-rebound-oracle-dec14",
+    "kicker": "Markets / AI",
+    "title": "Tech bounces on Friday, but the S&P 500 loses 3.2% on the week before Oracle reports",
+    "chain": [
+     "Investors decide Thursday's chip sell-off went too far",
+     "The Nasdaq gains 1.09% and the S&P 500 0.28%, while the Dow slips 0.31%",
+     "The week still ends with the S&P 500 down 3.2%",
+     "Oracle's results tonight test whether AI spending plans can still be funded"
+    ],
+    "depth": {
+     "simple": "After Thursday's big fall, some investors bought tech shares back, saying the drop was overdone. The Nasdaq rose 1.09%. But one good day does not fix a bad week: the S&P 500 lost 3.2% over five days. Tonight Oracle, a company building lots of AI data centres, reports results. Traders want to know whether it can keep paying for that building. Options prices suggest the shares could move about 15% either way.",
+     "standard": "The S&P 500 rose 0.28% to 7,066.17, the Nasdaq Composite 1.09% to 23,587.96 and the Dow fell 0.31% to 48,993.88. For the week the S&P 500 lost 3.2%, the Dow 3.5% and the Nasdaq 2.5%, according to one report. Oracle reports fiscal Q2 after the US close; analysts expect about $21.3bn revenue and adjusted earnings of about $1.89 a share. Its backlog of contracted future revenue is reported at $664bn, and options imply a record move of about 15%. Investors will focus on capital spending, free cash flow and how fast AI contracts turn into revenue.",
+     "pro": "The bounce looks like a relief rally in oversold chips, not a change in the funding story that drove Thursday: Nscale's pause and a Fed that has projected more hikes still raise the cost of debt-funded data centres. Oracle is the cleanest read on that: a huge backlog financed by heavy borrowing, so free cash flow, capex guidance and any comment on customer concentration matter more than the headline beat. A 15% implied move is the largest since 2011, which means positioning, not just results, will drive the reaction and spill over to Nvidia, neoclouds and credit spreads."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Investinglive: Nasdaq rebounds, but US stocks fall for the week",
+      "u": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/"
+     },
+     {
+      "l": "Yahoo Finance: Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+     },
+     {
+      "l": "AI Stock Wire: Oracle Q2 fiscal 2027 earnings preview",
+      "u": "https://aistockwire.com/blog/oracle-orcl-q2-fiscal-2027-earnings-preview-december-14-2026"
+     },
+     {
+      "l": "Value Add VC: Oracle earnings 14 Dec 2026, $664B RPO, what to watch",
+      "u": "https://valueaddvc.com/blog/oracle-earnings-december-14-2026-q2-fy27-preview-rpo-openai"
+     }
+    ]
+   },
+   {
+    "id": "europe-ecb-dec14",
+    "kicker": "Europe / ECB",
+    "title": "European shares slip again as the ECB's Thursday decision nears",
+    "chain": [
+     "Markets expect the ECB to raise rates by 0.25 points on Thursday",
+     "Traders focus on what the bank says about 2027",
+     "European shares fall for a second day: Stoxx 600 -0.64%, IBEX 35 -1.04%",
+     "The euro drops 1.19% to 1.0762 against the dollar"
+    ],
+    "depth": {
+     "simple": "The European Central Bank meets on Thursday and is expected to raise interest rates by a quarter of a point. Higher rates make borrowing dearer, which tends to weigh on company shares. On Friday European stocks fell again, and Spain's IBEX 35 lost 1.04% to 19,042.40. The big question is not Thursday's move, which is widely expected, but what the ECB signals about next year.",
+     "standard": "The Stoxx Europe 600 fell 0.64% to 643.67, the IBEX 35 1.04% to 19,042.40, the DAX 1.13% to 25,315.60 and the Euro Stoxx 50 0.74% to 6,075.43. A Reuters poll earlier showed all 73 economists expecting a 25bp hike on 17 December. One report said bets on how far the ECB will go by the end of 2027 have cooled. EUR/USD fell 1.19% to 1.0762, while the dollar index slipped 0.15%, so the data points in different directions. Intraday reports showed a bigger fall than the close; the closing figures from the price file are used here.",
+     "pro": "A hike is priced, so the information is in the 2027 guidance and the new staff projections: a cooling oil price lowers the energy-driven inflation path and could let the ECB sound less hawkish than the Fed, which already projects two more hikes. That divergence would weigh on the euro, which is near multi-month lows, while helping European exporters; banks gain from higher rates but suffer if growth fears dominate. Watch the wording on further hikes, the oil-price assumption in the projections and Spanish and Italian bond spreads."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "ECB decision Thursday at 13:15 Dublin"
+     },
+     {
+      "k": "eu",
+      "t": "IBEX 35 -1.04%"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Finimize: European stocks slide as rate jitters and AI doubts hit",
+      "u": "https://finimize.com/content/european-stocks-slide-as-rate-jitters-and-ai-doubts-hit"
+     },
+     {
+      "l": "CEOEconomy: European stocks recover some AI losses; euro nears 19-month low",
+      "u": "https://ceoeconomy.com/article/european-stocks-rebound-week-stoxx-600-dax-ftse-ecb-hike"
+     },
+     {
+      "l": "Reuters poll via Yahoo Finance: ECB to hike rates on December 17",
+      "u": "https://finance.yahoo.com/economy/policy/articles/ecb-hike-rates-december-17-144653662.html"
+     },
+     {
+      "l": "Longbridge: European stocks close lower as expectations for ECB rate hikes cool",
+      "u": "https://longbridge.com/en/news/308113640"
+     }
+    ]
+   },
+   {
+    "id": "asia-rebound-dec14",
+    "kicker": "Asia / Markets",
+    "title": "Japan and Korea bounce back after Friday's rout",
+    "chain": [
+     "Wall Street's tech rebound on Friday lifts risk appetite",
+     "A Bank of Japan survey shows big manufacturers at their most upbeat since 1991",
+     "Chip shares such as SK Hynix recover",
+     "The Nikkei closes up 1.91% at 58,665.82 and the Kospi up 1.54% at 5,142.45"
+    ],
+    "depth": {
+     "simple": "Last Friday Japan and South Korea had their worst day in a while. On Monday they bounced back. The Nikkei rose 1.91% and the Kospi 1.54%, helped by chip shares and a Bank of Japan survey (the Tankan) showing big manufacturers feeling the most confident since 1991. But the gains only recover part of the losses, and the Kospi is still below where it was a week ago.",
+     "standard": "The Nikkei 225 closed at 58,665.82 (+1.91%) and the Kospi at 5,142.45 (+1.54%) on Monday, against Friday's falls of 3.74% and 5.27%. SK Hynix reportedly rose about 4.4% and Samsung Electronics about 1%. The Hang Seng's latest close in the data is Friday's, down 0.88% to 22,227.41. Investors remain cautious about whether AI infrastructure spending will pay off.",
+     "pro": "A rebound after a forced-selling day is normal; the question is whether foreign investors return to Korean chips or whether the earlier drop, which reports linked to paused program trading, leaves lingering positioning damage. The Tankan strength is a domestic support for Japan, but the yen and Bank of Japan policy this week can still change the picture for exporters. Oracle's results tonight are the next catalyst for the whole Asian chip chain."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Kaohoon International: Japan leads Asian stock rebound after Wall Street tech recovery",
+      "u": "https://www.kaohooninternational.com/markets/596412"
+     },
+     {
+      "l": "Globaleye24: Asian stocks rebound as tech recovers from Friday selloff",
+      "u": "https://globaleye24.com/news/asian-stocks-rebound-as-tech-recovers-from-friday-selloff-5282"
+     },
+     {
+      "l": "Tulsian AI: Asian stocks rise as chipmakers jump 4%",
+      "u": "https://news.tulsian.ai/news/sector-market/asian-stocks-rise-as-chipmakers-jump-4.html"
+     }
+    ]
+   },
+   {
+    "id": "anthropic-lockup-dec14",
+    "kicker": "IPOs / AI",
+    "title": "Anthropic's first lock-up ends Tuesday as analysts can start covering it",
+    "chain": [
+     "Analysts' quiet period reportedly ends on Monday, so research notes can start",
+     "On Tuesday up to about 303 million shares held by early investors become free to sell",
+     "Traders watch whether holders sell or hold",
+     "Index funds are expected to buy when it joins the Nasdaq-100 on 21 December"
+    ],
+    "depth": {
+     "simple": "When a company lists on the stock market, early investors usually promise not to sell for a while. That promise is called a lock-up. Anthropic's first one ends on Tuesday, so up to about 303 million shares could be sold. More shares for sale can push a price down. At the same time, funds that track the Nasdaq-100 are expected to buy Anthropic when it joins that index on 21 December. Those two forces pull in opposite directions.",
+     "standard": "Reports say up to about 303 million shares are released on 15 December, the first of several steps on 5 January, 19 January and 2 February 2027. The main 180-day lock-up reportedly runs to May 2027. The analyst quiet period is said to end Monday, which lets banks that worked on the IPO publish research. One report put the shares near $118 on 7 December, about 42% above the $83 IPO price. The Nasdaq-100 entry on 21 December was reported as confirmed last week; one source this week still calls it unconfirmed.",
+     "pro": "Lock-up supply is known and usually partly priced, so the reaction depends on how much of the 303m shares insiders actually sell and how much index demand arrives on 21 December (JPMorgan estimated about $12.7bn). Analyst initiations can add demand, while the funding strain at partner Nscale adds a fundamental question. Watch volume, borrow costs for shorting and block trades."
+    },
+    "tags": [],
+    "disclosure": "The 7am Brief is written by Claude, which is made by Anthropic. This brief takes no view on buying Anthropic shares.",
+    "sources": [
+     {
+      "l": "The Motley Fool: Anthropic's lock-up expirations start Dec. 15",
+      "u": "https://www.fool.com/investing/2026/11/27/anthropic-s-lock-up-expirations-start-dec-15-here-s-what-investors-should-know-before-then/"
+     },
+     {
+      "l": "FinanceFeeds: Anthropic lock-up expiration, 303 million shares unlock Tuesday",
+      "u": "https://financefeeds.com/anthropic-lock-up-expiration-303-million-shares-december-15/"
+     },
+     {
+      "l": "Admirals: Anthropic lock-up expiration dates and analyst quiet period",
+      "u": "https://admiralmarkets.com/analytics/traders-blog/anthropic-lock-up-expiration-dates-ant-stock"
+     }
+    ]
+   }
+  ],
+  "number": {
+   "value": "-3.2%",
+   "label": "S&P 500 weekly fall, week to 11 December",
+   "context": "Even with Friday's rebound, the index lost 3.2% over the week, its worst in the recent run, as a Fed hike, firm inflation and AI funding worries hit together."
+  },
+  "word": {
+   "term": "Risk premium",
+   "def": "The extra price investors build into an asset to cover the chance of something going wrong, such as a war cutting oil supply. When the fear fades, the premium shrinks and the price falls.",
+   "inToday": "Brent fell about 6% as traders removed some of the Iran war risk premium after the US House vote."
+  },
+  "threads": [
+   {
+    "id": "ai-selloff",
+    "name": "AI sell-off",
+    "status": "Building",
+    "events": [
+     {
+      "d": "7 Dec",
+      "t": "S&P 500 -1.02% to 7,222.54 and Nasdaq -1.49% to 23,826.04 as Nvidia and Tesla fall; Nikkei +0.64% and Kospi +1.84% rebound on Tuesday"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Nasdaq +0.84% to 24,026.11 and S&P 500 +0.48% to 7,257.08 in a pre-Fed rebound; Nikkei -1.2% and Kospi -1.31% on Wednesday"
+     },
+     {
+      "d": "9 Dec",
+      "t": "S&P 500 flat at 7,258.07 and Nasdaq +0.16% to 24,063.38 after the Fed hike; Broadcom's AI sales +245% lift after-hours trading"
+     },
+     {
+      "d": "10 Dec",
+      "t": "S&P 500 -2.91% to 7,046.57 and Nasdaq -3.03% on hot core inflation and AI funding fears; Nikkei -3.74% and Kospi -5.27% on Friday"
+     },
+     {
+      "d": "11 Dec",
+      "t": "S&P 500 +0.28% to 7,066.17 and Nasdaq +1.09% to 23,587.96 on Friday, but the week is -3.2%; Nikkei +1.91% and Kospi +1.54% on Monday",
+      "today": true
+     },
+     {
+      "d": "14 Dec",
+      "t": "Oracle reports after the close",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-funding",
+    "name": "AI funding strain",
+    "status": "Building",
+    "events": [
+     {
+      "d": "10 Dec",
+      "t": "Nscale pauses Monarch campus until financing closes (expected Q1 2027); Nebius -7%, CoreWeave -3%, Nvidia about -5%"
+     },
+     {
+      "d": "14 Dec",
+      "t": "Oracle reports tonight; its $664bn backlog and capex plans are the test",
+      "today": true
+     },
+     {
+      "d": "15 Dec",
+      "t": "Anthropic lock-up expiry and the next read on neocloud funding",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "nvidia-ceo",
+    "name": "Nvidia under pressure",
+    "status": "Building",
+    "events": [
+     {
+      "d": "4 Dec",
+      "t": "Nvidia about -8% after the Senate hearing; Trump says 'nothing criminal'; a 10-Q delay to 9 Dec is reported, sources differ"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Nvidia -5.72% to $130.87 after its 10-Q notice flags material control weaknesses tied to the Huang probe"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Nvidia slips less than 1% after Monday's drop; sources differ on the exact move"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Nvidia files its 10-Q: material weaknesses, no restatement, SEC, DOJ and Commerce investigating; shares about +1% after hours"
+     },
+     {
+      "d": "10 Dec",
+      "t": "Huang appears before Congress behind closed doors; Nvidia falls about 5% as chip shares sell off"
+     }
+    ]
+   },
+   {
+    "id": "fed-hikes",
+    "name": "Fed hiking again",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "7 Dec",
+      "t": "10-year yield -2bp to 5.00%; CME FedWatch about 95% for a 25bp hike on Wednesday"
+     },
+     {
+      "d": "8 Dec",
+      "t": "10-year yield flat at 5.00%; CME FedWatch about 95% for a 25bp hike"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Fed hikes 25bp, unanimous, and projects two more hikes in 2027; 10-year yield -7bp to 4.94%"
+     },
+     {
+      "d": "10 Dec",
+      "t": "CPI: headline -0.1% m/m, 3.7% y/y; core 0.2% m/m, 2.9% y/y; about 80% priced for a January hike; 10-year yield -1bp to 4.93%"
+     },
+     {
+      "d": "11 Dec",
+      "t": "10-year yield -5bp to 4.88% as oil falls 6%; January hike still the base case in reports",
+      "today": true
+     },
+     {
+      "d": "15 Dec",
+      "t": "US PPI and later retail sales test the rate path",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "hormuz",
+    "name": "Iran and the Strait of Hormuz",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "7 Dec",
+      "t": "Brent -1.9% to $89.89 even as Iran claims more tanker mine strikes; claims unverified"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Brent +0.96% to $90.75 on more reported tanker incidents; Iranian claims still unverified"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Brent -1.16% to $89.70 on a US stock build; Iranian tanker-mine claims remain unverified and the US denies the seven-tanker figure"
+     },
+     {
+      "d": "10 Dec",
+      "t": "Brent +0.54% to $90.18, WTI -0.12% to $81.91; tanker incident reports vs rising US stocks; claims unverified"
+     },
+     {
+      "d": "11 Dec",
+      "t": "Brent -6% to $84.77, lowest close since August, after the US House votes to curb involvement in the Iran war; no confirmed end to the conflict",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Verified flow data or US-Iran talks would move oil",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-ipo",
+    "name": "Anthropic IPO",
+    "status": "Building",
+    "events": [
+     {
+      "d": "3 Dec",
+      "t": "ANT +8.3% to a record close of $121.04 on the cyber rally; Nasdaq-100 entry reported for 21 Dec"
+     },
+     {
+      "d": "4 Dec",
+      "t": "ANT +4.1% to a record close of $126.00; Nasdaq-100 entry confirmed for 21 Dec; JPMorgan sees about $12.7bn of index buying"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Anthropic's market value reported at about $1.7 trillion, passing Tesla"
+     },
+     {
+      "d": "10 Dec",
+      "t": "Nscale pauses the Monarch campus tied to Anthropic's $45bn compute deal; Nasdaq-100 changes due after Friday's close"
+     },
+     {
+      "d": "14 Dec",
+      "t": "Analyst quiet period reportedly ends; Nasdaq-100 entry due 21 Dec",
+      "today": true
+     },
+     {
+      "d": "15 Dec",
+      "t": "Lock-up expiry for up to 303m shares",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "asia-stress",
+    "name": "Asia market stress",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "8 Dec",
+      "t": "Kospi +1.84% to 5,320.11 and Nikkei +0.64% to 60,003.58 on Tuesday; Hang Seng +0.36% on Monday"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Nikkei -1.2% to 59,294.07 and Kospi -1.31% to 5,258.36 on Wednesday; Hang Seng +0.9% on Tuesday"
+     },
+     {
+      "d": "10 Dec",
+      "t": "Nikkei +0.84% to 59,853.34 and Kospi +2.03% to 5,367.93 on Thursday; Hang Seng -0.49% on Wednesday"
+     },
+     {
+      "d": "11 Dec",
+      "t": "Nikkei -3.74% to 57,576.48 and Kospi -5.27% to 5,069.10 on Friday; Hang Seng -0.08% on Thursday"
+     },
+     {
+      "d": "14 Dec",
+      "t": "Nikkei +1.91% to 58,665.82 and Kospi +1.54% to 5,142.45 on Monday; Hang Seng -0.88% on Friday",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do foreign investors return to Korean chip shares?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tariffs",
+    "name": "US tariff proposal",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "USTR proposes Section 301 tariffs on 14 economies; rates reported up to 15% for the EU and 20% for China, unconfirmed"
+     }
+    ]
+   },
+   {
+    "id": "ecb-hike",
+    "name": "ECB tightening",
+    "status": "Building",
+    "events": [
+     {
+      "d": "7 Dec",
+      "t": "Bundesbank chief Nagel says a hike next week should not surprise; IBEX 35 +0.16%, DAX -0.45%"
+     },
+     {
+      "d": "8 Dec",
+      "t": "IBEX 35 -0.51%, DAX -0.16%, Stoxx 600 -0.27% before the Fed"
+     },
+     {
+      "d": "9 Dec",
+      "t": "IBEX 35 +0.35%, DAX +0.84%, Stoxx 600 +0.43%; Reuters poll: all 73 economists expect a 25bp hike"
+     },
+     {
+      "d": "10 Dec",
+      "t": "IBEX 35 -1.15%, DAX -1.43%, Stoxx 600 -1.25% after US CPI; ECB hike still expected"
+     },
+     {
+      "d": "11 Dec",
+      "t": "IBEX 35 -1.04%, DAX -1.13%, Stoxx 600 -0.64%; EUR/USD -1.19% to 1.0762; hike still expected",
+      "today": true
+     },
+     {
+      "d": "17 Dec",
+      "t": "ECB decision at 13:15 Dublin with new projections",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "spain-politics",
+    "name": "Spain after the election",
+    "status": "Building",
+    "events": [
+     {
+      "d": "29 Nov",
+      "t": "PP wins about 132 seats, Vox 52; Sánchez concedes"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Sánchez resigns as PSOE leader; IBEX 35 +0.04%"
+     },
+     {
+      "d": "1 Dec",
+      "t": "IBEX 35 +0.39% to 19,469.30; PP-Vox talks not yet reported to have started"
+     }
+    ]
+   },
+   {
+    "id": "ai-software",
+    "name": "AI software spending",
+    "status": "Building",
+    "events": [
+     {
+      "d": "2 Dec",
+      "t": "Salesforce beats on revenue ($11.63bn, +13%) but guides below forecasts; shares -10.9% after hours"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Salesforce closes down about 5% on weak guidance; Docusign and Guidewire also fall"
+     }
+    ]
+   },
+   {
+    "id": "openai-miss",
+    "name": "OpenAI revenue worries",
+    "status": "Building",
+    "events": [
+     {
+      "d": "3 Dec",
+      "t": "WSJ: OpenAI annualised revenue about $50bn, nearly 20% below Q4 target; Oracle and Nvidia fall after hours"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Samsung and SK hynix lead the Kospi down 5.16%"
+     }
+    ]
+   },
+   {
+    "id": "crypto-quantum",
+    "name": "Encryption scare and bitcoin",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "5 Dec",
+      "t": "Bitcoin hits $40,833, lowest since Jan 2024, then rebounds; closes at $43,018 (-5.16%), down about 25% on the week"
+     },
+     {
+      "d": "6 Dec",
+      "t": "Bitcoin rebounds 7.88% to $46,409 after OpenAI and Anthropic say the encryption flaws are not an immediate threat"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Bitcoin +2.14% to $47,403, extending its rebound"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Bitcoin -0.22% to $47,298 on Tuesday, holding most of its rebound"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Bitcoin +6.6% to $50,420 on Wednesday, its latest close in the data"
+     },
+     {
+      "d": "Next",
+      "t": "Do wallets and exchanges announce post-quantum upgrades?",
+      "next": true
+     }
+    ]
+   }
+  ],
+  "meter": {
+   "value": 63,
+   "label": "Pressure easing, not gone",
+   "summary": "A Friday rebound and cheaper oil helped, but funding worries and a Fed on a hiking path remain. Oracle tonight is the next test.",
+   "deflating": [
+    "The S&P 500 lost 3.2% on the week despite Friday's bounce",
+    "Nscale's paused data centre shows that funding, not demand, is the weak link",
+    "Oracle's heavy spending is financed by borrowing, with an implied 15% move on results",
+    "Higher rates raise the cost of debt-funded AI building"
+   ],
+   "inflating": [
+    "The Nasdaq rose 1.09% on Friday as investors called the chip sell-off overdone",
+    "Oracle's reported $664bn backlog shows large contracted demand",
+    "Anthropic is expected to join the Nasdaq-100 on 21 December, bringing index buying",
+    "Japan and Korea chip shares recovered on Monday"
+   ]
+  },
+  "calendar": [
+   {
+    "day": "Mon 14",
+    "date": "2026-12-14",
+    "items": [
+     {
+      "what": "Oracle quarterly results and call (after the US close)",
+      "why": "A test of whether AI data centre spending and its funding are holding up",
+      "time": "22:00 Dublin",
+      "link": "https://investor.oracle.com/"
+     },
+     {
+      "what": "Analyst quiet period for Anthropic reportedly ends",
+      "why": "Banks from the IPO can start publishing research on the shares"
+     }
+    ]
+   },
+   {
+    "day": "Tue 15",
+    "date": "2026-12-15",
+    "items": [
+     {
+      "what": "Anthropic first lock-up expiry (up to about 303m shares)",
+      "why": "More shares become free to sell, before index buying on 21 December"
+     },
+     {
+      "what": "US producer price index (PPI)",
+      "why": "A check on inflation pipeline pressure after last week's CPI",
+      "link": "https://www.bls.gov/schedule/news_release/ppi.htm"
+     }
+    ]
+   },
+   {
+    "day": "Thu 17",
+    "date": "2026-12-17",
+    "items": [
+     {
+      "what": "ECB interest rate decision and new projections",
+      "why": "A 25bp hike is expected; the 2027 guidance matters more",
+      "time": "13:15 Dublin",
+      "link": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html"
+     },
+     {
+      "what": "Micron quarterly results",
+      "why": "Another read on AI memory-chip demand",
+      "link": "https://investors.micron.com/"
+     }
+    ]
+   },
+   {
+    "day": "Fri 18",
+    "date": "2026-12-18",
+    "items": [
+     {
+      "what": "Quad witching and index rebalances at the US close",
+      "why": "Options and futures expire together, which can make trading volatile"
+     }
+    ]
+   }
+  ],
+  "call": {
+   "id": "2026-12-14-brent-tue",
+   "question": "Will Brent close above Friday's $84.77 on Tuesday 15 Dec?",
+   "options": [
+    "Above $84.77 on Tuesday",
+    "At or below $84.77 on Tuesday"
+   ],
+   "resolvesLabel": "Wednesday's brief"
+  },
+  "resolutions": [
+   {
+    "id": "2026-12-11-spx-fri",
+    "question": "Will the S&P 500 close above Thursday's 7,046.57 on Friday 11 Dec?",
+    "answer": "Above 7,046.57 on Friday",
+    "note": "The S&P 500 closed at 7,066.17 on Friday, above 7,046.57."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Brent fell about 6% on Friday while US crude stocks rose and a House vote curbed US involvement in the Iran war. What does the size of the fall most suggest?",
+    "o": [
+     "Traders removed part of a war risk premium, since no verified change in physical supply was reported",
+     "Global oil demand collapsed, as shown by the IEA raising its 2027 surplus forecast",
+     "Iran agreed to reopen the Strait of Hormuz, ending the shipping risk",
+     "OPEC announced extra output, which flooded the market with supply"
+    ],
+    "a": 0,
+    "why": "Reports describe de-escalation hopes and a bigger stock build, with no confirmed end to the conflict. The IEA actually trimmed its 2027 surplus forecast, so the demand-collapse and supply-flood stories do not fit. The tempting alternative, a Hormuz reopening, was not reported."
+   },
+   {
+    "q": "The ECB is widely expected to hike on Thursday and Stoxx 600 is down two days running. Which outcome would most surprise markets?",
+    "o": [
+     "A 25bp hike with guidance that more hikes in 2027 are likely",
+     "A 25bp hike with guidance that cheaper oil gives the bank room to pause",
+     "No hike at all",
+     "A 25bp hike that matches the Reuters poll of 73 economists"
+    ],
+    "a": 2,
+    "why": "All 73 economists in the Reuters poll expected 25bp, so a hike is priced and a match is no surprise. The guidance on 2027 is where news could come from, but a skipped hike would shock far more than either wording."
+   },
+   {
+    "q": "Oracle has a reported $664bn backlog, yet options price a record 15% move. What explains the nervousness?",
+    "o": [
+     "Investors doubt Oracle has any customers for its cloud",
+     "The backlog is only a promise of future revenue, so the cost of financing it and free cash flow now matter more",
+     "Oracle has said it will cut its data centre spending",
+     "Anthropic's lock-up expiry directly changes Oracle's earnings"
+    ],
+    "a": 1,
+    "why": "A big backlog shows demand, but it must be built with borrowed money, so capex, free cash flow and funding costs drive the reaction, the same worry behind Nscale's pause. Oracle has not announced a spending cut, and the lock-up affects Anthropic's shares, not Oracle's profit."
+   }
+  ],
+  "coffee": "Even after Friday's rebound the S&P 500 lost 3.2% on the week, which shows that cheaper oil and a tech bounce cannot yet cancel the cost of money behind the AI build-out.",
+  "sources": [
+   {
+    "l": "Nation Thailand: Brent falls 6% after US House votes to curb involvement in Iran war",
+    "u": "https://www.nationthailand.com/news/world/40074539"
+   },
+   {
+    "l": "Narrowit: Oil plunges 6% to four-month lows as Iran de-escalation hopes grow",
+    "u": "https://www.narrowit.com/news/oil-plunges-six-percent-iran-de-escalation-hopes-2026-12-11"
+   },
+   {
+    "l": "Globaleye24: Oil settles about 6% lower on Friday",
+    "u": "https://globaleye24.com/news/oil-settles-about-6-pct-lower-on-friday-4845"
+   },
+   {
+    "l": "Discovery Alert: Oil prices fall 6% to four-month low despite IEA surplus cut",
+    "u": "https://discoveryalert.com/news/oil-prices-four-month-low-december-2026/"
+   },
+   {
+    "l": "Investinglive: Nasdaq rebounds, but US stocks fall for the week",
+    "u": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/"
+   },
+   {
+    "l": "Yahoo Finance: Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
+    "u": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html"
+   },
+   {
+    "l": "AI Stock Wire: Oracle Q2 fiscal 2027 earnings preview",
+    "u": "https://aistockwire.com/blog/oracle-orcl-q2-fiscal-2027-earnings-preview-december-14-2026"
+   },
+   {
+    "l": "Value Add VC: Oracle earnings 14 Dec 2026, $664B RPO, what to watch",
+    "u": "https://valueaddvc.com/blog/oracle-earnings-december-14-2026-q2-fy27-preview-rpo-openai"
+   },
+   {
+    "l": "Finimize: European stocks slide as rate jitters and AI doubts hit",
+    "u": "https://finimize.com/content/european-stocks-slide-as-rate-jitters-and-ai-doubts-hit"
+   },
+   {
+    "l": "CEOEconomy: European stocks recover some AI losses; euro nears 19-month low",
+    "u": "https://ceoeconomy.com/article/european-stocks-rebound-week-stoxx-600-dax-ftse-ecb-hike"
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "dateLabel": "Friday 11 December 2026",
   "readMins": 6,
