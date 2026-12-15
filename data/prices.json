@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T23:26:40Z",
+ "generatedAt": "2026-12-15T01:24:06Z",
  "assets": [
   {
    "group": "United States",
@@ -347,11 +347,10 @@
    "group": "Rates & currencies",
    "name": "EUR/USD",
    "sym": "EURUSD%3DX",
-   "value": "1.0762",
-   "close": 1.0762,
-   "closeDate": "2026-12-11",
+   "value": "1.0785",
+   "close": 1.0785,
+   "closeDate": "2026-12-14",
    "hist": [
-    1.1025,
     1.0998,
     1.0993,
     1.0972,
@@ -370,9 +369,10 @@
     1.0871,
     1.0866,
     1.0892,
-    1.0762
+    1.0762,
+    1.0785
    ],
-   "chg": -1.19
+   "chg": 0.21
   },
   {
    "group": "Rates & currencies",
