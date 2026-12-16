@@ -1,5 +1,1251 @@
 [
  {
+  "date": "2026-12-16",
+  "dateLabel": "Wednesday 16 December 2026",
+  "readMins": 6,
+  "asOf": "US stocks, Europe, Hang Seng, 10-year yield, dollar index & Bitcoin: Monday 14 Dec close · Euro, oil & gold: Tuesday 15 Dec close · Nikkei & Kospi: Wednesday 16 Dec close. Tuesday's Wall Street close is in the stories",
+  "sixty": [
+   "Wall Street fell for a second day on Tuesday, with the S&P 500 down about 1.3% to its lowest close since April, after core producer prices rose 0.4% against 0.2% expected.",
+   "Oracle jumped about 10% as investors looked past its smaller backlog, Nvidia fell 3.6% after Reuters reported it had halted some chip shipments to China, and Brent slipped to $83.17.",
+   "Today brings UK inflation and US retail sales, ahead of Thursday's ECB and Bank of England decisions and Micron's results."
+  ],
+  "markets": [
+   {
+    "group": "United States",
+    "items": [
+     {
+      "name": "S&P 500",
+      "sym": "%5EGSPC",
+      "value": "6,984.58",
+      "hist": [
+       7416.5898,
+       7340.5298,
+       7323.6299,
+       7175.8301,
+       6910.3901,
+       7237.1699,
+       7201.0898,
+       7182.7798,
+       7297.4902,
+       7344.73,
+       7404.2002,
+       7401.2598,
+       7405.98,
+       7297.0698,
+       7222.54,
+       7257.0801,
+       7258.0698,
+       7046.5698,
+       7066.1699,
+       6984.5801
+      ],
+      "chg": -1.15,
+      "note": "Monday close: fell 1.15% as tech dropped about 2% before Oracle's results. Tuesday's close is covered in the stories"
+     },
+     {
+      "name": "Nasdaq Composite",
+      "sym": "%5EIXIC",
+      "value": "23,308.75",
+      "hist": [
+       24509.7598,
+       24328.3809,
+       24429.8809,
+       23879.1992,
+       22617.7305,
+       24089.5605,
+       23733.5391,
+       23585.8008,
+       24129.5,
+       24479.2109,
+       24800.0508,
+       24689.0098,
+       24773.0195,
+       24186.7793,
+       23826.0391,
+       24026.1094,
+       24063.3809,
+       23334.3398,
+       23587.9609,
+       23308.75
+      ],
+      "chg": -1.18,
+      "note": "Monday close: tech led the slide while investors waited for Oracle"
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "%5EDJI",
+      "value": "48,499.55",
+      "hist": [
+       51608.1719,
+       50759.4219,
+       50198.1719,
+       49097.0586,
+       48147.3281,
+       49595.3086,
+       50018.6992,
+       50182.9492,
+       50774.9414,
+       50823.7305,
+       50935.3281,
+       51257.3203,
+       51156.8711,
+       50760.7891,
+       50420.6094,
+       50738.8008,
+       50735.1719,
+       49148.5898,
+       48993.8789,
+       48499.5508
+      ],
+      "chg": -1.01,
+      "note": "Monday close: early gains faded before Oracle reported"
+     }
+    ]
+   },
+   {
+    "group": "Europe",
+    "items": [
+     {
+      "name": "Stoxx Europe 600",
+      "sym": "%5ESTOXX",
+      "value": "642.16",
+      "hist": [
+       650.72,
+       644.05,
+       638.41,
+       625.65,
+       636.97,
+       632.74,
+       626.03,
+       636.98,
+       643.85,
+       643.92,
+       648.76,
+       656.02,
+       656.67,
+       656.6,
+       654.99,
+       653.23,
+       656.02,
+       647.81,
+       643.67,
+       642.16
+      ],
+      "chg": -0.23,
+      "note": "Monday close: slipped a little as investors waited for Oracle and the ECB"
+     },
+     {
+      "name": "IBEX 35",
+      "sym": "%5EIBEX",
+      "value": "19,018.40",
+      "hist": [
+       19625.3008,
+       19373.3008,
+       19186.1992,
+       18873.0996,
+       19181.0996,
+       19015.8008,
+       18635.8008,
+       19057.9004,
+       19386.5996,
+       19394.0996,
+       19469.3008,
+       19647.0996,
+       19590.0,
+       19466.3008,
+       19498.4004,
+       19399.8008,
+       19467.1992,
+       19242.6992,
+       19042.4004,
+       19018.4004
+      ],
+      "chg": -0.13,
+      "note": "Monday close: edged lower in a quiet session before Thursday's ECB decision"
+     },
+     {
+      "name": "DAX",
+      "sym": "%5EGDAXI",
+      "value": "25,358.32",
+      "hist": [
+       26045.3691,
+       25736.2402,
+       25463.8105,
+       24802.7793,
+       25337.2695,
+       25017.8105,
+       24702.1309,
+       25215.5195,
+       25441.2402,
+       25373.6797,
+       25558.8008,
+       25801.2402,
+       25812.6797,
+       25917.0508,
+       25799.3594,
+       25758.9902,
+       25975.2598,
+       25605.0508,
+       25315.5996,
+       25358.3203
+      ],
+      "chg": 0.17,
+      "note": "Monday close: edged up while other European indexes were flat to lower"
+     },
+     {
+      "name": "Euro Stoxx 50",
+      "sym": "%5ESTOXX50E",
+      "value": "6,075.15",
+      "hist": [
+       6212.1099,
+       6154.3901,
+       6113.8599,
+       5941.9502,
+       6074.4702,
+       6003.7598,
+       5894.46,
+       6014.7402,
+       6089.2002,
+       6092.0898,
+       6137.3599,
+       6210.5898,
+       6221.0098,
+       6201.54,
+       6188.3901,
+       6173.8701,
+       6210.2998,
+       6120.96,
+       6075.4302,
+       6075.1499
+      ],
+      "chg": -0.0,
+      "note": "Monday close: flat as gains and losses cancelled out"
+     }
+    ]
+   },
+   {
+    "group": "Asia",
+    "items": [
+     {
+      "name": "Nikkei 225",
+      "sym": "%5EN225",
+      "value": "57,995.53",
+      "hist": [
+       58860.4297,
+       59024.2812,
+       59444.2109,
+       56436.6484,
+       58644.6289,
+       57011.6211,
+       57499.1602,
+       58711.1094,
+       60070.75,
+       60355.8516,
+       60632.7305,
+       61609.8984,
+       59944.7305,
+       59623.3594,
+       60012.3281,
+       59354.9883,
+       59814.0391,
+       57564.6094,
+       58683.5586,
+       57995.5312
+      ],
+      "chg": -1.17,
+      "note": "Wednesday close: lower after Wall Street's drop on hot US producer prices, with an early loss of up to 2.4% mostly recovered"
+     },
+     {
+      "name": "Kospi",
+      "sym": "%5EKS11",
+      "value": "5,040.54",
+      "hist": [
+       5067.4399,
+       5137.8901,
+       4869.96,
+       4708.54,
+       5006.0298,
+       4697.5098,
+       4711.21,
+       4915.6802,
+       5221.1699,
+       5284.5801,
+       5348.8599,
+       5518.27,
+       5241.5498,
+       5223.9399,
+       5328.4102,
+       5260.8799,
+       5351.0898,
+       5064.3198,
+       5131.2402,
+       5040.54
+      ],
+      "chg": -1.77,
+      "note": "Wednesday close: back above 5,000 after an early slide of about 3% as chip shares recovered some ground"
+     },
+     {
+      "name": "Hang Seng",
+      "sym": "%5EHSI",
+      "value": "22,332.37",
+      "hist": [
+       23508.1699,
+       23294.75,
+       22841.6191,
+       22410.8008,
+       22383.7402,
+       22219.6504,
+       21966.0098,
+       22226.8809,
+       22694.7695,
+       22902.4297,
+       22800.8906,
+       22663.3496,
+       22536.6191,
+       22272.5195,
+       22351.8594,
+       22552.7793,
+       22443.2891,
+       22424.4297,
+       22227.4102,
+       22332.3691
+      ],
+      "chg": 0.47,
+      "note": "Monday close: rose before the Oracle results reached Asian trading"
+     }
+    ]
+   },
+   {
+    "group": "Rates & currencies",
+    "items": [
+     {
+      "name": "US 10-year yield",
+      "sym": "%5ETNX",
+      "value": "4.86%",
+      "hist": [
+       5.121,
+       5.103,
+       5.066,
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859
+      ],
+      "chgText": "−2bp",
+      "dir": -1,
+      "note": "Monday close: eased 2bp as stocks fell; Tuesday's hot producer prices are not yet in this figure"
+     },
+     {
+      "name": "EUR/USD",
+      "sym": "EURUSD%3DX",
+      "value": "1.0743",
+      "hist": [
+       1.0993,
+       1.0972,
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0822,
+       1.0871,
+       1.0866,
+       1.0892,
+       1.0762,
+       1.0785,
+       1.0743
+      ],
+      "chg": -0.39,
+      "note": "Tuesday close: fell 0.39% as the dollar firmed on Fed hike talk, just before Thursday's ECB decision"
+     },
+     {
+      "name": "Dollar index",
+      "sym": "DX-Y.NYB",
+      "value": "105.92",
+      "hist": [
+       103.55,
+       103.49,
+       103.86,
+       103.9,
+       103.81,
+       104.32,
+       103.81,
+       103.67,
+       104.01,
+       104.39,
+       104.72,
+       104.84,
+       105.04,
+       104.9,
+       104.64,
+       104.74,
+       104.65,
+       105.67,
+       105.51,
+       105.92
+      ],
+      "chg": 0.39,
+      "note": "Monday close: rose as traders bet on more Fed hikes, which supports the dollar"
+     }
+    ]
+   },
+   {
+    "group": "Commodities & crypto",
+    "items": [
+     {
+      "name": "Brent crude",
+      "sym": "BZ%3DF",
+      "value": "$83.17",
+      "hist": [
+       93.14,
+       91.95,
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17
+      ],
+      "chg": -1.9,
+      "note": "Tuesday close: fell 1.9%; one report links it to hopes of Iran-related talks, which is not confirmed elsewhere"
+     },
+     {
+      "name": "WTI crude",
+      "sym": "CL%3DF",
+      "value": "$76.08",
+      "hist": [
+       86.01,
+       83.26,
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08
+      ],
+      "chg": -1.86,
+      "note": "Tuesday close: fell with Brent as energy shares also dropped about 2.3%"
+     },
+     {
+      "name": "Gold",
+      "sym": "GC%3DF",
+      "value": "$3,738.10",
+      "hist": [
+       3864.2,
+       3741.8999,
+       3685.5,
+       3515.3999,
+       3651.3999,
+       3561.8999,
+       3535.8,
+       3639.6001,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.8999,
+       3783.3,
+       3784.8,
+       3797.1001,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6001,
+       3738.1001
+      ],
+      "chg": 1.31,
+      "note": "Tuesday close: rose 1.31% on a day when US stocks fell sharply"
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "value": "$45,697",
+      "hist": [
+       60378.1992,
+       60494.7109,
+       59866.3711,
+       59321.4219,
+       59959.4844,
+       59535.6602,
+       59621.582,
+       58867.9922,
+       52760.8906,
+       45358.2891,
+       43018.3359,
+       46408.9492,
+       47403.4336,
+       47297.5195,
+       50420.1289,
+       46876.6289,
+       46930.4453,
+       47602.0625,
+       47585.7734,
+       45696.6406
+      ],
+      "chg": -3.97,
+      "note": "Monday close: fell almost 4%, extending a weak run for risk assets"
+     }
+    ]
+   }
+  ],
+  "stories": [
+   {
+    "id": "hot-ppi-dec16",
+    "kicker": "Markets / Fed",
+    "title": "Hot producer prices push the S&P 500 to its lowest close since April",
+    "chain": [
+     "US core producer prices rise 0.4% in November, double the 0.2% forecast",
+     "Traders raise the odds of a Fed hike in January to roughly 80% or more, and the Fed's Williams says more hikes may be needed",
+     "All 11 sectors of the S&P 500 fall; the index drops about 1.3% to its lowest close since April",
+     "Higher-for-longer rates cut what investors will pay for shares, and JPMorgan lowers its 2027 S&P 500 target to 7,700 from 8,200"
+    ],
+    "depth": {
+     "simple": "The producer price index (PPI) measures what businesses pay for goods and services, so it is an early sign of inflation. The headline figure fell 0.1% because energy got cheaper. But the 'core' figure, which leaves out food and energy, rose 0.4% when economists expected 0.2%. That matters because the Fed has already raised rates this month and is now thought likely to do it again in January. Higher rates make borrowing dearer and make future profits worth less today, so shares fell. The S&P 500 lost about 1.3% and closed at its lowest level since April.",
+     "standard": "November core PPI rose 0.4% on the month against 0.2% expected, and about 4.9% on the year, while headline PPI fell 0.1% as energy prices dropped. Markets priced roughly an 80-85% chance of a quarter-point Fed hike in January (sources differ by a few points). The Fed's John Williams said further hikes may be needed and that the 2% inflation target may not be reached before 2029, citing price pressure from the AI investment boom. The S&P 500 fell about 1.3% to its lowest close since April and the Dow lost 786 points, or 1.6%. All 11 S&P sectors fell; energy lost about 2.3% and financials about 1.6%. JPMorgan cut its end-2027 S&P 500 target to 7,700 from 8,200. Retail sales for November are due today at 13:30 Dublin time.",
+     "pro": "The print matters for composition more than for size: energy deflation masked a firm core, and the part of core tied to AI-related services and equipment costs is the part the Fed cannot easily argue away. With Williams pushing the date for 2% out to 2029, the debate shifts from whether the Fed hikes in January to how high the terminal rate goes, which lifts the discount rate on long-duration AI cash flows just as funding strains are visible at Oracle and the neoclouds. Watch the 2-year yield versus the 10-year, the January and March fed funds futures, and today's retail sales control group (consensus about +0.4%): a firm number would reinforce the hike path, while a weak one would revive stagflation talk. Equity risk premium is already thin after the year's run, so index targets are being cut rather than earnings forecasts."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Global Eye 24: US November PPI, headline cools, core beats",
+      "u": "https://globaleye24.com/news/us-november-ppi-headline-cools-core-beats-and-january-hike-odds-hit-new-high-5520"
+     },
+     {
+      "l": "KuCoin News: US stocks fall on strong core PPI and rate-hike fears",
+      "u": "https://www.kucoin.com/news/flash/us-stocks-drop-on-strong-core-ppi-and-rate-hike-fears-oracle-surges-10"
+     },
+     {
+      "l": "KuCoin News: Fed's Williams hints at further rate hikes in 2027",
+      "u": "https://www.kucoin.com/news/flash/fed-s-williams-hints-at-further-rate-hikes-in-2027-amid-ai-driven-inflation"
+     },
+     {
+      "l": "WHBL: Trading Day, S&P 500 posts lowest close since April",
+      "u": "https://whbl.com/2026/12/15/trading-day-sp-500-posts-lowest-close-since-april/"
+     }
+    ]
+   },
+   {
+    "id": "oracle-nvidia-dec16",
+    "kicker": "Markets / AI / China",
+    "title": "Oracle jumps about 10% while Nvidia halts some China chip sales",
+    "chain": [
+     "Oracle rallies about 10% to $108.32 as investors treat its smaller backlog as a one-off tied to a US chip rule",
+     "Reuters reports Nvidia has told Chinese customers it is suspending shipments of four AI chips it is still allowed to sell there",
+     "Nvidia falls 3.6% to $119.22 as China becomes one more uncertain source of sales",
+     "The AI trade splits: companies with signed contracts gain while those exposed to China and US-China rules are marked down"
+    ],
+    "depth": {
+     "simple": "Two AI stories pulled in opposite directions. Oracle's shares jumped about 10% on Tuesday, after Monday's worry about its shrinking order book faded. Oracle said the drop came from China-related contracts removed under a new US rule, and it also signed about $42bn of new deals. Meanwhile Reuters reported that Nvidia told Chinese customers it is stopping shipments of four chips that US rules still allow it to sell there. Nvidia has not explained why. Its shares fell 3.6%. Investors are now sorting AI companies by how clear their future sales are.",
+     "standard": "Oracle closed up about 9.9% at $108.32 on Tuesday after reporting a backlog of $638bn, down $26bn from $664bn despite $42bn of new deals; the company tied the removals to a November Commerce Department rule on AI chips used by China-linked customers. Free cash flow was about minus $24bn, but Oracle says it is funded through fiscal 2030. Reuters reported that Nvidia told Chinese customers it is suspending shipments of four AI chips it is still allowed to sell under US export rules, including the L20 and RTX Pro 6000D. Nvidia did not say why; the move comes amid bipartisan scrutiny of the company. Nvidia fell 3.6% to $119.22. MSCI's Asia-Pacific index outside Japan fell about 2% on the news before partly recovering.",
+     "pro": "The two moves are two readings of the same regulatory shock. For Oracle, the market accepted that the removal was regulatory and mostly re-contractable, which turns a demand worry into a one-off, and gave credit for $42bn of new bookings; the open issue is cash burn and credit spreads rather than demand. For Nvidia, suspending even permitted products suggests either Beijing pushback, compliance caution after the 10-Q control weaknesses, or a deliberate move ahead of further US action. Second-order effects to watch: supply-chain names in Korea and Taiwan with China exposure, whether other neoclouds disclose similar contract removals, and whether Nvidia quantifies the lost revenue. Sources differ on the details, and Nvidia has given no official explanation, so treat the reasons as unconfirmed."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "ZeroHedge: Futures rise after Oracle beat masks $24bn cash bonfire, Nvidia halts China shipments",
+      "u": "https://www.zerohedge.com/markets/futures-rise-after-oracle-beat-masks-24-billion-cash-bonfire-nvidia-halts-china-shipments"
+     },
+     {
+      "l": "Chip Dispatch: Nvidia halts compliant AI chip shipments to China",
+      "u": "https://chipdispatch.com/articles/nvidia-halts-compliant-ai-chip-shipments-to-china-oracle-beats-markets-wobble"
+     },
+     {
+      "l": "Global Banking & Finance: Nvidia's China pullback dampens Oracle's AI gains",
+      "u": "https://www.globalbankingandfinance.com/nvidias-china-pullback-clouds-oracles-ai-cheer/"
+     },
+     {
+      "l": "Swingfolio: US close 15 Dec 2026",
+      "u": "https://swingfolio.com/daily/us/2026-12-15/afternoon"
+     }
+    ]
+   },
+   {
+    "id": "central-banks-dec16",
+    "kicker": "Central banks / Europe",
+    "title": "UK inflation today opens a week of three central bank decisions",
+    "chain": [
+     "UK November inflation is due at 07:00 Dublin time, with economists expecting 3.7% after 3.6% in October",
+     "The figure feeds Thursday's Bank of England vote, where a hike to 4.25% is expected but not certain",
+     "The ECB is expected to raise its deposit rate by 25bp to 2.75% on Thursday, with the Bank of Japan following on Friday",
+     "With the hikes largely priced in, the guidance on 2027 matters most for the euro and for European shares"
+    ],
+    "tags": [
+     {
+      "k": "eu",
+      "t": "ECB, euro"
+     }
+    ],
+    "depth": {
+     "simple": "Three central banks decide on interest rates this week, and all are expected to raise them. Today's UK inflation figure comes first, because it can tip the Bank of England's decision on Thursday. The ECB is expected to raise its main rate by a quarter of a point. Because almost everyone expects that, the rate rise itself should not surprise anyone. What traders will listen for is what the ECB says about next year: more hikes would usually support the euro, while a hint of a pause would weigh on it.",
+     "standard": "Economists expect UK CPI at 3.7% for November, up from 3.6%, the fifth monthly rise in a row; core is seen at 2.9%. The Bank of England's own forecast was 3.8%. The BoE decides at 12:00 Dublin time on Thursday: one preview expects a hike from 4.00% to 4.25% by a 6-3 vote, but earlier surveys had expected a hold, so it is the least certain of the three. The ECB is expected to lift its deposit rate to 2.75%, and a Reuters poll reported all 73 economists expecting it. The Bank of Japan decides on Friday. The euro fell 0.39% to 1.0743 against the dollar on Tuesday, near a 21-month low.",
+     "pro": "The UK print is a close call: falling petrol and diesel prices could leave CPI below the BoE's 3.8% forecast, which would make a hold or a split vote more plausible and lift gilts. For the ECB, a fully priced hike turns the meeting into a test of the new staff projections and of any signal on 2027; the euro has been weak because the Fed hikes and a firm dollar outweigh the ECB's moves, so a hawkish message is needed just to stabilise it. For the IBEX and euro-area banks, higher rates help net interest income, but tighter conditions weigh on the wider market. Watch the spread between German and US 2-year yields, and gilt moves if the BoE surprises."
+    },
+    "sources": [
+     {
+      "l": "TIO Markets: UK CPI report preview, November 2026",
+      "u": "https://tiomarkets.com/article/uk-cpi-report-preview-november-2026"
+     },
+     {
+      "l": "Morningstar: ECB rate decision, what to expect on 17 Dec",
+      "u": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17"
+     },
+     {
+      "l": "TIO Markets: BoE interest rate decision December 2026",
+      "u": "https://tiomarkets.com/article/boe-interest-rate-decision-december-2026-preview"
+     },
+     {
+      "l": "AskTraders: Week ahead, UK inflation lands before three central bank decisions",
+      "u": "https://www.asktraders.com/analysis/week-ahead-uk-inflation-lands-before-three-central-bank-decisions/"
+     }
+    ]
+   },
+   {
+    "id": "oil-dec16",
+    "kicker": "Commodities / Geopolitics",
+    "title": "Brent slips to $83.17 as energy shares fall",
+    "chain": [
+     "Brent settles at $83.17, down 1.9%, and WTI at $76.08, down 1.86%",
+     "One report ties the fall to hopes of Iran-related talks, though it is not confirmed by other outlets",
+     "Energy shares fall about 2.3% in the S&P 500, the weakest sector on the day",
+     "Cheaper oil lowers inflation pressure but also drags on energy profits and oil-linked countries"
+    ],
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Energy"
+     }
+    ],
+    "depth": {
+     "simple": "Oil prices fell almost 2% on Tuesday. Brent, the global benchmark, closed at $83.17 a barrel, near its lowest since August. One report says traders were encouraged by hopes of talks involving Iran, but other sources did not confirm this. Cheaper oil is good news for fuel bills and for European energy costs. But it hurt oil company shares, and energy was the weakest part of the US stock market on Tuesday.",
+     "standard": "Brent settled at $83.17, down $1.61 or 1.9%, and WTI at $76.08, down 1.86% on the day. The move extends the slide from $84.77 on Friday 11 December, when Brent hit its lowest close since August after a US House vote to curb involvement in the Iran war. One source links Tuesday's fall to peace hopes; I could not confirm that with a second outlet. Iran's claim last week that five tankers hit mines remains unverified. US energy shares fell about 2.3%. Gold rose 1.31% to $3,738.10 on the day.",
+     "pro": "Oil is carrying two signals: a falling risk premium from the Strait of Hormuz and weaker demand expectations as rate hikes bite. Because the producer price data showed energy deflation masking a firm core, falling crude lowers headline inflation without removing the Fed's worry about core prices. For Europe, lower gas and oil costs help the Spanish and euro-area inflation outlook ahead of the ECB meeting, but a rapid drop could also raise doubts about growth. Watch verified tanker flow data, any US-Iran talks, and the Brent curve: a shift towards a flatter structure would suggest the market sees ample supply."
+    },
+    "sources": [
+     {
+      "l": "Global Eye 24: Oil settles lower as Brent drops to $83.17",
+      "u": "https://globaleye24.com/news/oil-settles-lower-as-brent-drops-to-83-17-5565"
+     },
+     {
+      "l": "CNBC: Oil settles $1 lower on hefty US crude stock build",
+      "u": "https://www.cnbc.com/2026/12/09/oil-wti-brent-prices-hormuz.html"
+     },
+     {
+      "l": "Trading Economics: Brent crude oil news",
+      "u": "https://tradingeconomics.com/commodity/brent-crude-oil/news/526175"
+     }
+    ]
+   },
+   {
+    "id": "anthropic-lockup-dec16",
+    "kicker": "IPO / AI",
+    "title": "Anthropic gets through its first lock-up as index buying nears",
+    "disclosure": "The 7am Brief is written by Claude, which is made by Anthropic. This brief takes no view on buying Anthropic shares.",
+    "chain": [
+     "A lock-up covering up to about 303m Anthropic shares ended on Tuesday 15 December",
+     "Reports say the stock barely moved, because the shares were only allowed to be sold, not forced onto the market",
+     "Index funds are due to buy at the close on 18 December, ahead of Nasdaq-100 entry on 21 December",
+     "The next test is whether early holders sell into that demand, with a further release due on 5 January 2027"
+    ],
+    "tags": [],
+    "depth": {
+     "simple": "After a company lists on the stock market, early owners are usually barred from selling for a while. This is called a lock-up. Anthropic's first lock-up ended on Tuesday, freeing up to about 303m shares. That could have pushed the price down, but reports say the stock barely moved. One reason is that index funds are expected to buy a lot of shares this week, because Anthropic joins the Nasdaq-100 index on 21 December. The risk now is that early owners sell into that buying.",
+     "standard": "Up to 303m Anthropic shares became eligible for sale on 15 December, with a further release due on 5 January 2027. Reports say the stock barely moved on the day. Anthropic is due to join the Nasdaq-100 on 21 December, before the market opens, through Nasdaq's new fast-entry rules for large new listings. JPMorgan estimates about $12.7bn of index-fund buying, while other sources put it at $6-12bn; index funds are set to buy at the close on 18 December. Sources differ on the sums.",
+     "pro": "A lock-up expiry changes the potential supply but not the actual supply, so what matters is holder behaviour: early investors may prefer to sell into forced index demand on 18 December rather than before it. That makes the days around the rebalance a liquidity event, with possible price pressure after the index funds have bought. Passive demand is a one-off; once it is done, price direction depends again on the AI funding narrative and on the 5 January release. Watch borrow costs and options skew, which show whether traders are positioning for supply."
+    },
+    "sources": [
+     {
+      "l": "The Motley Fool: Anthropic survived its first big lockup expiration",
+      "u": "https://www.fool.com/investing/2026/12/15/anthropic-survived-its-first-big-lockup-expiration-is-the-stock-a-buy-before-the-end-of-the-year/"
+     },
+     {
+      "l": "Crypto Briefing: Anthropic set to join the Nasdaq-100 on 21 December",
+      "u": "https://cryptobriefing.com/anthropic-joins-nasdaq-100-december-21/"
+     },
+     {
+      "l": "Admiral Markets: Anthropic lock-up expiration 15 Dec 2026",
+      "u": "https://admiralmarkets.com/analytics/traders-blog/anthropic-lock-up-expiration-dates-ant-stock"
+     }
+    ]
+   }
+  ],
+  "number": {
+   "value": "0.4%",
+   "label": "US core producer prices in November, double the 0.2% forecast",
+   "context": "Core PPI leaves out food and energy. A hotter-than-expected reading raised the odds of a Fed hike in January to roughly 80% or more and helped push the S&P 500 to its lowest close since April."
+  },
+  "word": {
+   "term": "Producer price index (PPI)",
+   "def": "A measure of the prices businesses receive for what they sell. It is watched as an early sign of inflation, because higher business prices often reach shoppers later.",
+   "inToday": "Headline PPI fell 0.1%, but the core figure rose 0.4% against 0.2% expected, and stocks fell on higher rate-hike odds."
+  },
+  "threads": [
+   {
+    "id": "ai-selloff",
+    "name": "AI sell-off",
+    "status": "Building",
+    "events": [
+     {
+      "d": "9 Dec",
+      "t": "S&P 500 flat at 7,258.07 and Nasdaq +0.16% to 24,063.38 after the Fed hike; Broadcom's AI sales +245% lift after-hours trading"
+     },
+     {
+      "d": "10 Dec",
+      "t": "S&P 500 -2.91% to 7,046.57 and Nasdaq -3.03% on hot core inflation and AI funding fears; Nikkei -3.74% and Kospi -5.27% on Friday"
+     },
+     {
+      "d": "11 Dec",
+      "t": "S&P 500 +0.28% to 7,066.17 and Nasdaq +1.09% to 23,587.96 on Friday, but the week is -3.2%; Nikkei +1.91% and Kospi +1.54% on Monday"
+     },
+     {
+      "d": "14 Dec",
+      "t": "S&P 500 -1.15% to 6,984.58 and Nasdaq -1.18% to 23,308.75 as tech falls about 2% before Oracle; Kospi -2.7% and Nikkei -0.76% on Tuesday"
+     },
+     {
+      "d": "15 Dec",
+      "t": "S&P 500 -1.3%, lowest close since April, on hot core PPI; Oracle +9.9%, Nvidia -3.6%; Nikkei and Kospi swing from deep early losses on Wednesday",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Micron results on Thursday are the next AI test",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-funding",
+    "name": "AI funding strain",
+    "status": "Building",
+    "events": [
+     {
+      "d": "10 Dec",
+      "t": "Nscale pauses Monarch campus until financing closes (expected Q1 2027); Nebius -7%, CoreWeave -3%, Nvidia about -5%"
+     },
+     {
+      "d": "14 Dec",
+      "t": "Oracle reports tonight; its $664bn backlog and capex plans are the test"
+     },
+     {
+      "d": "14 Dec",
+      "t": "Oracle beats, but backlog falls to $638bn from $664bn after a US chip-access rule; free cash flow about -$24bn; funded through fiscal 2030"
+     },
+     {
+      "d": "15 Dec",
+      "t": "Oracle +9.9% to $108.32 as investors treat the backlog drop as a one-off; $42bn of new deals, free cash flow still about -$24bn",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do other neocloud names disclose contract removals?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "nvidia-ceo",
+    "name": "Nvidia under pressure",
+    "status": "Building",
+    "events": [
+     {
+      "d": "4 Dec",
+      "t": "Nvidia about -8% after the Senate hearing; Trump says 'nothing criminal'; a 10-Q delay to 9 Dec is reported, sources differ"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Nvidia -5.72% to $130.87 after its 10-Q notice flags material control weaknesses tied to the Huang probe"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Nvidia slips less than 1% after Monday's drop; sources differ on the exact move"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Nvidia files its 10-Q: material weaknesses, no restatement, SEC, DOJ and Commerce investigating; shares about +1% after hours"
+     },
+     {
+      "d": "10 Dec",
+      "t": "Huang appears before Congress behind closed doors; Nvidia falls about 5% as chip shares sell off"
+     },
+     {
+      "d": "15 Dec",
+      "t": "Reuters: Nvidia tells Chinese customers it is suspending shipments of four permitted AI chips; shares -3.6% to $119.22",
+      "today": true
+     }
+    ]
+   },
+   {
+    "id": "fed-hikes",
+    "name": "Fed hiking again",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "9 Dec",
+      "t": "Fed hikes 25bp, unanimous, and projects two more hikes in 2027; 10-year yield -7bp to 4.94%"
+     },
+     {
+      "d": "10 Dec",
+      "t": "CPI: headline -0.1% m/m, 3.7% y/y; core 0.2% m/m, 2.9% y/y; about 80% priced for a January hike; 10-year yield -1bp to 4.93%"
+     },
+     {
+      "d": "11 Dec",
+      "t": "10-year yield -5bp to 4.88% as oil falls 6%; January hike still the base case in reports"
+     },
+     {
+      "d": "14 Dec",
+      "t": "10-year yield -2bp to 4.86% as stocks fall; January hike still about 80% priced"
+     },
+     {
+      "d": "15 Dec",
+      "t": "Core PPI +0.4% vs 0.2% expected; January hike odds about 80-85%; Williams says more hikes may be needed",
+      "today": true
+     },
+     {
+      "d": "16 Dec",
+      "t": "US retail sales for November at 13:30 Dublin",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "hormuz",
+    "name": "Iran and the Strait of Hormuz",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "9 Dec",
+      "t": "Brent -1.16% to $89.70 on a US stock build; Iranian tanker-mine claims remain unverified and the US denies the seven-tanker figure"
+     },
+     {
+      "d": "10 Dec",
+      "t": "Brent +0.54% to $90.18, WTI -0.12% to $81.91; tanker incident reports vs rising US stocks; claims unverified"
+     },
+     {
+      "d": "11 Dec",
+      "t": "Brent -6% to $84.77, lowest close since August, after the US House votes to curb involvement in the Iran war; no confirmed end to the conflict"
+     },
+     {
+      "d": "14 Dec",
+      "t": "Brent flat at $84.78 and WTI +0.41% to $77.52; Iran says five tankers hit mines, unverified"
+     },
+     {
+      "d": "15 Dec",
+      "t": "Brent -1.9% to $83.17 and WTI -1.86% to $76.08; one report cites Iran-related peace hopes, unconfirmed",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Verified flow data or US-Iran talks would move oil",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-ipo",
+    "name": "Anthropic IPO",
+    "status": "Building",
+    "events": [
+     {
+      "d": "8 Dec",
+      "t": "Anthropic's market value reported at about $1.7 trillion, passing Tesla"
+     },
+     {
+      "d": "10 Dec",
+      "t": "Nscale pauses the Monarch campus tied to Anthropic's $45bn compute deal; Nasdaq-100 changes due after Friday's close"
+     },
+     {
+      "d": "14 Dec",
+      "t": "Analyst quiet period reportedly ends; Nasdaq-100 entry due 21 Dec"
+     },
+     {
+      "d": "14 Dec",
+      "t": "BMO starts at Outperform with a $150 target; shares fall about 3% overnight as OpenAI launches GPT-6.3 Astra"
+     },
+     {
+      "d": "15 Dec",
+      "t": "Lock-up expiry for up to 303m shares passes with the stock barely moving, per reports",
+      "today": true
+     },
+     {
+      "d": "18 Dec",
+      "t": "Index funds due to buy at the close; Nasdaq-100 entry on 21 Dec",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "asia-stress",
+    "name": "Asia market stress",
+    "status": "Building",
+    "events": [
+     {
+      "d": "10 Dec",
+      "t": "Nikkei +0.84% to 59,853.34 and Kospi +2.03% to 5,367.93 on Thursday; Hang Seng -0.49% on Wednesday"
+     },
+     {
+      "d": "11 Dec",
+      "t": "Nikkei -3.74% to 57,576.48 and Kospi -5.27% to 5,069.10 on Friday; Hang Seng -0.08% on Thursday"
+     },
+     {
+      "d": "14 Dec",
+      "t": "Nikkei +1.91% to 58,665.82 and Kospi +1.54% to 5,142.45 on Monday; Hang Seng -0.88% on Friday"
+     },
+     {
+      "d": "15 Dec",
+      "t": "Kospi -2.7% to 4,992.95 and Nikkei -0.76% to 58,240.10 on Tuesday; Hang Seng +0.47% on Monday"
+     },
+     {
+      "d": "16 Dec",
+      "t": "Nikkei closes at 57,995.53 and Kospi at 5,040.54 on Wednesday after early losses of up to 2.4% and about 3%",
+      "today": true
+     },
+     {
+      "d": "18 Dec",
+      "t": "Bank of Japan decision, a hike to 1.50% expected",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tariffs",
+    "name": "US tariff proposal",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "USTR proposes Section 301 tariffs on 14 economies; rates reported up to 15% for the EU and 20% for China, unconfirmed"
+     }
+    ]
+   },
+   {
+    "id": "ecb-hike",
+    "name": "ECB tightening",
+    "status": "Building",
+    "events": [
+     {
+      "d": "9 Dec",
+      "t": "IBEX 35 +0.35%, DAX +0.84%, Stoxx 600 +0.43%; Reuters poll: all 73 economists expect a 25bp hike"
+     },
+     {
+      "d": "10 Dec",
+      "t": "IBEX 35 -1.15%, DAX -1.43%, Stoxx 600 -1.25% after US CPI; ECB hike still expected"
+     },
+     {
+      "d": "11 Dec",
+      "t": "IBEX 35 -1.04%, DAX -1.13%, Stoxx 600 -0.64%; EUR/USD -1.19% to 1.0762; hike still expected"
+     },
+     {
+      "d": "14 Dec",
+      "t": "IBEX 35 -0.13%, DAX +0.17%, Stoxx 600 -0.23%; euro near a 21-month low with the hike about 98% priced"
+     },
+     {
+      "d": "15 Dec",
+      "t": "EUR/USD -0.39% to 1.0743 as the dollar firms; ECB hike still expected on Thursday",
+      "today": true
+     },
+     {
+      "d": "17 Dec",
+      "t": "ECB decision and projections at 13:15 Dublin; Bank of England at 12:00",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "spain-politics",
+    "name": "Spain after the election",
+    "status": "Building",
+    "events": [
+     {
+      "d": "29 Nov",
+      "t": "PP wins about 132 seats, Vox 52; Sánchez concedes"
+     },
+     {
+      "d": "30 Nov",
+      "t": "Sánchez resigns as PSOE leader; IBEX 35 +0.04%"
+     },
+     {
+      "d": "1 Dec",
+      "t": "IBEX 35 +0.39% to 19,469.30; PP-Vox talks not yet reported to have started"
+     }
+    ]
+   },
+   {
+    "id": "ai-software",
+    "name": "AI software spending",
+    "status": "Building",
+    "events": [
+     {
+      "d": "2 Dec",
+      "t": "Salesforce beats on revenue ($11.63bn, +13%) but guides below forecasts; shares -10.9% after hours"
+     },
+     {
+      "d": "3 Dec",
+      "t": "Salesforce closes down about 5% on weak guidance; Docusign and Guidewire also fall"
+     }
+    ]
+   },
+   {
+    "id": "openai-miss",
+    "name": "OpenAI revenue worries",
+    "status": "Building",
+    "events": [
+     {
+      "d": "3 Dec",
+      "t": "WSJ: OpenAI annualised revenue about $50bn, nearly 20% below Q4 target; Oracle and Nvidia fall after hours"
+     },
+     {
+      "d": "4 Dec",
+      "t": "Samsung and SK hynix lead the Kospi down 5.16%"
+     }
+    ]
+   },
+   {
+    "id": "crypto-quantum",
+    "name": "Encryption scare and bitcoin",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "5 Dec",
+      "t": "Bitcoin hits $40,833, lowest since Jan 2024, then rebounds; closes at $43,018 (-5.16%), down about 25% on the week"
+     },
+     {
+      "d": "6 Dec",
+      "t": "Bitcoin rebounds 7.88% to $46,409 after OpenAI and Anthropic say the encryption flaws are not an immediate threat"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Bitcoin +2.14% to $47,403, extending its rebound"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Bitcoin -0.22% to $47,298 on Tuesday, holding most of its rebound"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Bitcoin +6.6% to $50,420 on Wednesday, its latest close in the data"
+     },
+     {
+      "d": "Next",
+      "t": "Do wallets and exchanges announce post-quantum upgrades?",
+      "next": true
+     }
+    ]
+   }
+  ],
+  "meter": {
+   "value": 68,
+   "label": "Pressure building",
+   "summary": "Hot inflation data and Nvidia's China pause hit the AI trade, but Oracle's rally and a calm Anthropic lock-up show buyers are still there.",
+   "deflating": [
+    "The S&P 500 fell about 1.3% to its lowest close since April, and JPMorgan cut its 2027 target to 7,700",
+    "Nvidia fell 3.6% after Reuters reported it halted four chips for China",
+    "Williams says more Fed hikes may be needed, which raises the cost of funding AI building",
+    "Kospi and Nikkei fell as much as about 3% and 2.4% early on Wednesday before recovering"
+   ],
+   "inflating": [
+    "Oracle rose about 10% as the market treated its backlog drop as a one-off, with $42bn of new deals",
+    "Anthropic's first lock-up passed with the stock barely moving, and index buying is due on 18 December",
+    "The Nikkei and Kospi recovered most of their early losses on Wednesday",
+    "Brent at $83.17 eases some inflation pressure"
+   ]
+  },
+  "calendar": [
+   {
+    "day": "Wed 16",
+    "date": "2026-12-16",
+    "items": [
+     {
+      "what": "UK consumer price inflation for November",
+      "why": "Expected at 3.7% from 3.6%; could settle whether the Bank of England hikes on Thursday",
+      "time": "07:00 Dublin",
+      "link": "https://www.ons.gov.uk/economy/inflationandpriceindices"
+     },
+     {
+      "what": "US retail sales for November",
+      "why": "Shows whether shoppers are holding up under higher rates; the headline is forecast flat",
+      "time": "13:30 Dublin",
+      "link": "https://www.census.gov/retail/index.html"
+     }
+    ]
+   },
+   {
+    "day": "Thu 17",
+    "date": "2026-12-17",
+    "items": [
+     {
+      "what": "Bank of England rate decision",
+      "why": "A hike from 4.00% to 4.25% is expected, but this is the least certain of the week's central banks",
+      "time": "12:00 Dublin",
+      "link": "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate"
+     },
+     {
+      "what": "ECB interest rate decision and new projections",
+      "why": "A 25bp hike is expected; the 2027 guidance matters more",
+      "time": "13:15 Dublin",
+      "link": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html"
+     },
+     {
+      "what": "Micron quarterly results (after the US close)",
+      "why": "Another read on AI memory-chip demand, after Oracle and Nvidia's mixed day",
+      "time": "21:30 Dublin",
+      "link": "https://investors.micron.com/"
+     }
+    ]
+   },
+   {
+    "day": "Fri 18",
+    "date": "2026-12-18",
+    "items": [
+     {
+      "what": "Bank of Japan rate decision",
+      "why": "A hike from 1.25% to 1.50% is expected, which could move the yen and Asian markets",
+      "link": "https://www.boj.or.jp/en/mopo/mpmdeci/index.htm"
+     },
+     {
+      "what": "Quad witching and index rebalances at the US close",
+      "why": "Options and futures expire together, and index funds are due to buy Anthropic ahead of its Nasdaq-100 entry"
+     }
+    ]
+   }
+  ],
+  "call": {
+   "id": "2026-12-16-boe-thu",
+   "question": "Will the Bank of England raise Bank Rate to 4.25% on Thursday 17 Dec?",
+   "options": [
+    "Yes, it raises to 4.25%",
+    "No, it holds at 4.00%"
+   ],
+   "resolvesLabel": "Friday's brief"
+  },
+  "resolutions": [
+   {
+    "id": "2026-12-14-brent-tue",
+    "question": "Will Brent close above Friday's $84.77 on Tuesday 15 Dec?",
+    "answer": "At or below $84.77 on Tuesday",
+    "note": "Brent settled at $83.17 on Tuesday, below $84.77."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Headline producer prices fell 0.1% in November, yet stocks dropped sharply. Which detail best explains the reaction?",
+    "o": [
+     "Core PPI, which excludes food and energy, rose 0.4% against 0.2% expected, which raised the odds of a January Fed hike",
+     "Energy prices fell, which hurt oil companies and made energy the only S&P 500 sector to decline",
+     "The headline drop signalled weak business demand and raised fears of a recession before the Fed's next move",
+     "Producer prices ran ahead of consumer prices, which obliges the Fed to hike again before the end of December"
+    ],
+    "a": 0,
+    "why": "Energy deflation lowered the headline, but the core figure shows underlying price pressure, and that is what moves rate expectations. The energy-only story is wrong because all 11 sectors fell, and the Fed has no rule forcing a December move; it hiked on 9 December."
+   },
+   {
+    "q": "Oracle rose about 10% and Nvidia fell 3.6% on the same day. Which explanation fits the facts best?",
+    "o": [
+     "Oracle raised its full-year revenue guidance above $90bn after its results, which Nvidia did not do",
+     "Nvidia reported weaker quarterly sales than expected on Tuesday, while Oracle's free cash flow turned positive",
+     "Oracle's smaller backlog was tied to a one-off chip rule and offset by new deals, while Nvidia faced a lost sales channel",
+     "Both moves reflect the same news about China contracts, with Oracle benefiting because it has none left"
+    ],
+    "a": 2,
+    "why": "Oracle kept, rather than raised, its guidance, and its free cash flow was still about minus $24bn. The market treated the backlog drop as regulatory and offset by $42bn of new deals, while Nvidia's suspension of four China chips removes a sales channel. The shared-China answer is tempting but wrong, since Oracle still has China-linked contracts and the moves came from different events."
+   },
+   {
+    "q": "Up to 303m Anthropic shares were freed on Tuesday and the stock barely moved. What best explains this?",
+    "o": [
+     "Holders must sell within 30 days of the expiry, so the supply was spread out over the month",
+     "The expiry only allowed selling, and about $6-12bn of index-fund buying is due before Nasdaq-100 entry",
+     "Index funds sell shares when a company joins an index, which cancelled out the lock-up supply",
+     "The next release on 5 January was cancelled, so the market saw no further supply risk"
+    ],
+    "a": 1,
+    "why": "A lock-up expiry allows sales but does not force them, and expected index demand gives holders a reason to wait. Index funds buy, not sell, when a stock joins an index, and nothing reported requires sales within 30 days. The 5 January release is still scheduled."
+   }
+  ],
+  "coffee": "Good results no longer protect the AI trade when producer prices say rates stay higher for longer, because markets are now being priced off the Fed rather than off earnings.",
+  "sources": [
+   {
+    "l": "Global Eye 24: US November PPI, headline cools, core beats",
+    "u": "https://globaleye24.com/news/us-november-ppi-headline-cools-core-beats-and-january-hike-odds-hit-new-high-5520"
+   },
+   {
+    "l": "KuCoin News: US stocks fall on strong core PPI and rate-hike fears",
+    "u": "https://www.kucoin.com/news/flash/us-stocks-drop-on-strong-core-ppi-and-rate-hike-fears-oracle-surges-10"
+   },
+   {
+    "l": "KuCoin News: Fed's Williams hints at further rate hikes in 2027",
+    "u": "https://www.kucoin.com/news/flash/fed-s-williams-hints-at-further-rate-hikes-in-2027-amid-ai-driven-inflation"
+   },
+   {
+    "l": "WHBL: Trading Day, S&P 500 posts lowest close since April",
+    "u": "https://whbl.com/2026/12/15/trading-day-sp-500-posts-lowest-close-since-april/"
+   },
+   {
+    "l": "ZeroHedge: Futures rise after Oracle beat masks $24bn cash bonfire, Nvidia halts China shipments",
+    "u": "https://www.zerohedge.com/markets/futures-rise-after-oracle-beat-masks-24-billion-cash-bonfire-nvidia-halts-china-shipments"
+   },
+   {
+    "l": "Chip Dispatch: Nvidia halts compliant AI chip shipments to China",
+    "u": "https://chipdispatch.com/articles/nvidia-halts-compliant-ai-chip-shipments-to-china-oracle-beats-markets-wobble"
+   },
+   {
+    "l": "Global Banking & Finance: Nvidia's China pullback dampens Oracle's AI gains",
+    "u": "https://www.globalbankingandfinance.com/nvidias-china-pullback-clouds-oracles-ai-cheer/"
+   },
+   {
+    "l": "Swingfolio: US close 15 Dec 2026",
+    "u": "https://swingfolio.com/daily/us/2026-12-15/afternoon"
+   },
+   {
+    "l": "TIO Markets: UK CPI report preview, November 2026",
+    "u": "https://tiomarkets.com/article/uk-cpi-report-preview-november-2026"
+   },
+   {
+    "l": "Morningstar: ECB rate decision, what to expect on 17 Dec",
+    "u": "https://global.morningstar.com/en-gb/economy/ecb-rate-decision-what-expect-dec-17"
+   }
+  ]
+ },
+ {
   "date": "2026-12-15",
   "dateLabel": "Tuesday 15 December 2026",
   "readMins": 6,
