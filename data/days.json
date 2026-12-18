@@ -1,5 +1,1205 @@
 [
  {
+  "date": "2026-12-18",
+  "dateLabel": "Friday 18 December 2026",
+  "readMins": 6,
+  "asOf": "US & Europe: Thursday 17 Dec close · Nikkei & Kospi: Friday 18 Dec close · Hang Seng: Thursday 17 Dec close (Friday not yet in the data) · Bitcoin: Wednesday 16 Dec close (latest in the data)",
+  "sixty": [
+   "Chip stocks surged again on Thursday: Nvidia rose about 12%, the Nasdaq gained 4.14% to 24,420.18 and the S&P 500 3.19% to 7,196.60, though Micron fell after hours despite record results.",
+   "The ECB raised its deposit rate to 2.75% while the Bank of England surprised by holding at 4.00% in a 5-4 vote, and the Bank of Japan raised its rate to 1.5% today.",
+   "Brent settled at $89.66 (+4.04%) after more tanker attacks near Hormuz, the 10-year yield rose to 4.97%, and index funds must buy Anthropic at today's close before its Nasdaq-100 entry on Monday."
+  ],
+  "markets": [
+   {
+    "group": "United States",
+    "items": [
+     {
+      "name": "S&P 500",
+      "sym": "%5EGSPC",
+      "value": "7,196.60",
+      "hist": [
+       7175.8301,
+       6910.3901,
+       7237.1699,
+       7201.0898,
+       7182.7798,
+       7297.4902,
+       7344.73,
+       7404.2002,
+       7401.2598,
+       7405.98,
+       7297.0698,
+       7222.54,
+       7257.0801,
+       7258.0698,
+       7046.5698,
+       7066.1699,
+       6984.5801,
+       6893.46,
+       6974.0801,
+       7196.6001
+      ],
+      "chg": 3.19,
+      "note": "Thursday close: +3.19% as Nvidia and other chip stocks surged, though Micron fell after hours"
+     },
+     {
+      "name": "Nasdaq Composite",
+      "sym": "%5EIXIC",
+      "value": "24,420.18",
+      "hist": [
+       23879.1992,
+       22617.7305,
+       24089.5605,
+       23733.5391,
+       23585.8008,
+       24129.5,
+       24479.2109,
+       24800.0508,
+       24689.0098,
+       24773.0195,
+       24186.7793,
+       23826.0391,
+       24026.1094,
+       24063.3809,
+       23334.3398,
+       23587.9609,
+       23308.75,
+       23106.4297,
+       23448.5,
+       24420.1797
+      ],
+      "chg": 4.14,
+      "note": "Thursday close: +4.14%, the tech-heavy index led by chips"
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "%5EDJI",
+      "value": "48,973.79",
+      "hist": [
+       49097.0586,
+       48147.3281,
+       49595.3086,
+       50018.6992,
+       50182.9492,
+       50774.9414,
+       50823.7305,
+       50935.3281,
+       51257.3203,
+       51156.8711,
+       50760.7891,
+       50420.6094,
+       50738.8008,
+       50735.1719,
+       49148.5898,
+       48993.8789,
+       48499.5508,
+       47713.5117,
+       47916.4219,
+       48973.7891
+      ],
+      "chg": 2.21,
+      "note": "Thursday close: +2.21%, helped by the tech rally"
+     }
+    ]
+   },
+   {
+    "group": "Europe",
+    "items": [
+     {
+      "name": "Stoxx Europe 600",
+      "sym": "%5ESTOXX",
+      "value": "636.55",
+      "hist": [
+       625.65,
+       636.97,
+       632.74,
+       626.03,
+       636.98,
+       643.85,
+       643.92,
+       648.76,
+       656.02,
+       656.67,
+       656.6,
+       654.99,
+       653.23,
+       656.02,
+       647.81,
+       643.67,
+       642.16,
+       634.71,
+       629.03,
+       636.55
+      ],
+      "chg": 1.2,
+      "note": "Thursday close: +1.2% after the ECB hike and the chip rebound"
+     },
+     {
+      "name": "IBEX 35",
+      "sym": "%5EIBEX",
+      "value": "18,838.20",
+      "hist": [
+       18873.0996,
+       19181.0996,
+       19015.8008,
+       18635.8008,
+       19057.9004,
+       19386.5996,
+       19394.0996,
+       19469.3008,
+       19647.0996,
+       19590.0,
+       19466.3008,
+       19498.4004,
+       19399.8008,
+       19467.1992,
+       19242.6992,
+       19042.4004,
+       19018.4004,
+       18878.3008,
+       18643.8008,
+       18838.1992
+      ],
+      "chg": 1.04,
+      "note": "Thursday close: +1.04%, recovering part of Wednesday's fall"
+     },
+     {
+      "name": "DAX",
+      "sym": "%5EGDAXI",
+      "value": "25,175.51",
+      "hist": [
+       24802.7793,
+       25337.2695,
+       25017.8105,
+       24702.1309,
+       25215.5195,
+       25441.2402,
+       25373.6797,
+       25558.8008,
+       25801.2402,
+       25812.6797,
+       25917.0508,
+       25799.3594,
+       25758.9902,
+       25975.2598,
+       25605.0508,
+       25315.5996,
+       25358.3203,
+       25141.7695,
+       24823.3691,
+       25175.5098
+      ],
+      "chg": 1.42,
+      "note": "Thursday close: +1.42% on the global rebound"
+     },
+     {
+      "name": "Euro Stoxx 50",
+      "sym": "%5ESTOXX50E",
+      "value": "6,051.28",
+      "hist": [
+       5941.9502,
+       6074.4702,
+       6003.7598,
+       5894.46,
+       6014.7402,
+       6089.2002,
+       6092.0898,
+       6137.3599,
+       6210.5898,
+       6221.0098,
+       6201.54,
+       6188.3901,
+       6173.8701,
+       6210.2998,
+       6120.96,
+       6075.4302,
+       6075.1499,
+       6008.2998,
+       5948.7202,
+       6051.2798
+      ],
+      "chg": 1.72,
+      "note": "Thursday close: +1.72%, with tech and industrial names leading"
+     }
+    ]
+   },
+   {
+    "group": "Asia",
+    "items": [
+     {
+      "name": "Nikkei 225",
+      "sym": "%5EN225",
+      "value": "60,377.02",
+      "hist": [
+       56436.6484,
+       58644.6289,
+       57011.6211,
+       57499.1602,
+       58711.1094,
+       60070.75,
+       60355.8516,
+       60632.7305,
+       61609.8984,
+       59944.7305,
+       59623.3594,
+       60012.3281,
+       59354.9883,
+       59814.0391,
+       57564.6094,
+       58683.5586,
+       58198.2109,
+       58033.1094,
+       59765.9609,
+       60377.0195
+      ],
+      "chg": 1.02,
+      "note": "Friday close: +1.02% as the Bank of Japan raised rates to 1.5% as expected"
+     },
+     {
+      "name": "Kospi",
+      "sym": "%5EKS11",
+      "value": "5,119.08",
+      "hist": [
+       4708.54,
+       5006.0298,
+       4697.5098,
+       4711.21,
+       4915.6802,
+       5221.1699,
+       5284.5801,
+       5348.8599,
+       5518.27,
+       5241.5498,
+       5223.9399,
+       5328.4102,
+       5260.8799,
+       5351.0898,
+       5064.3198,
+       5131.2402,
+       5010.04,
+       5039.6899,
+       5153.6602,
+       5119.0801
+      ],
+      "chg": -0.67,
+      "note": "Friday close: -0.67% as chip shares gave back gains after Micron's after-hours fall"
+     },
+     {
+      "name": "Hang Seng",
+      "sym": "%5EHSI",
+      "value": "21,872.67",
+      "hist": [
+       22410.8008,
+       22383.7402,
+       22219.6504,
+       21966.0098,
+       22226.8809,
+       22694.7695,
+       22902.4297,
+       22800.8906,
+       22663.3496,
+       22536.6191,
+       22272.5195,
+       22351.8594,
+       22552.7793,
+       22443.2891,
+       22424.4297,
+       22227.4102,
+       22332.3691,
+       22126.3594,
+       21956.8105,
+       21872.6699
+      ],
+      "chg": -0.38,
+      "note": "Thursday close: -0.38%; Friday's close is not yet in the data"
+     }
+    ]
+   },
+   {
+    "group": "Rates & currencies",
+    "items": [
+     {
+      "name": "US 10-year yield",
+      "sym": "%5ETNX",
+      "value": "4.97%",
+      "hist": [
+       5.052,
+       4.912,
+       4.918,
+       4.904,
+       4.848,
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895,
+       4.971
+      ],
+      "chgText": "+8bp",
+      "dir": 1,
+      "note": "Thursday close: up 8bp to 4.97% as traders still expect a Fed hike in January"
+     },
+     {
+      "name": "EUR/USD",
+      "sym": "EURUSD%3DX",
+      "value": "1.0672",
+      "hist": [
+       1.097,
+       1.0972,
+       1.0908,
+       1.0962,
+       1.097,
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0822,
+       1.0871,
+       1.0866,
+       1.0892,
+       1.0762,
+       1.0785,
+       1.0743,
+       1.076,
+       1.0672
+      ],
+      "chg": -0.82,
+      "note": "Thursday close: -0.82% as the dollar rebounded against the euro"
+     },
+     {
+      "name": "Dollar index",
+      "sym": "DX-Y.NYB",
+      "value": "106.05",
+      "hist": [
+       103.9,
+       103.81,
+       104.32,
+       103.81,
+       103.67,
+       104.01,
+       104.39,
+       104.72,
+       104.84,
+       105.04,
+       104.9,
+       104.64,
+       104.74,
+       104.65,
+       105.67,
+       105.51,
+       105.92,
+       105.72,
+       106.62,
+       106.05
+      ],
+      "chg": -0.53,
+      "note": "Thursday close: -0.53%, easing a day after its big jump"
+     }
+    ]
+   },
+   {
+    "group": "Commodities & crypto",
+    "items": [
+     {
+      "name": "Brent crude",
+      "sym": "BZ%3DF",
+      "value": "$89.66",
+      "hist": [
+       91.98,
+       92.57,
+       89.37,
+       91.4,
+       94.61,
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18,
+       89.66
+      ],
+      "chg": 4.04,
+      "note": "Thursday settle: +4.04% as tanker attacks near Hormuz widened"
+     },
+     {
+      "name": "WTI crude",
+      "sym": "CL%3DF",
+      "value": "$81.51",
+      "hist": [
+       83.21,
+       83.98,
+       80.17,
+       82.05,
+       83.68,
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08,
+       78.34,
+       81.51
+      ],
+      "chg": 4.05,
+      "note": "Thursday settle: +4.05%, moving with Brent"
+     },
+     {
+      "name": "Gold",
+      "sym": "GC%3DF",
+      "value": "$3,734.60",
+      "hist": [
+       3685.5,
+       3515.3999,
+       3651.3999,
+       3561.8999,
+       3535.8,
+       3639.6001,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.8999,
+       3783.3,
+       3784.8,
+       3797.1001,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6001,
+       3738.1001,
+       3638.8,
+       3734.6001
+      ],
+      "chg": 2.63,
+      "note": "Thursday close: +2.63%, rebounding from a two-week low as the dollar eased"
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "value": "$43,989",
+      "hist": [
+       59866.3711,
+       59321.4219,
+       59959.4844,
+       59535.6602,
+       59621.582,
+       58867.9922,
+       52760.8906,
+       45358.2891,
+       43018.3359,
+       46408.9492,
+       47403.4336,
+       47297.5195,
+       50420.1289,
+       46876.6289,
+       46930.4453,
+       47602.0625,
+       47585.7734,
+       45696.6406,
+       44234.3945,
+       43988.5391
+      ],
+      "chg": -0.56,
+      "note": "Wednesday close: -0.56%; the latest close in the data"
+     }
+    ]
+   }
+  ],
+  "stories": [
+   {
+    "id": "chips-surge-dec18",
+    "kicker": "Markets / AI",
+    "title": "Chip stocks surge again: S&P 500 +3.19%, Nasdaq +4.14%",
+    "chain": [
+     "Nvidia jumps about 12% as Washington weighs more chip exports to China and a Senate hearing keeps export rules in focus",
+     "The Philadelphia semiconductor index gains about 8.7%, about 15% in two days",
+     "The Nasdaq closes at 24,420.18 (+4.14%) and the S&P 500 at 7,196.60 (+3.19%)",
+     "The rebound undoes most of the week's losses, but the 10-year yield rose to 4.97% at the same time"
+    ],
+    "depth": {
+     "simple": "Chip shares jumped for a second day. Nvidia, the biggest chip designer, rose about 12%. Investors liked signs that the US may allow more chip sales to China, even as senators questioned the Commerce Secretary about how some restricted chips got there. Because chip companies are now a big part of the stock market, the S&P 500, an index of 500 large US companies, rose 3.19%. The Nasdaq, which is full of tech names, rose 4.14%. After a rough week this feels like relief, but one good day does not end the worry about AI spending.",
+     "standard": "The S&P 500 closed at 7,196.60 (+3.19%), the Nasdaq Composite at 24,420.18 (+4.14%) and the Dow at 48,973.79 (+2.21%). Nvidia rose almost 12% and the Philadelphia semiconductor index gained about 8.7% on the day, around 15% over two days. Reports said President Trump told Xi Jinping the US was willing to export more chips to China, while Commerce Secretary Howard Lutnick faced more than three hours of Senate questions on how restricted Nvidia chips reached China. Yields did not hold the rally back: the 10-year rose 8bp to 4.97%.",
+     "pro": "Two days of roughly +15% in semiconductors points to a squeeze in crowded shorts and hedge unwinds as much as to new information. The headline mix is mixed for fundamentals: easier China export policy lifts addressable demand, while the hearing raises the odds of tighter enforcement and licence reviews. The equity rally came with a higher 10-year yield and a still-priced January hike, so the move says positioning, not a change in the discount rate. Watch whether breadth improves beyond semis, how dealers hedge after quad witching, and whether Micron's after-hours drop is the first sign that good news is now priced in."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Yahoo Finance: Stock market today, Nasdaq soars 4%",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+     },
+     {
+      "l": "TheStreet: S&P 500 jumps 3.2% as semis post their biggest two-day gain since 2002",
+      "u": "https://pro.thestreet.com/market-commentary/the-sp-500-jumps-3-2-as-semis-post-their-biggest-two-day-gain-since-2002"
+     },
+     {
+      "l": "NPR: Lutnick testifies to Senate amid Nvidia scandal",
+      "u": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+     }
+    ]
+   },
+   {
+    "id": "micron-results-dec18",
+    "kicker": "Earnings / AI",
+    "title": "Micron beats forecasts, but its shares fall after hours",
+    "chain": [
+     "Micron reports record quarterly revenue of $63.61bn and guides to about $68bn next quarter",
+     "The guidance is only slightly above what analysts expected, and margins are guided flat near 87%",
+     "Shares that closed up 7.24% at $859.81 drop roughly 6% to 8% after hours",
+     "Investors treat a beat as already priced in after a big run-up"
+    ],
+    "depth": {
+     "simple": "Micron makes memory chips that AI computers need. Its results were very strong: record sales of $63.6 billion. But the shares still fell after the stock market closed. The reason is simple: the price had already jumped 7% that day and over 15% in the chip rally, so people hoped for more than \"good\". The company predicted about $68 billion of sales next quarter, only a little more than analysts expected. When a stock has risen a lot, a small disappointment can cause a drop.",
+     "standard": "Micron reported record revenue of $63.61bn for the quarter ended 3 December and guided to about $68bn for the next quarter, with adjusted EPS near $43.50. That midpoint is less than 1% above consensus, and the top end of Wall Street hopes was above $70bn. Gross margin is guided to about 87%, flat rather than rising. Management said its high-bandwidth memory (HBM) is sold out for calendar 2027, and announced the largest buyback in its history. Shares closed at $859.81 (+7.24%) and fell roughly 6% to 8% after hours, depending on the time of quote.",
+     "pro": "The reaction is a classic \"beat and fade\": options had priced a move of about 10% and the stock had run into the print, so only a large guidance beat would have extended it. Margins at about 87% guided flat suggest the pricing cycle is close to peak, and AI memory remains less profitable than conventional DRAM even after the January HBM price reset. Start-up costs and a modest capex cut gave bears a cycle-risk narrative. The sold-out 2027 HBM book supports demand, so the debate becomes duration and capex discipline across memory makers, with Samsung and SK Hynix reactions in Asia the next read."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Investing.com: Micron tops Q1 2027 estimates, shares swing lower",
+      "u": "https://www.investing.com/news/transcripts/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-5093921"
+     },
+     {
+      "l": "InvestingLive: Micron beat forecasts, so why did its shares fall 8%?",
+      "u": "https://investinglive.com/stocks/micron-beat-forecasts-so-why-did-its-shares-fall-8-five-clues-from-the-call/"
+     },
+     {
+      "l": "Seeking Alpha: Micron retreats 6% after hours",
+      "u": "https://seekingalpha.com/news/4684155-micron-retreats-6-after-hours-following-earnings-giving-back-some-recent-gains"
+     }
+    ]
+   },
+   {
+    "id": "central-banks-dec18",
+    "kicker": "Central banks / Europe",
+    "title": "ECB hikes to 2.75% while the Bank of England surprises with a hold",
+    "chain": [
+     "Energy prices stay high and euro area inflation is 3.7%, so the ECB raises its deposit rate 25bp to 2.75%",
+     "The Bank of England holds at 4.00% in a 5-4 vote, citing falling global energy prices",
+     "Lagarde calls the new rate only borderline restrictive and gives no promise of another hike",
+     "European stocks rise: IBEX +1.04%, DAX +1.42%, Stoxx 600 +1.2%"
+    ],
+    "depth": {
+     "simple": "Two big European central banks made opposite choices on Thursday. The European Central Bank raised its main interest rate by a quarter point to 2.75%, because energy-driven inflation is still high at 3.7%. The Bank of England, which markets expected to raise rates, held at 4.00%, though four of nine members wanted a hike. Higher rates make borrowing dearer and slow prices, but also weigh on shares. Stocks still rose because investors had feared worse and the tech rebound lifted everything.",
+     "standard": "The ECB raised all three key rates by 25bp, taking the deposit rate to 2.75%, the third hike this year, effective 23 December. Lagarde said the energy shock that began in March has proved deeper and longer-lasting than projected in September, called the rate only borderline restrictive with inflation at 3.7%, and would not pre-commit to a path. The Bank of England kept Bank Rate at 4.00% by 5-4, with four members voting for 4.25%, after markets had priced about an 80% chance of a hike. It said a further rise as soon as February is possible and cut its projected inflation peak to about 4% by mid-2027. The IBEX 35 closed at 18,838.20 (+1.04%).",
+     "pro": "The BoE hold against a priced hike is a dovish surprise on timing but not on direction: a four-vote minority and explicit February optionality keep the path upward. For the ECB, a deposit rate still about a point below inflation means real rates remain negative, which supports the case for more hikes, yet the lack of pre-commitment and talk that this could be the last move (Deutsche Bank) keep the curve flatter. Watch the energy pass-through into wages, March hike pricing near 80%, the euro (EUR/USD fell 0.82% to 1.0672 as the dollar rebounded) and the leadership change, as Lagarde chairs her last meeting in February."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "ECB, euro, IBEX"
+     }
+    ],
+    "sources": [
+     {
+      "l": "ECB: Monetary policy decisions",
+      "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+     },
+     {
+      "l": "Babypips: ECB raises deposit rate to 2.75%",
+      "u": "https://www.babypips.com/news/headline-ecb-rate-decision-december-2026-rate-hike-lagarde"
+     },
+     {
+      "l": "StockAnalysis: Bank of England holds rates at 4% as four members vote for an increase",
+      "u": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+     },
+     {
+      "l": "Eastern Herald: ECB hike comes with no promise of another",
+      "u": "https://easternherald.com/2026/12/17/ecb-rate-hike-2-75-lagarde-no-commitment-next-move/"
+     }
+    ]
+   },
+   {
+    "id": "boj-dec18",
+    "kicker": "Central banks / Asia",
+    "title": "Bank of Japan raises rates to 1.5%, the highest since 1995",
+    "chain": [
+     "Japan's core inflation reaches 2.6% in November, the fastest in a year",
+     "The Bank of Japan raises its rate 25bp to 1.5% in a 7-2 vote",
+     "The yen barely moves, staying near 161 per dollar, a level that has drawn Tokyo intervention before",
+     "The Nikkei closes up 1.02% at 60,377.02 while the Kospi falls 0.67%"
+    ],
+    "depth": {
+     "simple": "Japan's central bank raised its interest rate from 1.25% to 1.5%. It is the highest level since 1995, after decades of near-zero rates. Almost everyone expected it, so markets shrugged. The surprise was the yen: it did not get stronger, because investors think Japan will raise rates slowly. A weak yen makes imports dearer in Japan and Tokyo may step in to support it if it falls much further.",
+     "standard": "The Bank of Japan lifted its policy rate to 1.5% by a 7-2 vote, with Toichiro Asada and Ayano Sato dissenting. Money markets had priced about a 97% chance. Core CPI came in at 2.6% for November. The yen traded near 161.40 per dollar, close to the 160 area that has prompted intervention. The Nikkei 225 closed at 60,377.02 (+1.02%) and the Kospi at 5,119.08 (-0.67%).",
+     "pro": "The hike was fully priced, so the information is in guidance and the dissent. Reports differ on whether the bank signalled more hikes or gave no timetable, and the market reaction (a flat yen) suggests traders read the path as gradual, with Reuters sources saying the bank is wary of consecutive-meeting moves. Analysts see 1.75% by March and 2.00% by mid-2027. A wide US-Japan rate gap keeps carry trades attractive and intervention risk live around 160. For Japanese equities a weak yen supports exporter earnings, while higher domestic yields pull on valuations."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Nikkei Asia: BOJ raises rates to 1.5%",
+      "u": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989"
+     },
+     {
+      "l": "InvestingLive: Asia-pacific market wrap, Japan raises rates to a 31-year high",
+      "u": "https://investinglive.com/news/investinglive-asia-pacific-market-news-wrap-japan-raises-rates-to-a-31-year-high/"
+     },
+     {
+      "l": "MLQ: Bank of Japan raises rates to 1.5% in 7-2 vote",
+      "u": "https://mlq.ai/news/bank-of-japan-raises-rates-to-15-in-7-2-vote-and-signals-more-hikes/"
+     }
+    ]
+   },
+   {
+    "id": "hormuz-dec18",
+    "kicker": "Geopolitics / Oil",
+    "title": "Tanker attacks widen and Brent settles at $89.66",
+    "chain": [
+     "At least five tankers are attacked in the Gulf and Hormuz, and Iran's Revolutionary Guards declare a \"new phase of management\" of the waterway",
+     "Drone strikes also hit tankers loading near Basra in Iraq",
+     "Brent settles at $89.66 (+4.04%) and WTI at $81.51, both on track for weekly gains of about 5%",
+     "Higher energy costs feed euro area inflation, the reason the ECB is still hiking"
+    ],
+    "depth": {
+     "simple": "Attacks on oil tankers in and near the Strait of Hormuz, a narrow sea lane that carries a large share of the world's oil, spread further on Thursday. Iran's Revolutionary Guards said four tankers were on fire. Traders worry that less oil will get through, so they pay more for it. Brent, the global price, rose 4% to $89.66 a barrel. For Europe this matters because energy bills feed straight into inflation, which is why the ECB keeps raising rates.",
+     "standard": "Brent settled at $89.66 (+4.04%) and WTI at $81.51 (+4.05%). UKMTO reports cited by CNBC counted at least five tankers attacked in the Persian Gulf and Hormuz area in a day, and drone strikes hit tankers near Basra. Iran's Guards declared a \"new phase of management\" of the strait. Analysts expect more escalation, and one report says Goldman Sachs raised its December Brent forecast to $105 from $90, which I could not check against a primary source. Oil is on course for a weekly gain above 5%.",
+     "pro": "The risk has moved from the chokepoint to the system around it: attacks on transfer hubs and loading terminals raise freight and war-risk insurance costs even when barrels keep flowing. Backwardation and rising insurance premia show the market pricing delivery risk, not just price. The second-order effect runs through inflation expectations and central banks: with the ECB at 2.75% and euro area inflation at 3.7%, an oil spike raises the odds of further hikes and hurts euro area growth. Watch verified flow data, attribution of the attacks and any release of strategic reserves."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Energy prices, euro area inflation"
+     }
+    ],
+    "sources": [
+     {
+      "l": "CNBC: Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+      "u": "https://cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+     },
+     {
+      "l": "CNBC: Oil prices rise as Middle East tanker attacks revive supply concerns",
+      "u": "https://www.cnbc.com/2026/12/17/oil-price-today-wti-brent-hormuz.html"
+     },
+     {
+      "l": "CTOL: Oil jumps as tanker attacks reach the transfer hubs",
+      "u": "https://www.ctol.digital/news/strait-of-hormuz-tanker-attacks-gulf-oil-exports-freight-insurance-december-2026/"
+     }
+    ]
+   },
+   {
+    "id": "anthropic-index-dec18",
+    "kicker": "AI / Index funds",
+    "title": "Index funds must buy Anthropic at today's close before its Nasdaq-100 entry",
+    "chain": [
+     "Anthropic joins the Nasdaq-100 before the open on Monday 21 December, replacing CoreWeave",
+     "Funds that copy the index must own the shares by the last print, which is today's close",
+     "J.P. Morgan estimates about $12.7bn of index buying, though the small public float limits the effect",
+     "Today is also an options expiry day, so trading volumes are likely to be heavy at the close"
+    ],
+    "disclosure": "The 7am Brief is written by Claude, which is made by Anthropic. This brief takes no view on buying Anthropic shares.",
+    "depth": {
+     "simple": "Index funds copy a list of companies, such as the Nasdaq-100 of big tech names. When a company joins the list, the funds must buy its shares. Anthropic joins on Monday, so funds buy at the close today. J.P. Morgan estimates about $12.7 billion of buying. Only a small part of Anthropic's shares trade publicly, so the effect may be smaller than that sounds. Today is also a day when many stock options expire, which makes trading busier than normal.",
+     "standard": "Nasdaq said on 3 December that Anthropic would join the Nasdaq-100 under its Fast Entry rule, effective before the open on 21 December. CoreWeave, Alnylam, DexCom, Microchip and Old Dominion are leaving, and three other companies are joining. J.P. Morgan estimates index trackers must buy about $12.7bn of shares. Funds usually trade at the last print before the change, which is today's close, and the third Friday of December is also the options and futures expiry day, so volume should be high.",
+     "pro": "Mechanically, a low free float caps the weight and the forced demand, so the headline estimate overstates the effect on price. The risk is the usual one for a rebalance: crowding into the close, with dealers hedging expiring options in the same auction, followed by a reversal once the forced buying ends. The deleted names, especially CoreWeave, see forced selling. Watch closing-auction imbalances and the performance of both sides in the first week of trading."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Reuters via Investing.com: Anthropic to join tech heavyweights in Nasdaq 100 on December 21",
+      "u": "https://www.investing.com/news/stock-market-news/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21-5083213"
+     },
+     {
+      "l": "Stock Titan: Anthropic, GM and Hilton join the Nasdaq-100 in the December 2026 reconstitution",
+      "u": "https://www.stocktitan.net/articles/nasdaq-100-reconstitution-december-2026-stocks-added-removed"
+     },
+     {
+      "l": "Startup Fortune: Anthropic joins the Nasdaq 100 on December 21 as CoreWeave is dropped",
+      "u": "https://startupfortune.com/anthropic-joins-the-nasdaq-100-on-december-21-as-coreweave-is-dropped/"
+     }
+    ]
+   }
+  ],
+  "number": {
+   "value": "5-4",
+   "label": "Bank of England vote to hold Bank Rate at 4.00%",
+   "context": "Four of nine members wanted a rise to 4.25%, and markets had priced about an 80% chance of one. The Bank said a further increase as soon as February is possible."
+  },
+  "word": {
+   "term": "Beat and fade",
+   "def": "When a company reports better results than expected but its shares still fall, because investors had already priced in good news or wanted more.",
+   "inToday": "Micron reported record revenue of $63.61bn, but its shares fell about 6% to 8% after hours."
+  },
+  "threads": [
+   {
+    "id": "ai-selloff",
+    "name": "AI sell-off",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "11 Dec",
+      "t": "S&P 500 +0.28% to 7,066.17 and Nasdaq +1.09% to 23,587.96 on Friday, but the week is -3.2%; Nikkei +1.91% and Kospi +1.54% on Monday"
+     },
+     {
+      "d": "14 Dec",
+      "t": "S&P 500 -1.15% to 6,984.58 and Nasdaq -1.18% to 23,308.75 as tech falls about 2% before Oracle; Kospi -2.7% and Nikkei -0.76% on Tuesday"
+     },
+     {
+      "d": "15 Dec",
+      "t": "S&P 500 -1.3%, lowest close since April, on hot core PPI; Oracle +9.9%, Nvidia -3.6%; Nikkei and Kospi swing from deep early losses on Wednesday"
+     },
+     {
+      "d": "17 Dec",
+      "t": "S&P 500 +1.17% to 6,974.08 and Nasdaq +1.48% as chips rebound: Micron +7.9% on Apple deal, AMD +9.3%, semiconductor index about +6%"
+     },
+     {
+      "d": "18 Dec",
+      "t": "S&P 500 +3.19% to 7,196.60 and Nasdaq +4.14% as Nvidia jumps about 12%; Micron falls about 6-8% after hours despite record results",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does the chip rebound hold after quad witching and Micron's after-hours fall?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-funding",
+    "name": "AI funding strain",
+    "status": "Building",
+    "events": [
+     {
+      "d": "14 Dec",
+      "t": "Oracle reports tonight; its $664bn backlog and capex plans are the test"
+     },
+     {
+      "d": "14 Dec",
+      "t": "Oracle beats, but backlog falls to $638bn from $664bn after a US chip-access rule; free cash flow about -$24bn; funded through fiscal 2030"
+     },
+     {
+      "d": "15 Dec",
+      "t": "Oracle +9.9% to $108.32 as investors treat the backlog drop as a one-off; $42bn of new deals, free cash flow still about -$24bn"
+     },
+     {
+      "d": "17 Dec",
+      "t": "Oracle held its gains while chips rebounded; Micron results tonight add a read on AI demand and funding"
+     },
+     {
+      "d": "18 Dec",
+      "t": "Micron reports record $63.61bn revenue and guides to about $68bn, only slightly above consensus; HBM sold out for 2027",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do other neocloud names disclose contract removals?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "nvidia-ceo",
+    "name": "Nvidia under pressure",
+    "status": "Building",
+    "events": [
+     {
+      "d": "8 Dec",
+      "t": "Nvidia slips less than 1% after Monday's drop; sources differ on the exact move"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Nvidia files its 10-Q: material weaknesses, no restatement, SEC, DOJ and Commerce investigating; shares about +1% after hours"
+     },
+     {
+      "d": "10 Dec",
+      "t": "Huang appears before Congress behind closed doors; Nvidia falls about 5% as chip shares sell off"
+     },
+     {
+      "d": "15 Dec",
+      "t": "Reuters: Nvidia tells Chinese customers it is suspending shipments of four permitted AI chips; shares -3.6% to $119.22"
+     },
+     {
+      "d": "17 Dec",
+      "t": "Chip stocks rebound after reports of US-China chip cooperation hopes, a day after Nvidia's reported China shipment pause"
+     },
+     {
+      "d": "18 Dec",
+      "t": "Nvidia rises almost 12% as Lutnick faces a three-hour Senate hearing on chips reaching China; Trump reportedly told Xi the US would export more chips",
+      "today": true
+     }
+    ]
+   },
+   {
+    "id": "fed-hikes",
+    "name": "Fed hiking again",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "11 Dec",
+      "t": "10-year yield -5bp to 4.88% as oil falls 6%; January hike still the base case in reports"
+     },
+     {
+      "d": "14 Dec",
+      "t": "10-year yield -2bp to 4.86% as stocks fall; January hike still about 80% priced"
+     },
+     {
+      "d": "15 Dec",
+      "t": "Core PPI +0.4% vs 0.2% expected; January hike odds about 80-85%; Williams says more hikes may be needed"
+     },
+     {
+      "d": "17 Dec",
+      "t": "Williams says more hikes are likely needed; January hike odds about 83%; 10-year yield +6bp to 4.89%; dollar index +0.85%; gold -2.66%"
+     },
+     {
+      "d": "18 Dec",
+      "t": "US 10-year yield +8bp to 4.97%; dollar index -0.53%; gold +2.63% as January hike odds stay near 85%",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Wednesday 23 Dec: US GDP and PCE inflation",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "hormuz",
+    "name": "Iran and the Strait of Hormuz",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "11 Dec",
+      "t": "Brent -6% to $84.77, lowest close since August, after the US House votes to curb involvement in the Iran war; no confirmed end to the conflict"
+     },
+     {
+      "d": "14 Dec",
+      "t": "Brent flat at $84.78 and WTI +0.41% to $77.52; Iran says five tankers hit mines, unverified"
+     },
+     {
+      "d": "15 Dec",
+      "t": "Brent -1.9% to $83.17 and WTI -1.86% to $76.08; one report cites Iran-related peace hopes, unconfirmed"
+     },
+     {
+      "d": "17 Dec",
+      "t": "Iran says four tankers on fire in Hormuz; Brent +3.62% to $86.18, WTI +2.97% to $78.34; US crude stocks -2.1m barrels"
+     },
+     {
+      "d": "18 Dec",
+      "t": "At least five tankers attacked; Brent settles at $89.66 (+4.04%) and WTI at $81.51; Iran declares a \"new phase of management\" of the strait",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Verified flow data or attribution of the attacks would move oil",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-ipo",
+    "name": "Anthropic IPO",
+    "status": "Building",
+    "events": [
+     {
+      "d": "14 Dec",
+      "t": "Analyst quiet period reportedly ends; Nasdaq-100 entry due 21 Dec"
+     },
+     {
+      "d": "14 Dec",
+      "t": "BMO starts at Outperform with a $150 target; shares fall about 3% overnight as OpenAI launches GPT-6.3 Astra"
+     },
+     {
+      "d": "15 Dec",
+      "t": "Lock-up expiry for up to 303m shares passes with the stock barely moving, per reports"
+     },
+     {
+      "d": "17 Dec",
+      "t": "Nasdaq-100 entry confirmed for 21 Dec; passive buying estimates about $6bn to $12.7bn; S&P 500 not eligible for 12 months"
+     },
+     {
+      "d": "18 Dec",
+      "t": "Index funds must buy Anthropic at today's close; J.P. Morgan estimates about $12.7bn; entry into the Nasdaq-100 on Monday 21 Dec",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Anthropic enters the Nasdaq-100 before the open on 21 Dec",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "asia-stress",
+    "name": "Asia market stress",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "14 Dec",
+      "t": "Nikkei +1.91% to 58,665.82 and Kospi +1.54% to 5,142.45 on Monday; Hang Seng -0.88% on Friday"
+     },
+     {
+      "d": "15 Dec",
+      "t": "Kospi -2.7% to 4,992.95 and Nikkei -0.76% to 58,240.10 on Tuesday; Hang Seng +0.47% on Monday"
+     },
+     {
+      "d": "16 Dec",
+      "t": "Nikkei closes at 57,995.53 and Kospi at 5,040.54 on Wednesday after early losses of up to 2.4% and about 3%"
+     },
+     {
+      "d": "17 Dec",
+      "t": "Nikkei +2.75% to 59,631.09 and Kospi +2.32% to 5,156.64 on Thursday after Wall Street's chip rebound; Hang Seng -0.77% on Wednesday"
+     },
+     {
+      "d": "18 Dec",
+      "t": "Bank of Japan raises rate to 1.5% in a 7-2 vote; Nikkei +1.02% to 60,377.02, Kospi -0.67% to 5,119.08; yen near 161 per dollar",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does Tokyo intervene if the yen weakens past 160?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tariffs",
+    "name": "US tariff proposal",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "USTR proposes Section 301 tariffs on 14 economies; rates reported up to 15% for the EU and 20% for China, unconfirmed"
+     }
+    ]
+   },
+   {
+    "id": "ecb-hike",
+    "name": "ECB tightening",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "11 Dec",
+      "t": "IBEX 35 -1.04%, DAX -1.13%, Stoxx 600 -0.64%; EUR/USD -1.19% to 1.0762; hike still expected"
+     },
+     {
+      "d": "14 Dec",
+      "t": "IBEX 35 -0.13%, DAX +0.17%, Stoxx 600 -0.23%; euro near a 21-month low with the hike about 98% priced"
+     },
+     {
+      "d": "15 Dec",
+      "t": "EUR/USD -0.39% to 1.0743 as the dollar firms; ECB hike still expected on Thursday"
+     },
+     {
+      "d": "17 Dec",
+      "t": "IBEX 35 -1.24%, DAX -1.27%, Stoxx 600 -0.89% on Wednesday; UK CPI holds at 3.6% vs 3.7% expected; ECB hike to 2.75% fully priced"
+     },
+     {
+      "d": "18 Dec",
+      "t": "ECB raises deposit rate to 2.75%; Bank of England holds at 4.00% by 5-4; IBEX 35 +1.04% to 18,838.20",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "ECB rise takes effect 23 Dec; Bank of England next meets 4 Feb",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "crypto-quantum",
+    "name": "Encryption scare and bitcoin",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "5 Dec",
+      "t": "Bitcoin hits $40,833, lowest since Jan 2024, then rebounds; closes at $43,018 (-5.16%), down about 25% on the week"
+     },
+     {
+      "d": "6 Dec",
+      "t": "Bitcoin rebounds 7.88% to $46,409 after OpenAI and Anthropic say the encryption flaws are not an immediate threat"
+     },
+     {
+      "d": "7 Dec",
+      "t": "Bitcoin +2.14% to $47,403, extending its rebound"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Bitcoin -0.22% to $47,298 on Tuesday, holding most of its rebound"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Bitcoin +6.6% to $50,420 on Wednesday, its latest close in the data"
+     },
+     {
+      "d": "Next",
+      "t": "Do wallets and exchanges announce post-quantum upgrades?",
+      "next": true
+     }
+    ]
+   }
+  ],
+  "meter": {
+   "value": 55,
+   "label": "Rebound with doubts",
+   "summary": "Chips jumped again and Micron's demand signals are strong, but the stock fell on a beat and yields keep rising.",
+   "deflating": [
+    "Micron fell about 6% to 8% after hours despite a record quarter, a sign that good news is priced in",
+    "The 10-year yield rose to 4.97% and a January Fed hike is still seen as likely, which raises the cost of funding AI buildings",
+    "Guidance of about $68bn was less than 1% above consensus, and margins are guided flat near 87%",
+    "The rally came partly on a short-covering squeeze and policy headlines, not new earnings"
+   ],
+   "inflating": [
+    "The semiconductor index gained about 8.7% and Nvidia nearly 12%, erasing much of the earlier losses",
+    "Micron says its AI memory (HBM) is sold out for calendar 2027",
+    "Micron announced the largest buyback in its history",
+    "Index funds must buy Anthropic by today's close, a sign of continued demand for AI exposure"
+   ]
+  },
+  "calendar": [
+   {
+    "day": "Fri 18",
+    "date": "2026-12-18",
+    "items": [
+     {
+      "what": "Options and futures expiry (quad witching) and Nasdaq-100 rebalance at the US close",
+      "why": "Index funds buy Anthropic before its entry on 21 December, and volumes are likely to be heavy"
+     }
+    ]
+   },
+   {
+    "day": "Mon 21",
+    "date": "2026-12-21",
+    "items": [
+     {
+      "what": "Anthropic joins the Nasdaq-100 (before the US open)",
+      "why": "The first trading day after index funds buy the shares at Friday's close"
+     }
+    ]
+   },
+   {
+    "day": "Wed 23",
+    "date": "2026-12-23",
+    "items": [
+     {
+      "what": "US third-quarter GDP (third estimate) and November PCE inflation",
+      "why": "PCE is the Fed's preferred inflation gauge and feeds January hike odds",
+      "time": "13:30 Dublin",
+      "link": "https://www.bea.gov/news/schedule"
+     },
+     {
+      "what": "ECB rate rise takes effect",
+      "why": "The deposit rate becomes 2.75% for banks and borrowers",
+      "link": "https://www.ecb.europa.eu/press/govcdec/mopo/html/index.en.html"
+     }
+    ]
+   }
+  ],
+  "call": {
+   "id": "2026-12-18-spx-fri",
+   "question": "Will the S&P 500 close above Thursday's 7,196.60 on Friday 18 Dec?",
+   "options": [
+    "Above 7,196.60 on Friday",
+    "At or below 7,196.60 on Friday"
+   ],
+   "resolvesLabel": "Monday's brief"
+  },
+  "resolutions": [
+   {
+    "id": "2026-12-15-yield-wed",
+    "question": "Will the US 10-year yield close above Monday's 4.86% on Wednesday 16 Dec?",
+    "answer": "Above 4.86% on Wednesday",
+    "note": "The 10-year yield closed at 4.89% on Wednesday, above 4.86%."
+   },
+   {
+    "id": "2026-12-16-boe-thu",
+    "question": "Will the Bank of England raise Bank Rate to 4.25% on Thursday 17 Dec?",
+    "answer": "No, it holds at 4.00%",
+    "note": "The Bank of England held Bank Rate at 4.00% in a 5-4 vote."
+   },
+   {
+    "id": "2026-12-17-brent-thu",
+    "question": "Will Brent close above Wednesday's $86.18 on Thursday 17 Dec?",
+    "answer": "Above $86.18 on Thursday",
+    "note": "Brent settled at $89.66 on Thursday, above $86.18."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The Bank of England held at 4.00% on Thursday although markets priced about an 80% chance of a hike. What best explains the decision, and what does it imply?",
+    "o": [
+     "The Bank decided inflation had peaked at 3.6%, so further hikes are off the table and the next move is a cut",
+     "The ECB's hike made a British rise unnecessary, because the two banks share one interest-rate path",
+     "A majority saw falling global energy prices and little pass-through to wages, but four members voted to hike, so a February rise stays possible",
+     "Four members wanted to cut and the Governor's casting vote held rates steady, so the Bank is split between easing and tightening"
+    ],
+    "a": 2,
+    "why": "The 5-4 vote split between hold and a rise to 4.25%, and the Bank said a rise as soon as February is possible. Nothing points to a cut, and the Bank sets Bank Rate independently of the ECB."
+   },
+   {
+    "q": "Micron beat forecasts and reported record revenue, yet its shares fell after hours. Which explanation fits the numbers best?",
+    "o": [
+     "Revenue of $63.61bn was below what analysts expected, which is why holders sold",
+     "The stock had already jumped 7.24% on the day and guidance of about $68bn was less than 1% above consensus, so a beat was not enough",
+     "Micron said its high-bandwidth memory was not selling for 2027, which hit AI demand hopes",
+     "The largest buyback in its history is normally seen as a sign of weakness, so investors sold on the announcement"
+    ],
+    "a": 1,
+    "why": "Expectations were high after a big run-up, and the guide was barely above consensus with margins flat near 87%. Revenue was a record and HBM is sold out for 2027, and a buyback does not signal weakness."
+   },
+   {
+    "q": "Brent rose 4.04% to $89.66 and the ECB raised rates on the same day. How are the two connected?",
+    "o": [
+     "Higher oil prices lower inflation, which allowed the ECB to raise rates safely",
+     "The ECB hiked because the euro was strong against the dollar, which the oil spike then reversed",
+     "Oil only affects US inflation, so the link is a coincidence of timing",
+     "Energy prices have kept euro area inflation at 3.7%, so higher oil adds to the pressure for more rate rises and slows growth"
+    ],
+    "a": 3,
+    "why": "Lagarde cited a deeper, longer-lasting energy shock, and dearer oil adds to inflation. The euro actually fell 0.82% against the dollar, and Europe imports most of its energy."
+   }
+  ],
+  "coffee": "Chips can rally 15% in two days on policy headlines, but a record Micron quarter that still sent the shares lower shows that with yields near 5% and oil near $90, the market needs more than good news.",
+  "sources": [
+   {
+    "l": "Yahoo Finance: Stock market today, Thursday 17 December",
+    "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+   },
+   {
+    "l": "ECB: Monetary policy decisions, 17 December 2026",
+    "u": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+   },
+   {
+    "l": "StockAnalysis: Bank of England holds rates at 4%",
+    "u": "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+   },
+   {
+    "l": "Nikkei Asia: BOJ raises rates to 1.5%",
+    "u": "https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989"
+   },
+   {
+    "l": "CNBC: Oil prices surge 4% as Iran escalates attacks on tankers",
+    "u": "https://cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+   },
+   {
+    "l": "Investing.com: Micron tops Q1 2027 estimates",
+    "u": "https://www.investing.com/news/transcripts/earnings-call-transcript-micron-tops-q1-2027-estimates-shares-swing-lower-93CH-5093921"
+   }
+  ]
+ },
+ {
   "date": "2026-12-17",
   "dateLabel": "Thursday 17 December 2026",
   "readMins": 6,
