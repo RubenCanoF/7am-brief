@@ -542,7 +542,7 @@
      "The Dow closes at 50,106.46, above 50,000, in a shortened holiday week"
     ],
     "depth": {
-     "simple": "US shares bounced back on Wednesday after Tuesday's chip sell-off. President Trump said the new chip export bill could hurt American chip companies, and he did not say he would sign it. That eased fears about a tougher export regime. Investors also heard that the US and China had agreed to extend their trade truce by six months. The S&P 500 rose 0.82% and the tech-heavy Nasdaq rose 1.14%. The Dow Jones index closed above 50,000 for the first time in this data. It happened even though an inflation report came in slightly hot.",
+     "simple": "US shares bounced back on Wednesday after Tuesday's chip sell-off. President Trump said the new chip export bill could hurt American chip companies, and he did not say he would sign it. That eased fears about a tougher export regime. Investors also heard that the US and China had agreed to extend their trade truce by six months. The S&P 500 rose 0.82% and the tech-heavy Nasdaq rose 1.14%. The Dow Jones index closed back above 50,000. It happened even though an inflation report came in slightly hot.",
      "standard": "The S&P 500 gained 0.82% to 7,378.44, the Nasdaq Composite 1.14% to 25,028.96 and the Dow 0.65% to 50,106.46. Nvidia rose about 4.4% a day after S&P Global Ratings cut its credit rating to AA-. Trump told the Wall Street Journal the bill could hurt the chip industry but did not say whether he would sign it; reports differ on whether he must act by 1 January. Treasury Secretary Scott Bessent said the US and China will extend their trade truce by six months, to 10 July. Asian markets followed on Thursday: the Nikkei and Kospi each rose 0.86%.",
      "pro": "Tuesday's move priced a tighter export regime plus governance risk for Nvidia; Wednesday partly reversed it as the political path looked less certain. The Export Controls Modernization Act passed unanimously, so a veto or pocket-style inaction is a real tail, but the market is trading the headline rather than the vote. The truce extension removes a tariff-escalation scenario for chip supply chains in H1. The rebound came despite hot PCE and a 5.03% 10-year yield, which says positioning was washed out into thin holiday liquidity. Watch whether chip equipment names recover as much as designers, since allied-controls language hits them most."
     },
@@ -723,10 +723,6 @@
     "status": "Cooling",
     "events": [
      {
-      "d": "18 Dec",
-      "t": "S&P 500 +3.19% to 7,196.60 and Nasdaq +4.14% as Nvidia jumps about 12%; Micron falls about 6-8% after hours despite record results"
-     },
-     {
       "d": "21 Dec",
       "t": "Friday: S&P 500 +1.46% to 7,301.33 and Nasdaq +1.92% on a record options expiry; three-day gains of about 5.9% and 7.7% are the best since April 2025, though Micron fell about 6.2%"
      },
@@ -737,6 +733,10 @@
      {
       "d": "23 Dec",
       "t": "Wall Street ends a four-day rally: Nasdaq -1.08% and the chip index about -4.6% on Tuesday; Nikkei -2.0% and Kospi -1.28% on Wednesday"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Wall Street rebounds: S&P 500 +0.82% and Nasdaq +1.14% on Wednesday; Nikkei and Kospi +0.86% each on Thursday"
      },
      {
       "d": "24 Dec",
@@ -756,10 +756,6 @@
     "status": "Building",
     "events": [
      {
-      "d": "18 Dec",
-      "t": "Micron reports record $63.61bn revenue and guides to about $68bn, only slightly above consensus; HBM sold out for 2027"
-     },
-     {
       "d": "21 Dec",
       "t": "Micron's guidance fade continues to weigh on the group (-6.2% Friday), while Anthropic's record close and index entry show appetite for AI exposure"
      },
@@ -770,6 +766,10 @@
      {
       "d": "23 Dec",
       "t": "S&P is reported to cut Nvidia's credit rating to AA- on export-control risk; Anthropic falls again"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Nvidia rises about 4.4% a day after the S&P rating cut to AA-; the 10-year at 5.03% keeps financing costs high"
      },
      {
       "d": "24 Dec",
@@ -789,10 +789,6 @@
     "status": "Building",
     "events": [
      {
-      "d": "18 Dec",
-      "t": "Nvidia rises almost 12% as Lutnick faces a three-hour Senate hearing on chips reaching China; Trump reportedly told Xi the US would export more chips"
-     },
-     {
       "d": "21 Dec",
       "t": "No new Nvidia disclosure on Friday; the chip rebound continues after the China export headlines"
      },
@@ -803,6 +799,10 @@
      {
       "d": "23 Dec",
       "t": "Nvidia falls about 4.6% as S&P is reported to cut its rating to AA-, citing export-control risk"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Nvidia rebounds about 4.4% after Trump voices reservations on the chip export bill"
      },
      {
       "d": "24 Dec",
@@ -822,10 +822,6 @@
     "status": "Escalating",
     "events": [
      {
-      "d": "18 Dec",
-      "t": "US 10-year yield +8bp to 4.97%; dollar index -0.53%; gold +2.63% as January hike odds stay near 85%"
-     },
-     {
       "d": "21 Dec",
       "t": "The 10-year yield rises 1bp to 4.98% on Friday; dollar index +0.23%; no new Fed signal"
      },
@@ -836,6 +832,10 @@
      {
       "d": "23 Dec",
       "t": "Hike odds hold near 83% for January and 59% for March ahead of PCE; 10-year at 5.01% on Monday"
+     },
+     {
+      "d": "24 Dec",
+      "t": "November PCE 3.8% against 3.7% expected; core 3.4%, +0.2% on the month as forecast; January hike odds about 83%"
      },
      {
       "d": "24 Dec",
@@ -855,10 +855,6 @@
     "status": "Cooling",
     "events": [
      {
-      "d": "18 Dec",
-      "t": "At least five tankers attacked; Brent settles at $89.66 (+4.04%) and WTI at $81.51; Iran declares a \"new phase of management\" of the strait"
-     },
-     {
       "d": "21 Dec",
       "t": "Brent settles at $90.02 Friday (+5.5% on the week); Iran's Guards claim more tankers burning over the weekend, unverified"
      },
@@ -869,6 +865,10 @@
      {
       "d": "23 Dec",
       "t": "Brent settles at $93.90 (+3.63%) as an attack at Iraq's Basra port widens the risk; oil dips in Asia after Trump says no plan to attack Iran"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Trump says no immediate plan to strike Iran; Brent settles at $90.65 (-3.5%) and falls to $87.46 on Thursday, while drones still hit tankers off Basra"
      },
      {
       "d": "24 Dec",
@@ -888,10 +888,6 @@
     "status": "Building",
     "events": [
      {
-      "d": "18 Dec",
-      "t": "Index funds must buy Anthropic at today's close; J.P. Morgan estimates about $12.7bn; entry into the Nasdaq-100 on Monday 21 Dec"
-     },
-     {
       "d": "21 Dec",
       "t": "Anthropic reportedly closes at a record $155.07 on Friday; J.P. Morgan estimates about $18.7bn of index buying; joins the Nasdaq-100 before today's open"
      },
@@ -902,6 +898,10 @@
      {
       "d": "23 Dec",
       "t": "Anthropic falls about 7% on Tuesday, near $137-138 per one quote, after a 4.2% fall to $148.50 on day one"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Anthropic rebounds about 9-11% on Wednesday, per differing reports"
      },
      {
       "d": "24 Dec",
@@ -921,10 +921,6 @@
     "status": "Cooling",
     "events": [
      {
-      "d": "18 Dec",
-      "t": "ECB raises deposit rate to 2.75%; Bank of England holds at 4.00% by 5-4; IBEX 35 +1.04% to 18,838.20"
-     },
-     {
       "d": "21 Dec",
       "t": "IBEX 35 +0.88% to 19,003.50 and Stoxx 600 +1.13% on Friday; the ECB hike to a 2.75% deposit rate takes effect on Wednesday"
      },
@@ -935,6 +931,10 @@
      {
       "d": "23 Dec",
       "t": "IBEX 35 +0.84% on Tuesday, best of the big European markets; the hike to a 2.75% deposit rate takes effect today"
+     },
+     {
+      "d": "24 Dec",
+      "t": "IBEX 35 +0.85% to 19,464.30 and Stoxx 600 +1.00% on Wednesday; the 2.75% deposit rate is now in force"
      },
      {
       "d": "24 Dec",
@@ -954,10 +954,6 @@
     "status": "Cooling",
     "events": [
      {
-      "d": "17 Dec",
-      "t": "Nikkei +2.75% to 59,631.09 and Kospi +2.32% to 5,156.64 on Thursday after Wall Street's chip rebound; Hang Seng -0.77% on Wednesday"
-     },
-     {
       "d": "18 Dec",
       "t": "Bank of Japan raises rate to 1.5% in a 7-2 vote; Nikkei +1.02% to 60,377.02, Kospi -0.67% to 5,119.08; yen near 161 per dollar"
      },
@@ -968,6 +964,10 @@
      {
       "d": "23 Dec",
       "t": "Nikkei -2.0% to 60,210.88 and Kospi -1.28% to 5,222.46 on Wednesday after Wall Street's chip sell-off"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Nikkei +0.86% and Kospi +0.86% on Thursday as the US-China truce is extended six months"
      },
      {
       "d": "24 Dec",
@@ -1039,12 +1039,32 @@
      },
      {
       "d": "24 Dec",
+      "t": "Trump voices reservations about the bill without saying whether he will sign; reports differ on the 1 January deadline"
+     },
+     {
+      "d": "24 Dec",
       "t": "Trump voices reservations about the bill without saying whether he will sign; reports differ on the 1 January deadline",
       "today": true
      },
      {
       "d": "Next",
       "t": "Does President Trump sign the bill, and are allies exempted?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "trade-truce",
+    "name": "US-China trade truce",
+    "status": "This week",
+    "events": [
+     {
+      "d": "24 Dec",
+      "t": "Bessent says the US and China extend their trade truce by six months, to 10 July"
+     },
+     {
+      "d": "Next",
+      "t": "Details of what the extended truce covers",
       "next": true
      }
     ]
