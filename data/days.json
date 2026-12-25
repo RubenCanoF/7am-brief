@@ -1,5 +1,1163 @@
 [
  {
+  "date": "2026-12-25",
+  "dateLabel": "Friday 25 December 2026",
+  "readMins": 6,
+  "asOf": "US & Europe: Thursday 24 Dec close (DAX: Wednesday 23 Dec, Xetra was shut) · Asia: Nikkei Friday 25 Dec close, Kospi and Hang Seng Thursday 24 Dec close · Bitcoin: Wednesday 23 Dec close (Thursday not yet in the data)",
+  "sixty": [
+   "US stocks rose on a shortened Christmas Eve, with the S&P 500 up 0.71% to 7,430.93 and about 1.8% higher on the week, as the US and China extended their trade truce by six months.",
+   "Trump told NBC he will sign the chip export bill that Congress passed unanimously, Brent settled at $90.80 as Iran tanker attacks kept a risk premium, and Anthropic reportedly hit a record high.",
+   "Europe ended a thin half day slightly higher with the IBEX up 0.35%, the 10-year yield held at 5.03%, and US markets are closed today for Christmas."
+  ],
+  "markets": [
+   {
+    "group": "United States",
+    "items": [
+     {
+      "name": "S&P 500",
+      "sym": "%5EGSPC",
+      "value": "7,430.93",
+      "hist": [
+       7297.4902,
+       7344.73,
+       7404.2002,
+       7401.2598,
+       7405.98,
+       7297.0698,
+       7222.54,
+       7257.0801,
+       7258.0698,
+       7046.5698,
+       7066.1699,
+       6984.5801,
+       6893.46,
+       6974.0801,
+       7196.6001,
+       7301.3301,
+       7349.1602,
+       7318.0698,
+       7378.4399,
+       7430.9302
+      ],
+      "chg": 0.71,
+      "note": "Thursday close: +0.71% in a shortened session as the US-China truce extension and AI optimism lifted shares"
+     },
+     {
+      "name": "Nasdaq Composite",
+      "sym": "%5EIXIC",
+      "value": "25,187.15",
+      "hist": [
+       24129.5,
+       24479.2109,
+       24800.0508,
+       24689.0098,
+       24773.0195,
+       24186.7793,
+       23826.0391,
+       24026.1094,
+       24063.3809,
+       23334.3398,
+       23587.9609,
+       23308.75,
+       23106.4297,
+       23448.5,
+       24420.1797,
+       24888.1797,
+       25017.2793,
+       24745.9805,
+       25028.9609,
+       25187.1504
+      ],
+      "chg": 0.63,
+      "note": "Thursday close: +0.63%, with tech leading again"
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "%5EDJI",
+      "value": "50,539.15",
+      "hist": [
+       50774.9414,
+       50823.7305,
+       50935.3281,
+       51257.3203,
+       51156.8711,
+       50760.7891,
+       50420.6094,
+       50738.8008,
+       50735.1719,
+       49148.5898,
+       48993.8789,
+       48499.5508,
+       47713.5117,
+       47916.4219,
+       48973.7891,
+       49574.6289,
+       49799.8281,
+       49781.2305,
+       50106.4609,
+       50539.1484
+      ],
+      "chg": 0.86,
+      "note": "Thursday close: +0.86%, back above 50,500"
+     }
+    ]
+   },
+   {
+    "group": "Europe",
+    "items": [
+     {
+      "name": "Stoxx Europe 600",
+      "sym": "%5ESTOXX",
+      "value": "658.61",
+      "hist": [
+       643.85,
+       643.92,
+       648.76,
+       656.02,
+       656.67,
+       656.6,
+       654.99,
+       653.23,
+       656.02,
+       647.81,
+       643.67,
+       642.16,
+       634.71,
+       629.03,
+       636.55,
+       643.73,
+       647.1,
+       650.54,
+       657.07,
+       658.61
+      ],
+      "chg": 0.23,
+      "note": "Thursday close: +0.23% in thin half-day trading, helped by cheaper oil and the truce news"
+     },
+     {
+      "name": "IBEX 35",
+      "sym": "%5EIBEX",
+      "value": "19,532.30",
+      "hist": [
+       19386.5996,
+       19394.0996,
+       19469.3008,
+       19647.0996,
+       19590.0,
+       19466.3008,
+       19498.4004,
+       19399.8008,
+       19467.1992,
+       19242.6992,
+       19042.4004,
+       19018.4004,
+       18878.3008,
+       18643.8008,
+       18838.1992,
+       19003.5,
+       19138.5,
+       19300.0996,
+       19464.3008,
+       19532.3008
+      ],
+      "chg": 0.35,
+      "note": "Thursday close: +0.35% on Spain's half day, which ended at 14:00 CET"
+     },
+     {
+      "name": "DAX",
+      "sym": "%5EGDAXI",
+      "value": "26,305.62",
+      "hist": [
+       25215.5195,
+       25441.2402,
+       25373.6797,
+       25558.8008,
+       25801.2402,
+       25812.6797,
+       25917.0508,
+       25799.3594,
+       25758.9902,
+       25975.2598,
+       25605.0508,
+       25315.5996,
+       25358.3203,
+       25141.7695,
+       24823.3691,
+       25175.5098,
+       25464.8809,
+       25786.9707,
+       25939.9297,
+       26305.6191
+      ],
+      "chg": 1.41,
+      "note": "Wednesday close, the latest available: Xetra was shut on Christmas Eve"
+     },
+     {
+      "name": "Euro Stoxx 50",
+      "sym": "%5ESTOXX50E",
+      "value": "6,257.19",
+      "hist": [
+       6089.2002,
+       6092.0898,
+       6137.3599,
+       6210.5898,
+       6221.0098,
+       6201.54,
+       6188.3901,
+       6173.8701,
+       6210.2998,
+       6120.96,
+       6075.4302,
+       6075.1499,
+       6008.2998,
+       5948.7202,
+       6051.2798,
+       6120.5898,
+       6160.2598,
+       6173.0298,
+       6241.5,
+       6257.1899
+      ],
+      "chg": 0.25,
+      "note": "Thursday close: +0.25% in a quiet half day"
+     }
+    ]
+   },
+   {
+    "group": "Asia",
+    "items": [
+     {
+      "name": "Nikkei 225",
+      "sym": "%5EN225",
+      "value": "60,287.98",
+      "hist": [
+       60070.75,
+       60355.8516,
+       60632.7305,
+       61609.8984,
+       59944.7305,
+       59623.3594,
+       60012.3281,
+       59354.9883,
+       59814.0391,
+       57564.6094,
+       58683.5586,
+       58198.2109,
+       58033.1094,
+       59765.9609,
+       60482.3516,
+       61438.7617,
+       61013.6016,
+       60196.6289,
+       60615.3906,
+       60287.9805
+      ],
+      "chg": -0.54,
+      "note": "Friday close: -0.54% in thin Christmas trading; I found no single reported cause"
+     },
+     {
+      "name": "Kospi",
+      "sym": "%5EKS11",
+      "value": "5,246.43",
+      "hist": [
+       4915.6802,
+       5221.1699,
+       5284.5801,
+       5348.8599,
+       5518.27,
+       5241.5498,
+       5223.9399,
+       5328.4102,
+       5260.8799,
+       5351.0898,
+       5064.3198,
+       5131.2402,
+       5010.04,
+       5039.6899,
+       5153.6602,
+       5150.48,
+       5290.3398,
+       5173.4102,
+       5223.4399,
+       5246.4302
+      ],
+      "chg": 0.44,
+      "note": "Thursday close: +0.44% on the trade-truce news; no Friday close is in the data"
+     },
+     {
+      "name": "Hang Seng",
+      "sym": "%5EHSI",
+      "value": "22,697.41",
+      "hist": [
+       22694.7695,
+       22902.4297,
+       22800.8906,
+       22663.3496,
+       22536.6191,
+       22272.5195,
+       22351.8594,
+       22552.7793,
+       22443.2891,
+       22424.4297,
+       22227.4102,
+       22332.3691,
+       22126.3594,
+       21956.8105,
+       21872.6699,
+       22006.6406,
+       22214.8008,
+       22230.6797,
+       22593.4902,
+       22697.4102
+      ],
+      "chg": 0.46,
+      "note": "Thursday close: +0.46% on the truce extension; no Friday close is in the data"
+     }
+    ]
+   },
+   {
+    "group": "Rates & currencies",
+    "items": [
+     {
+      "name": "US 10-year yield",
+      "sym": "%5ETNX",
+      "value": "5.03%",
+      "hist": [
+       4.936,
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895,
+       4.971,
+       4.979,
+       5.01,
+       5.011,
+       5.028,
+       5.028
+      ],
+      "chgText": "0bp",
+      "dir": 0,
+      "note": "Thursday close: unchanged at 5.03%, as January hike bets stayed near 83% to 85%"
+     },
+     {
+      "name": "EUR/USD",
+      "sym": "EURUSD%3DX",
+      "value": "1.0675",
+      "hist": [
+       1.0972,
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0822,
+       1.0871,
+       1.0866,
+       1.0892,
+       1.0762,
+       1.0785,
+       1.0743,
+       1.076,
+       1.0672,
+       1.0731,
+       1.0681,
+       1.0707,
+       1.0703,
+       1.0675
+      ],
+      "chg": -0.26,
+      "note": "Thursday close: the euro slipped 0.26% against the dollar"
+     },
+     {
+      "name": "Dollar index",
+      "sym": "DX-Y.NYB",
+      "value": "106.06",
+      "hist": [
+       104.01,
+       104.39,
+       104.72,
+       104.84,
+       105.04,
+       104.9,
+       104.64,
+       104.74,
+       104.65,
+       105.67,
+       105.51,
+       105.92,
+       105.72,
+       106.62,
+       106.05,
+       106.29,
+       106.16,
+       106.11,
+       106.37,
+       106.06
+      ],
+      "chg": -0.29,
+      "note": "Thursday close: -0.29%, a little weaker in thin trading"
+     }
+    ]
+   },
+   {
+    "group": "Commodities & crypto",
+    "items": [
+     {
+      "name": "Brent crude",
+      "sym": "BZ%3DF",
+      "value": "$90.80",
+      "hist": [
+       95.44,
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18,
+       89.66,
+       90.02,
+       90.61,
+       93.9,
+       90.65,
+       90.8
+      ],
+      "chg": 0.17,
+      "note": "Thursday settle: +0.17% after trading near $88 earlier; Iran tanker attacks still keep a risk premium in the price"
+     },
+     {
+      "name": "WTI crude",
+      "sym": "CL%3DF",
+      "value": "$80.93",
+      "hist": [
+       83.08,
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08,
+       78.34,
+       81.51,
+       81.25,
+       81.94,
+       84.34,
+       81.29,
+       80.93
+      ],
+      "chg": -0.44,
+      "note": "Thursday settle: -0.44%, lagging Brent"
+     },
+     {
+      "name": "Gold",
+      "sym": "GC%3DF",
+      "value": "$3,646.70",
+      "hist": [
+       3639.6001,
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.8999,
+       3783.3,
+       3784.8,
+       3797.1001,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6001,
+       3738.1001,
+       3638.8,
+       3734.6001,
+       3677.8999,
+       3635.8999,
+       3607.3,
+       3618.6001,
+       3646.7
+      ],
+      "chg": 0.78,
+      "note": "Thursday close: +0.78%, its highest since 18 December"
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "value": "$46,999",
+      "hist": [
+       45358.2891,
+       43018.3359,
+       46408.9492,
+       47403.4336,
+       47297.5195,
+       50420.1289,
+       46876.6289,
+       46930.4453,
+       47602.0625,
+       47585.7734,
+       45696.6406,
+       44234.3945,
+       43988.5391,
+       44772.5352,
+       45702.8281,
+       47046.8398,
+       46406.3281,
+       44984.3203,
+       47983.5195,
+       46998.7852
+      ],
+      "chg": -2.05,
+      "note": "Wednesday close, the latest in the data: -2.05%; Thursday is not yet in the data"
+     }
+    ]
+   }
+  ],
+  "stories": [
+   {
+    "id": "xmas-eve-close",
+    "kicker": "Markets / US stocks",
+    "title": "Wall Street ends the week higher as the US-China truce is extended",
+    "chain": [
+     "The US and China agree to extend their trade truce by six months, to 10 July 2027",
+     "Investors see less risk of new tariffs on the two biggest economies",
+     "The S&P 500 rises 0.71% to 7,430.93 in a session that ended at 1pm New York time",
+     "The index finishes the week up about 1.8%, its second weekly gain in a row"
+    ],
+    "depth": {
+     "simple": "US shares rose again on Christmas Eve, the last trading day of the week. The reason was a deal between Washington and Beijing to keep their trade truce going for another six months. A truce means each side holds off from raising tariffs, which are taxes on imported goods. Less risk of a trade fight is good news for companies that sell or build things in both countries. The market closed at 1pm New York time, and many traders were away. That can make moves look bigger or smaller than usual. Markets are shut on Christmas Day.",
+     "standard": "The S&P 500 gained 0.71% to 7,430.93, the Dow 0.86% to 50,539.15 and the Nasdaq 0.63% to 25,187.15 in a shortened session. For the week the S&P 500 rose about 1.8% and the Dow about 1.9%, both second straight weekly gains. Treasury Secretary Bessent and trade representative Greer said the extension avoids disruption while the US works on rebuilding key industries. Coverage also cited AI optimism and the seasonal 'Santa Claus rally'. The 10-year yield stayed at 5.03%, so rates did not help or hurt.",
+     "pro": "The move was driven by trade headlines and AI beta, not by rates, since the 10-year was flat at 5.03% and January Fed hike odds stayed near 83% to 85%. Half-day volumes make index moves less informative, and the S&P 500's weekly gain came with a steady backdrop of hot inflation. Professionals will watch whether the truce covers critical minerals and chips, as earlier reporting suggested, and whether Beijing's warnings of countermeasures over the US chip bill put it under strain. The next real test is volume returning after the new year."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Fool: Stock Market Today, Dec. 24",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+     },
+     {
+      "l": "WTOP: How major US stock indexes fared Thursday 12/24/2026",
+      "u": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-thursday-12-24-2026"
+     },
+     {
+      "l": "ABC News: US and China extend trade truce for 6 months",
+      "u": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848"
+     }
+    ]
+   },
+   {
+    "id": "chip-bill-dec25",
+    "kicker": "Geopolitics / Chips",
+    "title": "Trump says he will sign the chip export bill after all",
+    "chain": [
+     "Congress passes the bill unanimously, 331 to 0 in the House and unanimously in the Senate",
+     "Trump warns it 'can cause lots of problems', then tells NBC on Christmas Eve he will sign it",
+     "The bill sets two tiers of chips, 'restricted' for the newest Nvidia Blackwell chips and 'covered' for older ones such as the H200",
+     "Beijing now has to decide whether to retaliate, which would test the new trade truce"
+    ],
+    "depth": {
+     "simple": "Congress passed a bill that tightens the rules on selling advanced AI chips to China and other rivals. Until Thursday, President Trump would not say whether he would sign it, and he warned it could start a trade war. On Christmas Eve he told NBC he will sign it. Because both chambers passed it with no opposition, a veto would probably not have lasted. If a president does nothing for ten days, a bill becomes law anyway, and his deadline here is 1 January. Chip companies and China will now watch how strictly the rules are applied.",
+     "standard": "Trump told NBC News by phone that he will sign the export controls bill, even though he called it a bill that could cause lots of problems and earlier worried about 'a big trade war'. The text creates two tiers: 'restricted' chips, including Nvidia's newest Blackwell parts, and 'covered' chips, including the older H200. Reports say he has until 1 January to act, and that a bill left unsigned becomes law. Nvidia stopped selling even legal chips into China on 15 December, so analysts argue the direct hit to Nvidia is limited, and chip equipment makers may feel more. Earlier this week S&P cut Nvidia's credit rating to AA-.",
+     "pro": "Unanimous votes made a veto politically empty, so the real information was Trump's stance on enforcement and allied exemptions. With Nvidia already out of China's data-centre market, the second-order effects fall on equipment makers and on Asian suppliers such as Korean memory and Japanese chip names, which sold off when the bill passed. Watch the licensing details, the tier definitions and Beijing's response, including rare-earth leverage, since the six-month truce extension now sits next to a law China dislikes. Note that one report of the signing was unconfirmed by an official statement."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Yahoo News: Trump says he'll sign chip export control bill",
+      "u": "https://www.yahoo.com/news/politics/articles/trump-says-hell-sign-chip-002012140.html"
+     },
+     {
+      "l": "ABC News: Trump says he'll sign chip export control bill",
+      "u": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+     },
+     {
+      "l": "CNBC: Trump weighs chip export bill, Nvidia credit rating",
+      "u": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html"
+     }
+    ]
+   },
+   {
+    "id": "brent-dec25",
+    "kicker": "Geopolitics / Oil",
+    "title": "Brent edges up to $90.80 as Iran tanker attacks keep a risk premium",
+    "chain": [
+     "Trump said on Wednesday there was no immediate plan to strike Iran, which cut Brent by 3.5%",
+     "Brent traded near $88 on Thursday, but tanker attacks and mine claims around Hormuz kept buyers cautious",
+     "It settled up 0.17% at $90.80, while WTI fell 0.44% to $80.93",
+     "Oil sits well above the roughly $85 seen on 11 December"
+    ],
+    "depth": {
+     "simple": "Oil prices barely moved on Thursday. Brent, the world's main oil benchmark, ended at $90.80 a barrel, about 20 cents higher. Earlier in the day it had dropped to about $88. Prices stay high because Iran has attacked tankers in the Gulf region, and traders add a 'risk premium', an extra amount paid in case supply is cut. US oil, called WTI, ended a little lower at $80.93. Oil markets, like stocks, are closed or thin on Christmas Day.",
+     "standard": "Brent for February settled at $90.80, up 0.17%, and WTI at $80.93, down 0.44%. The day began lower, with Brent near $88 after the previous day's 3.5% fall to $90.65 on Trump's remarks, then recovered. Iran has hit several tankers in recent weeks, though some claims, including mine reports near Hormuz, are unverified and US Central Command has denied at least one. Brent is about $5 above its 11 December level of roughly $85, when traders trimmed the premium on de-escalation hopes. A strong dollar can also weigh on oil priced in dollars.",
+     "pro": "The settle-versus-intraday gap shows a market that sells de-escalation headlines and buys attacks, with little physical shortage so far. Because supply claims are often unconfirmed, the premium swings with headlines more than with verified flows, and the Brent-WTI gap of about $10 is wide enough to matter for transport and refining margins. Professionals watch tanker insurance rates, verified Hormuz transit data and Iraqi export figures from Basra, and whether thin holiday liquidity amplifies the next headline move."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Energy prices, euro area inflation"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Edge Consultancy: Oil update 24 December",
+      "u": "https://edgeconsultancykw.com/oil-update-24-december-2026/"
+     },
+     {
+      "l": "Global Oil Shock: Brent $90.65 close as tankers are hit off Iraq",
+      "u": "https://globaloilshock.com/en/news/brent-crude-price-trump-iran-tankers-basra-23-december-2026/"
+     },
+     {
+      "l": "Kalkine: Can oil hold USD 80 as Iran headlines keep Brent near USD 90?",
+      "u": "https://kalkine.com/news/general-news/can-oil-hold-usd-80-as-iran-headlines-keep-brent-near-usd-90"
+     }
+    ]
+   },
+   {
+    "id": "anthropic-dec25",
+    "kicker": "AI / Anthropic shares",
+    "title": "Anthropic hits a record high on Christmas Eve",
+    "chain": [
+     "AI and tech shares extend their year-end rebound on Thursday",
+     "Anthropic rises about 2.7% to around $157 in reports, a record, on heavy volume of roughly 100 million shares",
+     "Reports put its market value at about $2 trillion",
+     "Lock-up supply from early holders is still due in the coming weeks"
+    ],
+    "disclosure": "The 7am Brief is written by Claude, which is made by Anthropic. This brief takes no view on buying Anthropic shares.",
+    "depth": {
+     "simple": "Anthropic's shares reached a new high on Thursday, rising about 2.7% to roughly $157 according to the reports I found. That follows a 9% to 11% jump the day before. The company listed in November at $83, so the price is far above where it began. The $157 figure was a midday quote, so the final close may differ. Some early investors will soon be allowed to sell their shares after a lock-up period, which could add supply. Treat the exact number with care.",
+     "standard": "Anthropic gained about 2.7% to $157.05 against a previous close of $152.91, with an intraday high of $161.87 and volume around 104 million shares, according to Motley Fool and the company's investor page. The $157.05 was timestamped 1:15pm New York time, so it may not be the final close. Reports put its market value near $2 trillion, and Jefferies has kept it as a top pick. Shares are up about 80% in a month and the IPO priced at $83 on 18 November. Early-holder lock-ups expire in the coming weeks.",
+     "pro": "The stock now trades as a high-beta AI proxy with a very large float. Index demand has finished, so flows depend on discretionary buyers, and the lock-up release is a known supply event that options markets will price. An 80% monthly gain also raises the odds of sharp reversals, as seen on 22 and 23 December. Watch borrow costs, option skew and lock-up disclosures. Intraday quotes differ across sources, so I have avoided a precise close."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Fool: Anthropic stock hits record high, Dec. 24",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/"
+     },
+     {
+      "l": "Anthropic investor relations: stock quote",
+      "u": "https://investor.anthropic.com/stock-quote/stock-quote/default.aspx"
+     },
+     {
+      "l": "Yahoo Finance: Anthropic jumps 10% as Jefferies sticks with top pick",
+      "u": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-jumps-10-jefferies-113811683.html"
+     }
+    ]
+   },
+   {
+    "id": "europe-dec25",
+    "kicker": "Markets / Europe",
+    "title": "Europe closes a short Christmas Eve higher, with IBEX up 0.35%",
+    "chain": [
+     "Spain's bourse traded only until 14:00 CET and Germany's Xetra was shut",
+     "The trade truce extension and cheaper oil helped shares in the early hours",
+     "The IBEX 35 rose 0.35% to 19,532.30 and the Stoxx 600 rose 0.23% to 658.61",
+     "The ECB's 2.75% deposit rate stays in force, with a March hike partly priced"
+    ],
+    "depth": {
+     "simple": "European shares ended a short Christmas Eve session a little higher. Spain's market closed at 2pm, and Germany's main exchange did not open at all, so there is no new German figure. Spain's IBEX 35 index rose 0.35% to 19,532.30. Lower oil prices and the US-China trade news helped. The European Central Bank raised its main interest rate to 2.75% this week, and traders think another rise in March is likely, though that estimate dates from Monday.",
+     "standard": "The IBEX 35 added 0.35% to 19,532.30, the Stoxx Europe 600 0.23% to 658.61 and the Euro Stoxx 50 0.25% to 6,257.19. The DAX figure in the data, 26,305.62, is Wednesday's close because Xetra was closed. Trading was thin, so moves are less reliable than usual. The ECB's deposit rate of 2.75% took effect this week, and markets priced about a 70% chance of a March hike as of Monday. Spanish markets reopen on Monday.",
+     "pro": "Half-day volumes mean the cash close carries little signal. The more useful facts are the euro's 0.26% slip to $1.0675 and a 10-year US yield stuck at 5.03%, which together keep European financing conditions tight while the ECB tightens too. For Spain, banks benefit from higher rates while energy prices matter for inflation. Watch the first euro-area inflation flash in January and ECB speakers for a March signal."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "ECB, euro, IBEX"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Newsquawk: European equity opening news, 24 Dec",
+      "u": "https://www.newsquawk.com/headlines/daily-european-equity-opening-news---24th-december-2026"
+     },
+     {
+      "l": "MLQ: FTSE 100 and STOXX 600 edge higher in Christmas Eve half day",
+      "u": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/"
+     },
+     {
+      "l": "Edge Consultancy: Europe market wrap 24 December",
+      "u": "https://edgeconsultancykw.com/europe-market-wrap-24-december-2026/"
+     }
+    ]
+   }
+  ],
+  "number": {
+   "value": "1.8%",
+   "label": "S&P 500 gain over the week to Christmas Eve, its second straight weekly rise",
+   "context": "The Dow rose about 1.9%. Thursday's 0.71% gain to 7,430.93 came in a session that ended at 1pm New York time, so volumes were light."
+  },
+  "word": {
+   "term": "Santa Claus rally",
+   "def": "The tendency for shares to rise in the last five trading days of the year and the first two of the new one. It is a pattern, not a rule, and thin holiday trading can make it look stronger.",
+   "inToday": "Coverage of Thursday's gains on Wall Street used the phrase for the Christmas Eve rise."
+  },
+  "threads": [
+   {
+    "id": "ai-selloff",
+    "name": "AI sell-off",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "22 Dec",
+      "t": "S&P 500 +0.66% to 7,349.16 and Nasdaq +0.52% on Monday, a fourth straight gain; Kospi -2.51% on Tuesday on US chip-export curbs"
+     },
+     {
+      "d": "23 Dec",
+      "t": "Wall Street ends a four-day rally: Nasdaq -1.08% and the chip index about -4.6% on Tuesday; Nikkei -2.0% and Kospi -1.28% on Wednesday"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Wall Street rebounds: S&P 500 +0.82% and Nasdaq +1.14% on Wednesday; Nikkei and Kospi +0.86% each on Thursday"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Thursday: S&P 500 +0.71% to 7,430.93 and Nasdaq +0.63% on the last, shortened session of the week; Nikkei -0.54% on Friday in thin trading",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does the AI rebound hold when full volume returns after the new year?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-funding",
+    "name": "AI funding strain",
+    "status": "Building",
+    "events": [
+     {
+      "d": "22 Dec",
+      "t": "Alphabet +2.7% and Meta +1.4% led Monday's gains, while chip equipment makers fell"
+     },
+     {
+      "d": "23 Dec",
+      "t": "S&P is reported to cut Nvidia's credit rating to AA- on export-control risk; Anthropic falls again"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Nvidia rises about 4.4% a day after the S&P rating cut to AA-; the 10-year at 5.03% keeps financing costs high"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Anthropic reportedly hits a record on Thursday, up about 2.7% to around $157 intraday; the 10-year yield stays at 5.03%",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do AI-infrastructure names disclose contract changes, and what happens at the lock-up expiry?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "nvidia-ceo",
+    "name": "Nvidia under pressure",
+    "status": "Building",
+    "events": [
+     {
+      "d": "21 Dec",
+      "t": "No new Nvidia disclosure on Friday; the chip rebound continues after the China export headlines"
+     },
+     {
+      "d": "22 Dec",
+      "t": "Congress approves a bill limiting advanced AI chip exports to China and other adversaries; Asian chip stocks fall"
+     },
+     {
+      "d": "23 Dec",
+      "t": "Nvidia falls about 4.6% as S&P is reported to cut its rating to AA-, citing export-control risk"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Nvidia rebounds about 4.4% after Trump voices reservations on the chip export bill"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Nvidia is not in the price data; Trump says he will sign the chip export bill, with Nvidia already out of China's data-centre market since 15 December",
+      "today": true
+     }
+    ]
+   },
+   {
+    "id": "fed-hikes",
+    "name": "Fed hiking again",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "22 Dec",
+      "t": "10-year yield +3bp to 5.01%, above 5% for the first time since 9 Dec; January hike odds about 83-85%, March about 59-62%"
+     },
+     {
+      "d": "23 Dec",
+      "t": "Hike odds hold near 83% for January and 59% for March ahead of PCE; 10-year at 5.01% on Monday"
+     },
+     {
+      "d": "24 Dec",
+      "t": "November PCE 3.8% against 3.7% expected; core 3.4%, +0.2% on the month as forecast; January hike odds about 83%"
+     },
+     {
+      "d": "25 Dec",
+      "t": "10-year yield unchanged at 5.03% on Thursday; January hike odds stay about 83% to 85%; US markets closed today",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Fed minutes of the 8-9 December meeting, and the 27 January decision",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "hormuz",
+    "name": "Iran and the Strait of Hormuz",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "22 Dec",
+      "t": "Brent settles at $90.61; Iran widens attacks to ship-to-ship transfers; a tanker hits a mine, the third in a week"
+     },
+     {
+      "d": "23 Dec",
+      "t": "Brent settles at $93.90 (+3.63%) as an attack at Iraq's Basra port widens the risk; oil dips in Asia after Trump says no plan to attack Iran"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Trump says no immediate plan to strike Iran; Brent settles at $90.65 (-3.5%) and falls to $87.46 on Thursday, while drones still hit tankers off Basra"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Brent settles up 0.17% at $90.80 on Thursday after trading near $88; WTI -0.44% at $80.93; tanker attack claims remain partly unverified",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Independent confirmation of attacks and verified flow data",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-ipo",
+    "name": "Anthropic IPO",
+    "status": "Building",
+    "events": [
+     {
+      "d": "22 Dec",
+      "t": "Anthropic falls roughly 7-11% intraday on its first day in the Nasdaq-100 after index funds bought at Friday's close; final close not confirmed"
+     },
+     {
+      "d": "23 Dec",
+      "t": "Anthropic falls about 7% on Tuesday, near $137-138 per one quote, after a 4.2% fall to $148.50 on day one"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Anthropic rebounds about 9-11% on Wednesday, per differing reports"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Anthropic reaches a record high on Thursday, about $157 in midday reports; early-holder lock-ups expire in the coming weeks",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "How the shares trade through the lock-up expiries",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ecb-hike",
+    "name": "ECB tightening",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "22 Dec",
+      "t": "IBEX 35 +0.71% to 19,138.50 and Stoxx 600 +0.52%; markets price about a 70% chance of another ECB hike in March"
+     },
+     {
+      "d": "23 Dec",
+      "t": "IBEX 35 +0.84% on Tuesday, best of the big European markets; the hike to a 2.75% deposit rate takes effect today"
+     },
+     {
+      "d": "24 Dec",
+      "t": "IBEX 35 +0.85% to 19,464.30 and Stoxx 600 +1.00% on Wednesday; the 2.75% deposit rate is now in force"
+     },
+     {
+      "d": "25 Dec",
+      "t": "IBEX 35 +0.35% to 19,532.30 and Stoxx 600 +0.23% on Thursday's half day; the 2.75% deposit rate stays in force",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does the ECB signal a March hike?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "asia-stress",
+    "name": "Asia market stress",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "22 Dec",
+      "t": "Kospi -2.51% to 5,157.81 and Nikkei -0.63% to 61,049.04 on Tuesday after the US chip-export bill"
+     },
+     {
+      "d": "23 Dec",
+      "t": "Nikkei -2.0% to 60,210.88 and Kospi -1.28% to 5,222.46 on Wednesday after Wall Street's chip sell-off"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Nikkei +0.86% and Kospi +0.86% on Thursday as the US-China truce is extended six months"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Nikkei -0.54% on Friday in thin Christmas trading; Kospi +0.44% and Hang Seng +0.46% on Thursday",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does Tokyo intervene if the yen weakens past 160?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tariffs",
+    "name": "US tariff proposal",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "USTR proposes Section 301 tariffs on 14 economies; rates reported up to 15% for the EU and 20% for China, unconfirmed"
+     }
+    ]
+   },
+   {
+    "id": "crypto-quantum",
+    "name": "Encryption scare and bitcoin",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "7 Dec",
+      "t": "Bitcoin +2.14% to $47,403, extending its rebound"
+     },
+     {
+      "d": "8 Dec",
+      "t": "Bitcoin -0.22% to $47,298 on Tuesday, holding most of its rebound"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Bitcoin +6.6% to $50,420 on Wednesday, its latest close in the data"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Bitcoin -2.05% to $46,999 on Wednesday, the latest close in the data",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do wallets and exchanges announce post-quantum upgrades?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "chip-curbs",
+    "name": "US chip export curbs",
+    "status": "This week",
+    "events": [
+     {
+      "d": "22 Dec",
+      "t": "Congress approves a bill limiting advanced AI chip exports to China and other adversaries; Kospi -2.51%, Nikkei -0.63%"
+     },
+     {
+      "d": "23 Dec",
+      "t": "Bill heads to the White House after a 331-0 House vote; chips fall about 4.6% in the US and Asia follows lower"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Trump voices reservations about the bill without saying whether he will sign; reports differ on the 1 January deadline"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Trump tells NBC he will sign the chip export bill that Congress passed unanimously; his deadline is reported as 1 January",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does the signing happen, and are allies exempted?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "trade-truce",
+    "name": "US-China trade truce",
+    "status": "This week",
+    "events": [
+     {
+      "d": "24 Dec",
+      "t": "Bessent says the US and China extend their trade truce by six months, to 10 July"
+     },
+     {
+      "d": "25 Dec",
+      "t": "The extended US-China truce, now to 10 July 2027, helps lift US and Asian shares on Thursday",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Details of what the extended truce covers, and Beijing's reaction to the chip bill",
+      "next": true
+     }
+    ]
+   }
+  ],
+  "meter": {
+   "value": 48,
+   "label": "Rally holds",
+   "summary": "Shares and Anthropic rose into Christmas, but yields are high and the chip law and lock-ups are still ahead.",
+   "deflating": [
+    "The 10-year yield at 5.03% keeps financing costs for AI spending high",
+    "A January Fed hike is still about 83% to 85% priced",
+    "The chip export bill is set to become law, and S&P cut Nvidia to AA- this week",
+    "Anthropic is up about 80% in a month, with lock-up supply due soon"
+   ],
+   "inflating": [
+    "The S&P 500 and Nasdaq both rose on Thursday and the S&P ended the week up about 1.8%",
+    "Anthropic reportedly hit a record high and is valued near $2 trillion",
+    "The US-China truce is extended to 10 July 2027"
+   ]
+  },
+  "calendar": [
+   {
+    "day": "Fri 25",
+    "date": "2026-12-25",
+    "items": [
+     {
+      "what": "US and most major markets closed for Christmas Day",
+      "why": "No new US prices today, so the next US close is Monday's",
+      "link": "https://www.nyse.com/markets/hours-calendars"
+     },
+     {
+      "what": "Trump expected to sign the chip export bill",
+      "why": "He told NBC he will sign it; reports give 1 January as his deadline, after which it becomes law anyway"
+     }
+    ]
+   },
+   {
+    "day": "Mon 28",
+    "date": "2026-12-28",
+    "items": [
+     {
+      "what": "US advance goods trade balance for November",
+      "why": "Shows whether imports and exports are shifting as tariffs and the truce change trade",
+      "time": "13:30 Dublin",
+      "link": "https://www.census.gov/economic-indicators/"
+     },
+     {
+      "what": "US Treasury 2-year and 5-year note auctions",
+      "why": "Weak demand would push yields higher, and the 10-year is already at 5.03%",
+      "link": "https://www.treasurydirect.gov/auctions/upcoming/"
+     },
+     {
+      "what": "Monday's S&P 500 close settles the new call",
+      "why": "It is the next US trading day after Christmas"
+     }
+    ]
+   }
+  ],
+  "call": {
+   "id": "2026-12-25-spx-mon",
+   "question": "Will the S&P 500 close above Thursday's 7,430.93 on Monday 28 Dec?",
+   "options": [
+    "Above 7,430.93 on Monday",
+    "At or below 7,430.93 on Monday"
+   ],
+   "resolvesLabel": "Tuesday's brief"
+  },
+  "resolutions": [
+   {
+    "id": "2026-12-24-spx-thu",
+    "question": "Will the S&P 500 close above Wednesday's 7,378.44 on Thursday 24 Dec (early close)?",
+    "answer": "Above 7,378.44 on Thursday",
+    "note": "The S&P 500 closed at 7,430.93 on Thursday, above 7,378.44, as the US-China truce extension lifted shares."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The S&P 500 rose 0.71% on Christmas Eve while the 10-year yield stayed at 5.03%. What does that combination suggest?",
+    "o": [
+     "Falling Fed hike odds drove the rally, because lower odds normally pull yields down at once",
+     "The rally came from trade and AI news, since rate expectations were unchanged with January hike odds near 83% to 85%",
+     "Bond traders were away, so the flat yield says nothing about what investors expect from the Fed",
+     "Cheaper borrowing lifted shares, because the yield had fallen sharply earlier in the session"
+    ],
+    "a": 1,
+    "why": "A flat yield with unchanged hike odds means rate expectations did not move, so the truce extension and AI optimism did the work. A thin session makes data noisier but does not make the yield meaningless, and the yield did not fall."
+   },
+   {
+    "q": "Brent settled at $90.80 on Thursday, up 0.17%, even though it traded near $88 earlier. What is the best reading?",
+    "o": [
+     "The market sells de-escalation headlines but still pays a risk premium while Iran's tanker attacks continue",
+     "Oil inventories rose sharply, which ended the premium and pushed prices lower all day",
+     "Iraq confirmed its Basra terminal reopened, which removed all supply worries",
+     "The dollar strengthened, which usually lifts dollar-priced oil and explains the recovery"
+    ],
+    "a": 0,
+    "why": "Trump's no-strike comment cut prices on Wednesday, but attacks kept buyers willing to pay up, hence the recovery from $88. A stronger dollar normally weighs on oil, and the dollar index actually fell 0.29%. No terminal closure or reopening was reported."
+   },
+   {
+    "q": "Congress passed the chip export bill unanimously. Why did Trump's earlier doubts matter less than they seemed?",
+    "o": [
+     "Only the president can make a bill take effect, so his signature was needed for any change",
+     "A veto would have reset the bill and delayed it for a full year, which he wanted to avoid",
+     "S&P's cut of Nvidia's credit rating to AA- automatically put the bill into force",
+     "Such large majorities make a veto hard to sustain, and an unsigned bill becomes law anyway after the deadline"
+    ],
+    "a": 3,
+    "why": "With a 331 to 0 House vote and a unanimous Senate, a veto would be hard to sustain, and reports say doing nothing by 1 January also makes it law. Signature is not required, a veto does not delay it by a year, and the rating cut is unrelated to the bill's status."
+   }
+  ],
+  "coffee": "Shares ended the week higher on a trade truce and AI optimism, but with the 10-year yield at 5.03% and a January Fed hike still about 83% priced, the rally is running against high borrowing costs, not with help from rates.",
+  "sources": [
+   {
+    "l": "Fool: Stock Market Today, Dec. 24",
+    "u": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+   },
+   {
+    "l": "ABC News: Trump says he'll sign chip export control bill",
+    "u": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
+   },
+   {
+    "l": "Edge Consultancy: Oil update 24 December",
+    "u": "https://edgeconsultancykw.com/oil-update-24-december-2026/"
+   },
+   {
+    "l": "Newsquawk: European equity opening news, 24 Dec",
+    "u": "https://www.newsquawk.com/headlines/daily-european-equity-opening-news---24th-december-2026"
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "dateLabel": "Thursday 24 December 2026",
   "readMins": 6,
