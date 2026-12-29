@@ -1,5 +1,1265 @@
 [
  {
+  "date": "2026-12-29",
+  "dateLabel": "Tuesday 29 December 2026",
+  "readMins": 6,
+  "asOf": "US, Europe & Hang Seng: Monday 28 Dec close · Nikkei and Kospi: Tuesday 29 Dec close · Bitcoin: Sunday 27 Dec close",
+  "sixty": [
+   "Wall Street ended Monday slightly lower, with the S&P 500 down 0.16% to 7,418.97, as a US strike on Cuba and the new chip export law kept investors cautious.",
+   "Asian markets rebounded on Tuesday, with the Kospi up 1.87% and the Nikkei up 1.22%, while Brent settled at $90.15 as hopes of US-Iran talks offset tanker attacks near Hormuz.",
+   "The Fed's minutes on Wednesday at 19:00 Dublin are the main event, with a January hike about 85% priced and the 10-year yield at 5.04%."
+  ],
+  "markets": [
+   {
+    "group": "United States",
+    "items": [
+     {
+      "name": "S&P 500",
+      "sym": "%5EGSPC",
+      "value": "7,418.97",
+      "hist": [
+       7344.73,
+       7404.2002,
+       7401.2598,
+       7405.98,
+       7297.0698,
+       7222.54,
+       7257.0801,
+       7258.0698,
+       7046.5698,
+       7066.1699,
+       6984.5801,
+       6893.46,
+       6974.0801,
+       7196.6001,
+       7301.3301,
+       7349.1602,
+       7318.0698,
+       7378.4399,
+       7430.9302,
+       7418.9702
+      ],
+      "chg": -0.16,
+      "note": "Monday close: -0.16% as the US strike on Cuba and chip export worries kept buyers cautious, though the fall was small"
+     },
+     {
+      "name": "Nasdaq Composite",
+      "sym": "%5EIXIC",
+      "value": "25,090.63",
+      "hist": [
+       24479.2109,
+       24800.0508,
+       24689.0098,
+       24773.0195,
+       24186.7793,
+       23826.0391,
+       24026.1094,
+       24063.3809,
+       23334.3398,
+       23587.9609,
+       23308.75,
+       23106.4297,
+       23448.5,
+       24420.1797,
+       24888.1797,
+       25017.2793,
+       24745.9805,
+       25028.9609,
+       25187.1504,
+       25090.6309
+      ],
+      "chg": -0.38,
+      "note": "Monday close: -0.38%, with big tech and chip shares weaker"
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "%5EDJI",
+      "value": "50,481.92",
+      "hist": [
+       50823.7305,
+       50935.3281,
+       51257.3203,
+       51156.8711,
+       50760.7891,
+       50420.6094,
+       50738.8008,
+       50735.1719,
+       49148.5898,
+       48993.8789,
+       48499.5508,
+       47713.5117,
+       47916.4219,
+       48973.7891,
+       49574.6289,
+       49799.8281,
+       49781.2305,
+       50106.4609,
+       50539.1484,
+       50481.9219
+      ],
+      "chg": -0.11,
+      "note": "Monday close: -0.11%, after falling more sharply early in the session"
+     }
+    ]
+   },
+   {
+    "group": "Europe",
+    "items": [
+     {
+      "name": "Stoxx Europe 600",
+      "sym": "%5ESTOXX",
+      "value": "661.52",
+      "hist": [
+       643.85,
+       643.92,
+       648.76,
+       656.02,
+       656.67,
+       656.6,
+       654.99,
+       653.23,
+       656.02,
+       647.81,
+       643.67,
+       642.16,
+       634.71,
+       629.03,
+       636.55,
+       643.73,
+       647.1,
+       650.54,
+       657.07,
+       661.52
+      ],
+      "chg": 0.68,
+      "note": "Monday close: +0.68% in Europe's first full session since Christmas; no single driver was clear"
+     },
+     {
+      "name": "IBEX 35",
+      "sym": "%5EIBEX",
+      "value": "19,537.60",
+      "hist": [
+       19394.0996,
+       19469.3008,
+       19647.0996,
+       19590.0,
+       19466.3008,
+       19498.4004,
+       19399.8008,
+       19467.1992,
+       19242.6992,
+       19042.4004,
+       19018.4004,
+       18878.3008,
+       18643.8008,
+       18838.1992,
+       19003.5,
+       19138.5,
+       19300.0996,
+       19464.3008,
+       19532.3008,
+       19537.5996
+      ],
+      "chg": 0.03,
+      "note": "Monday close: almost flat, a seventh straight daily gain; Repsol rose while Telefónica and Santander slipped"
+     },
+     {
+      "name": "DAX",
+      "sym": "%5EGDAXI",
+      "value": "26,454.58",
+      "hist": [
+       25441.2402,
+       25373.6797,
+       25558.8008,
+       25801.2402,
+       25812.6797,
+       25917.0508,
+       25799.3594,
+       25758.9902,
+       25975.2598,
+       25605.0508,
+       25315.5996,
+       25358.3203,
+       25141.7695,
+       24823.3691,
+       25175.5098,
+       25464.8809,
+       25786.9707,
+       25939.9297,
+       26305.6191,
+       26454.5801
+      ],
+      "chg": 0.57,
+      "note": "Monday close: +0.57% in the first full Xetra session since Wednesday"
+     },
+     {
+      "name": "Euro Stoxx 50",
+      "sym": "%5ESTOXX50E",
+      "value": "6,290.64",
+      "hist": [
+       6089.2002,
+       6092.0898,
+       6137.3599,
+       6210.5898,
+       6221.0098,
+       6201.54,
+       6188.3901,
+       6173.8701,
+       6210.2998,
+       6120.96,
+       6075.4302,
+       6075.1499,
+       6008.2998,
+       5948.7202,
+       6051.2798,
+       6120.5898,
+       6160.2598,
+       6173.0298,
+       6241.5,
+       6290.6401
+      ],
+      "chg": 0.79,
+      "note": "Monday close: +0.79%, the strongest of the major European indices today"
+     }
+    ]
+   },
+   {
+    "group": "Asia",
+    "items": [
+     {
+      "name": "Nikkei 225",
+      "sym": "%5EN225",
+      "value": "60,681.28",
+      "hist": [
+       60632.7305,
+       61609.8984,
+       59944.7305,
+       59623.3594,
+       60012.3281,
+       59354.9883,
+       59814.0391,
+       57564.6094,
+       58683.5586,
+       58198.2109,
+       58033.1094,
+       59765.9609,
+       60482.3516,
+       61438.7617,
+       61013.6016,
+       60196.6289,
+       60615.3906,
+       60245.0391,
+       59947.2695,
+       60681.2812
+      ],
+      "chg": 1.22,
+      "note": "Tuesday close: +1.22%, a rebound as investors looked past the Cuba strike and chip curbs"
+     },
+     {
+      "name": "Kospi",
+      "sym": "%5EKS11",
+      "value": "5,234.96",
+      "hist": [
+       5284.5801,
+       5348.8599,
+       5518.27,
+       5241.5498,
+       5223.9399,
+       5328.4102,
+       5260.8799,
+       5351.0898,
+       5064.3198,
+       5131.2402,
+       5010.04,
+       5039.6899,
+       5153.6602,
+       5150.48,
+       5290.3398,
+       5173.4102,
+       5223.4399,
+       5246.4302,
+       5139.0898,
+       5234.96
+      ],
+      "chg": 1.87,
+      "note": "Tuesday close: +1.87%, recovering part of Monday's 2.0% fall"
+     },
+     {
+      "name": "Hang Seng",
+      "sym": "%5EHSI",
+      "value": "22,383.55",
+      "hist": [
+       22902.4297,
+       22800.8906,
+       22663.3496,
+       22536.6191,
+       22272.5195,
+       22351.8594,
+       22552.7793,
+       22443.2891,
+       22424.4297,
+       22227.4102,
+       22332.3691,
+       22126.3594,
+       21956.8105,
+       21872.6699,
+       22006.6406,
+       22214.8008,
+       22230.6797,
+       22593.4902,
+       22697.4102,
+       22383.5508
+      ],
+      "chg": -1.38,
+      "note": "Monday close: -1.38%, the biggest fall in today's data, as Asian tech sold off after the US chip bill news"
+     }
+    ]
+   },
+   {
+    "group": "Rates & currencies",
+    "items": [
+     {
+      "name": "US 10-year yield",
+      "sym": "%5ETNX",
+      "value": "5.04%",
+      "hist": [
+       4.923,
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895,
+       4.971,
+       4.979,
+       5.01,
+       5.011,
+       5.028,
+       5.028,
+       5.036
+      ],
+      "chgText": "+1bp",
+      "dir": 1,
+      "note": "Monday close: up 1bp to 5.04%, near a 20-year high, ahead of Wednesday's Fed minutes"
+     },
+     {
+      "name": "EUR/USD",
+      "sym": "EURUSD%3DX",
+      "value": "1.0698",
+      "hist": [
+       1.0933,
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0822,
+       1.0871,
+       1.0866,
+       1.0892,
+       1.0762,
+       1.0785,
+       1.0743,
+       1.076,
+       1.0672,
+       1.0731,
+       1.0681,
+       1.0707,
+       1.0703,
+       1.0675,
+       1.0698
+      ],
+      "chg": 0.22,
+      "note": "Monday close: the euro gained 0.22% even as the dollar index rose, so the two moves are not a clean pair"
+     },
+     {
+      "name": "Dollar index",
+      "sym": "DX-Y.NYB",
+      "value": "106.40",
+      "hist": [
+       104.39,
+       104.72,
+       104.84,
+       105.04,
+       104.9,
+       104.64,
+       104.74,
+       104.65,
+       105.67,
+       105.51,
+       105.92,
+       105.72,
+       106.62,
+       106.05,
+       106.29,
+       106.16,
+       106.11,
+       106.37,
+       106.06,
+       106.4
+      ],
+      "chg": 0.32,
+      "note": "Monday close: +0.32%, as investors bought dollars after the Cuba strike instead of the usual havens"
+     }
+    ]
+   },
+   {
+    "group": "Commodities & crypto",
+    "items": [
+     {
+      "name": "Brent crude",
+      "sym": "BZ%3DF",
+      "value": "$90.15",
+      "hist": [
+       95.66,
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18,
+       89.66,
+       90.02,
+       90.61,
+       93.9,
+       90.65,
+       90.8,
+       90.15
+      ],
+      "chg": -0.72,
+      "note": "Monday settle: -0.72% as hopes of US-Iran talks offset the tanker attacks"
+     },
+     {
+      "name": "WTI crude",
+      "sym": "CL%3DF",
+      "value": "$79.89",
+      "hist": [
+       82.4,
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08,
+       78.34,
+       81.51,
+       81.25,
+       81.94,
+       84.34,
+       81.29,
+       80.93,
+       79.89
+      ],
+      "chg": -1.29,
+      "note": "Monday settle: -1.29%, falling more than Brent"
+     },
+     {
+      "name": "Gold",
+      "sym": "GC%3DF",
+      "value": "$3,603.10",
+      "hist": [
+       3665.8,
+       3627.7,
+       3679.5,
+       3770.8999,
+       3783.3,
+       3784.8,
+       3797.1001,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6001,
+       3738.1001,
+       3638.8,
+       3734.6001,
+       3677.8999,
+       3635.8999,
+       3607.3,
+       3618.6001,
+       3646.7,
+       3603.1001
+      ],
+      "chg": -1.2,
+      "note": "Monday close: -1.2%, hit by the stronger dollar and high US yields"
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "value": "$49,237",
+      "hist": [
+       47297.5195,
+       50420.1289,
+       46876.6289,
+       46930.4453,
+       47602.0625,
+       47585.7734,
+       45696.6406,
+       44234.3945,
+       43988.5391,
+       44772.5352,
+       45702.8281,
+       47046.8398,
+       46406.3281,
+       44984.3203,
+       47983.5195,
+       46998.7852,
+       49187.4961,
+       49856.1289,
+       49297.6445,
+       49236.9883
+      ],
+      "chg": -0.12,
+      "note": "Sunday close: -0.12%; the data stops before Monday's fall below $48,000 reported intraday"
+     }
+    ]
+   }
+  ],
+  "stories": [
+   {
+    "id": "cuba-dec29",
+    "kicker": "Geopolitics / Markets",
+    "title": "US strike on Cuba rattles markets, but the fall is small",
+    "chain": [
+     "The US struck Cuba on Monday, saying it targeted a drone and missile programme and a naval shipyard near Havana",
+     "Investors bought dollars rather than the usual safe havens, and gold fell about 1.2%",
+     "The S&P 500 closed down only 0.16% and the Dow down 0.11%",
+     "Asian shares rebounded on Tuesday, so the market is treating this as a contained event for now"
+    ],
+    "depth": {
+     "simple": "The United States carried out air strikes on Cuba on Monday. Normally a surprise military action pushes investors towards 'safe havens', assets that hold value in a crisis, such as gold. This time gold fell 1.2% and the dollar rose. Shares dipped, but only slightly: the S&P 500 lost 0.16%. One analyst said markets took it calmly because the strike does not threaten oil supply, since Cuba is not a big oil producer. Officials told CBS that no more strikes are planned, though President Trump was quoted as saying 'we're not finished'.",
+     "standard": "The S&P 500 closed at 7,418.97 (-0.16%), the Nasdaq Composite at 25,090.63 (-0.38%) and the Dow at 50,481.92 (-0.11%). The dollar index rose 0.32% to 106.40, gold fell 1.2% to $3,603.10 and the 10-year yield rose 1bp to 5.04%. Bitcoin's price in the data is Sunday's close, $49,237; reports say it dipped below $48,000 intraday on Monday. Trump said the strike hit Cuba's drone and missile programme and a naval shipyard in Havana. Sources disagree on whether more action is coming.",
+     "pro": "The reaction is a useful read on positioning: gold and bitcoin sold off with the dollar bid, which looks like deleveraging and real-yield pressure, not a classic flight to safety. With the 10-year near 5% and January hikes about 85% priced, gold is competing with high real yields and a firm dollar. The absence of an energy channel kept oil from rallying, and Brent fell. The tail risk is escalation that draws in Venezuela or shipping in the Caribbean; professionals will watch the dollar, gold and implied volatility for signs that the market is repricing that."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "CBS News: Stock market sinks after US airstrikes against Cuba",
+      "u": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
+     },
+     {
+      "l": "The National: Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
+      "u": "https://www.thenationalnews.com/business/markets/2026/12/28/dollar-gains-and-stocks-falter-as-us-strike-on-cuba-rattles-investor-sentiment/"
+     },
+     {
+      "l": "Yahoo Finance: Gold prices down significantly following airstrikes on Cuba",
+      "u": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-monday-december-28-2026-gold-prices-down-significantly-following-airstrikes-on-cuba-145844423.html"
+     }
+    ]
+   },
+   {
+    "id": "chip-law-dec29",
+    "kicker": "Geopolitics / Chips",
+    "title": "Chip export bill becomes law without Trump's signature",
+    "chain": [
+     "Congress passed the bill almost unanimously, and Trump said he will not sign it",
+     "He says it 'does serious damage' to US-China relations, but it becomes law anyway after 10 days without a veto",
+     "China's Commerce Ministry calls it 'egregious' and threatens retaliation, with wider rare-earth limits reportedly considered",
+     "Asian chip shares fell on Monday: the Hang Seng lost 1.38% and the Kospi 2.0% before Tuesday's rebound"
+    ],
+    "depth": {
+     "simple": "A US law limiting the sale of advanced AI chips to China is going ahead. President Trump said he will not sign it because he thinks it harms relations with China. But a bill becomes law after 10 days if the president neither signs nor vetoes it, so it passes anyway. Among other things it bans sales of Nvidia's most advanced Blackwell chips to China and requires checks on where exported chips end up. China called it 'egregious' and warned it will hit back. Asian chip shares fell on Monday, then bounced on Tuesday.",
+     "standard": "The bill requires the government to tell Congress when certain chips are approved for sale to China, bans Nvidia Blackwell sales there, calls for location checks on exported chips and raises penalties for violations. Reports give 1 January as when it takes effect. China's Commerce Ministry threatened retaliation, and one report says Beijing is weighing wider rare-earth export limits. No Chinese countermeasure has been confirmed yet. Markets: the Hang Seng fell 1.38% to 22,383.55 on Monday, the Kospi rose 1.87% to 5,234.96 and the Nikkei 1.22% to 60,681.28 on Tuesday, after Monday's 2.0% Kospi fall.",
+     "pro": "Because Trump is letting the bill pass rather than vetoing it, the question moves from whether it happens to how it is implemented: licensing tiers, location verification and pressure on allies over equipment. Nvidia has already lost most of the China data-centre market, so the marginal exposure sits with equipment makers and Asian memory suppliers, which explains the Kospi's sensitivity. Beijing's cheapest levers are rare-earth and critical-mineral licensing, probes of US firms and procurement bans, all of which would test the truce extended to 10 July 2027. Tuesday's rebound suggests the market sees retaliation as a risk, not yet a fact."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "CNBC: Trump says he will let export control bill become law without his signature",
+      "u": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+     },
+     {
+      "l": "PBS NewsHour: Trump says he won't sign AI chips export control bill",
+      "u": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+     },
+     {
+      "l": "Investing.com: Asia stocks rebound as investors shrug off US strikes on Cuba, chip curbs",
+      "u": "https://za.investing.com/news/stock-market-news/asia-stocks-rebound-as-investors-shrug-off-us-strikes-on-cuba-chip-curbs-4645165"
+     }
+    ]
+   },
+   {
+    "id": "oil-dec29",
+    "kicker": "Geopolitics / Oil",
+    "title": "Brent slips to $90.15 despite more tanker attacks",
+    "chain": [
+     "UKMTO confirmed vessels were struck near the Strait of Hormuz on 25 and 27 December",
+     "Iran claims 11 tankers hit mines, a claim that is not confirmed",
+     "Iran says it will not negotiate until sanctions are lifted and the US naval blockade ends",
+     "Brent still settled down 0.72% at $90.15, because the IEA sees a supply surplus of about 2.5 million barrels a day"
+    ],
+    "depth": {
+     "simple": "Ships are still being attacked near the Strait of Hormuz, the narrow sea route for much of the world's oil. You might expect oil to jump. Instead Brent, the world's main oil price, fell 0.72% to $90.15. One reason is that there is plenty of oil: the International Energy Agency sees about 2.5 million barrels a day more supply than demand. Another is that traders hope for talks between the US and Iran. For Spain and Europe, oil near $90 keeps petrol, heating and inflation higher.",
+     "standard": "Brent settled at $90.15 (-0.72%) and WTI at $79.89 (-1.29%) on Monday, so the gap between them is about $10. UKMTO confirmed tanker strikes on 25 and 27 December and still rates the threat as severe. Iran's army says 11 tankers hit mines over two days; that is unconfirmed. Iran says it will not negotiate unless sanctions are lifted and the US naval blockade ends. Brent is up more than 48% this year. Early Tuesday quotes near $90.56 are intraday, so the official Tuesday settle will come tomorrow.",
+     "pro": "The market is weighing a risk premium against a physical surplus, and so far verified supply losses are small. That is why headline attacks move price by cents, not dollars. Professionals watch war-risk insurance rates, verified tanker transits and Iraqi loadings, and whether the Brent-WTI spread, about $10, widens as shipping risk hits Atlantic-basin barrels differently. For the euro area, oil near $90 delays disinflation while the ECB deposit rate is 2.75% and markets debate a March hike."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Energy prices, euro area inflation"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Piq Markets: Brent edges up to $90.56 as Hormuz tanker attacks keep supply risk in view",
+      "u": "https://piqmarkets.com/story/brent-edges-up-to-90-56-as-hormuz-tanker-attacks-keep-supply-risk-in-view"
+     },
+     {
+      "l": "Rio Times: Brent holds near US$90 on Hormuz tensions",
+      "u": "https://www.riotimesonline.com/brent-crude-near-us90-iran-talks-hormuz-tankers"
+     },
+     {
+      "l": "FXEmpire: Crude rebounds as Hormuz attacks fuel supply fears",
+      "u": "https://fxempire.com/forecasts/article/oil-price-forecast-crude-rebounds-as-hormuz-attacks-fuel-supply-fears-1655867"
+     }
+    ]
+   },
+   {
+    "id": "fed-minutes-dec29",
+    "kicker": "Central banks / Fed",
+    "title": "Fed minutes on Wednesday test an 85% January hike bet",
+    "chain": [
+     "The Fed raised rates at its 8-9 December meeting, and officials' projections point to more hikes in 2027",
+     "Futures put a 25bp hike in January at about 85% and a 50bp total by March at about 63%",
+     "The 10-year yield rose 1bp to 5.04%, close to a 20-year high, and a $44 billion 7-year note auction comes today",
+     "The minutes show how strongly officials back further hikes, which sets the path for yields and the dollar"
+    ],
+    "depth": {
+     "simple": "The Fed, the US central bank, has been raising interest rates to fight inflation. Traders think a January hike is very likely, about an 85% chance. On Wednesday the Fed publishes the minutes, a written record of what officials said at their December meeting. Because January is nearly decided, the real question is what comes after: more hikes, or a pause. Higher rates make borrowing dearer for companies and push up the yield, or return, on government bonds. The 10-year US yield is 5.04%, near its highest in about 20 years.",
+     "standard": "The minutes of the 8-9 December meeting are due Wednesday at 19:00 Dublin. CME FedWatch data cited by one outlet put a January hike at about 85% and a cumulative 50bp by March at about 63%. Goldman noted that nine officials, including the median, pencilled in two more hikes in 2027 and eight went for three. The 10-year yield closed at 5.04% (+1bp). Before that, the US Treasury sells $44 billion of 7-year notes today at 18:00 Dublin; weak demand would push yields higher. Sources disagree on the exact policy range, so it is left out here.",
+     "pro": "With January largely priced, the minutes' information content is in the distribution: how many participants wanted a faster path, whether any argued for a pause, and how they discussed balance-sheet and financial-stability risks with the 10-year yield above 5%. A hawkish read tests the top of the recent 10-year range and supports the dollar, which already rose 0.32% on Monday. A dovish read could trigger a sharp relief move in duration-sensitive growth stocks. The 7-year auction's tail and bid-to-cover are the earlier read on whether the market wants more duration at these yields."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Admiral Markets: FOMC Minutes 30 December 2026: A January Fed Hike?",
+      "u": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike"
+     },
+     {
+      "l": "Yahoo Finance: FOMC minutes and key events to watch in a holiday-shortened week",
+      "u": "https://finance.yahoo.com/economy/policy/articles/fomc-minutes-key-events-watch-181618372.html"
+     },
+     {
+      "l": "ZeroHedge: Key events this holiday-shortened week",
+      "u": "https://zerohedge.com/markets/key-events-holiday-shortened-week-fed-minutes-china-pmis-and-183-billion-treasury-supply"
+     }
+    ]
+   },
+   {
+    "id": "ibex-dec29",
+    "kicker": "Markets / Spain & Europe",
+    "title": "IBEX 35 extends its streak to seven days with a flat close",
+    "chain": [
+     "Spain's market reopened in full on Monday after the Christmas half days",
+     "The IBEX 35 edged up 0.03% to 19,537.60, even after trading lower at midday",
+     "Repsol rose 1.5% while Telefónica fell 0.53% and Santander 0.37%",
+     "The index is up about 12.9% so far in 2026, and Spain closes at 14:00 local time on New Year's Eve"
+    ],
+    "depth": {
+     "simple": "Spain's main stock index, the IBEX 35, ended Monday almost unchanged at 19,537.60. That was enough to make it seven days in a row of small gains. At one point in the day it was lower, so the close shows buyers stepping in after the Cuba and chip news. Other European markets did better: the Stoxx Europe 600 rose 0.68%. Oil company Repsol gained 1.5%, while Telefónica and Santander dipped. For the year, the IBEX is up about 12.9%.",
+     "standard": "The IBEX 35 closed at 19,537.60 (+0.03%, about 5 points), a seventh straight gain, according to EFE. Euro Stoxx 50 rose 0.79% to 6,290.64, the DAX 0.57% to 26,454.58 and the Stoxx Europe 600 0.68% to 661.52. EUR/USD closed at 1.0698. The ECB deposit rate is 2.75% after the hike that took effect last week, and markets priced about a 70% chance of another hike in March as of 22 December. Spain's exchange closes at 14:00 on Thursday 31 December, and markets are shut on New Year's Day.",
+     "pro": "The IBEX's flat close against a stronger Euro Stoxx 50 suggests its banks and utilities are not moving with the broader European rebound, while Repsol's 1.5% gain tracks oil's resilience near $90. A seventh straight up day on thin year-end volume says more about positioning and window-dressing than about new information. The ECB path matters most for Spanish banks, which gain from higher rates but are exposed to a weaker euro-area growth outlook if oil stays high; professionals will watch how the March hike pricing moves."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "IBEX 35, ECB, euro"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Infobae (EFE): El IBEX 35 cierra casi plano y mantiene los 19.500 puntos",
+      "u": "https://www.infobae.com/espana/agencias/2026/12/28/el-ibex-35-cierra-casi-plano-y-mantiene-los-19500-puntos-pese-a-contexto-de-incertidumbre/"
+     },
+     {
+      "l": "Estrategias de Inversión: Sin cambios en el Ibex 35",
+      "u": "https://www.estrategiasdeinversion.com/actualidad/noticias/bolsa-espana/sin-cambios-en-el-ibex-35-que-salva-su-racha-y-n-981991"
+     }
+    ]
+   }
+  ],
+  "number": {
+   "value": "0.16%",
+   "label": "S&P 500 fall on Monday despite US strikes on Cuba and the new chip export law",
+   "context": "The Nasdaq fell 0.38% and the Dow 0.11%. Gold fell 1.2%, so even the usual safe haven did not rally."
+  },
+  "word": {
+   "term": "Safe haven",
+   "def": "An asset investors tend to buy when they are afraid, such as gold, government bonds or the dollar. It is meant to hold its value when shares fall, but it does not always work.",
+   "inToday": "After the US strike on Cuba the dollar rose, but gold fell 1.2%, so only part of the usual safe-haven trade showed up."
+  },
+  "threads": [
+   {
+    "id": "ai-selloff",
+    "name": "AI sell-off",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "23 Dec",
+      "t": "Wall Street ends a four-day rally: Nasdaq -1.08% and the chip index about -4.6% on Tuesday; Nikkei -2.0% and Kospi -1.28% on Wednesday"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Wall Street rebounds: S&P 500 +0.82% and Nasdaq +1.14% on Wednesday; Nikkei and Kospi +0.86% each on Thursday"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Thursday: S&P 500 +0.71% to 7,430.93 and Nasdaq +0.63% on the last, shortened session of the week; Nikkei -0.54% on Friday in thin trading"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Monday: Kospi -2.0% to 5,141.55 and Nikkei -0.38% on the chip export bill; Wall Street reopens today after Thursday's close at 7,430.93"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Monday: S&P 500 -0.16% to 7,418.97 and Nasdaq -0.38%; Tuesday: Kospi +1.87% and Nikkei +1.22% rebound",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does the rebound hold through a thin year-end week?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-funding",
+    "name": "AI funding strain",
+    "status": "Building",
+    "events": [
+     {
+      "d": "23 Dec",
+      "t": "S&P is reported to cut Nvidia's credit rating to AA- on export-control risk; Anthropic falls again"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Nvidia rises about 4.4% a day after the S&P rating cut to AA-; the 10-year at 5.03% keeps financing costs high"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Anthropic reportedly hits a record on Thursday, up about 2.7% to around $157 intraday; the 10-year yield stays at 5.03%"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Anthropic's next lock-up release is reported for 5 January, up to about 303 million shares; the 10-year yield stays at 5.03%"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Up to about 303 million Anthropic shares (roughly 2.2% of shares outstanding) unlock on 5 January; the 10-year yield rises to 5.04%",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Fed minutes on Wednesday and the Anthropic lock-up on 5 January",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "nvidia-ceo",
+    "name": "Nvidia under pressure",
+    "status": "Building",
+    "events": [
+     {
+      "d": "23 Dec",
+      "t": "Nvidia falls about 4.6% as S&P is reported to cut its rating to AA-, citing export-control risk"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Nvidia rebounds about 4.4% after Trump voices reservations on the chip export bill"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Nvidia is not in the price data; Trump says he will sign the chip export bill, with Nvidia already out of China's data-centre market since 15 December"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Chip bill awaits Trump's signature; China promises countermeasures if it is enacted"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Trump says he will let the chip export bill become law without his signature; reports say it bans Nvidia Blackwell sales to China",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does the law take effect around 1 January as reported?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "fed-hikes",
+    "name": "Fed hiking again",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "23 Dec",
+      "t": "Hike odds hold near 83% for January and 59% for March ahead of PCE; 10-year at 5.01% on Monday"
+     },
+     {
+      "d": "24 Dec",
+      "t": "November PCE 3.8% against 3.7% expected; core 3.4%, +0.2% on the month as forecast; January hike odds about 83%"
+     },
+     {
+      "d": "25 Dec",
+      "t": "10-year yield unchanged at 5.03% on Thursday; January hike odds stay about 83% to 85%; US markets closed today"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Fed minutes of the 8-9 December meeting are due Wednesday at 19:00 Dublin; January hike odds about 85%"
+     },
+     {
+      "d": "29 Dec",
+      "t": "10-year yield +1bp to 5.04% on Monday; January hike odds about 85% and 50bp by March about 63%; 7-year auction today",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Fed minutes on Wednesday, then the 27 January decision",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "hormuz",
+    "name": "Iran and the Strait of Hormuz",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "23 Dec",
+      "t": "Brent settles at $93.90 (+3.63%) as an attack at Iraq's Basra port widens the risk; oil dips in Asia after Trump says no plan to attack Iran"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Trump says no immediate plan to strike Iran; Brent settles at $90.65 (-3.5%) and falls to $87.46 on Thursday, while drones still hit tankers off Basra"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Brent settles up 0.17% at $90.80 on Thursday after trading near $88; WTI -0.44% at $80.93; tanker attack claims remain partly unverified"
+     },
+     {
+      "d": "28 Dec",
+      "t": "UKMTO reports strikes on two tankers on 27 December; Iran says four hit mines; Brent settled at $90.80 on Thursday and early Monday quotes were near $90"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Brent settles at $90.15 (-0.72%) and WTI at $79.89; UKMTO confirmed tanker strikes on 25 and 27 Dec, Iran's mine claims remain unconfirmed",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Independent confirmation of attacks, and whether US-Iran talks start",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-ipo",
+    "name": "Anthropic IPO",
+    "status": "Building",
+    "events": [
+     {
+      "d": "23 Dec",
+      "t": "Anthropic falls about 7% on Tuesday, near $137-138 per one quote, after a 4.2% fall to $148.50 on day one"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Anthropic rebounds about 9-11% on Wednesday, per differing reports"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Anthropic reaches a record high on Thursday, about $157 in midday reports; early-holder lock-ups expire in the coming weeks"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Reports list the next lock-up release for 5 January 2027, up to about 303 million shares"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Reports list releases of up to 303 million shares on 5 January and about 354 million each on 19 January and 2 February",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "How the shares trade into 5 January",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ecb-hike",
+    "name": "ECB tightening",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "23 Dec",
+      "t": "IBEX 35 +0.84% on Tuesday, best of the big European markets; the hike to a 2.75% deposit rate takes effect today"
+     },
+     {
+      "d": "24 Dec",
+      "t": "IBEX 35 +0.85% to 19,464.30 and Stoxx 600 +1.00% on Wednesday; the 2.75% deposit rate is now in force"
+     },
+     {
+      "d": "25 Dec",
+      "t": "IBEX 35 +0.35% to 19,532.30 and Stoxx 600 +0.23% on Thursday's half day; the 2.75% deposit rate stays in force"
+     },
+     {
+      "d": "28 Dec",
+      "t": "IBEX 35 and Stoxx 600 still show Thursday's half-day closes (19,532.30 and 658.61); Spanish trading resumes in full today"
+     },
+     {
+      "d": "29 Dec",
+      "t": "IBEX 35 +0.03% to 19,537.60, a seventh straight gain; Stoxx 600 +0.68%; the deposit rate is 2.75%",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does the ECB signal a March hike?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "asia-stress",
+    "name": "Asia market stress",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "23 Dec",
+      "t": "Nikkei -2.0% to 60,210.88 and Kospi -1.28% to 5,222.46 on Wednesday after Wall Street's chip sell-off"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Nikkei +0.86% and Kospi +0.86% on Thursday as the US-China truce is extended six months"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Nikkei -0.54% on Friday in thin Christmas trading; Kospi +0.44% and Hang Seng +0.46% on Thursday"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Monday: Kospi -2.0% to 5,141.55 and Nikkei -0.38% to 60,018.85 after the US chip export bill"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Hang Seng -1.38% on Monday; Tuesday rebound: Kospi +1.87% to 5,234.96 and Nikkei +1.22% to 60,681.28",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does the Asian rebound hold, and does Tokyo step in if the yen weakens past 160?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tariffs",
+    "name": "US tariff proposal",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "USTR proposes Section 301 tariffs on 14 economies; rates reported up to 15% for the EU and 20% for China, unconfirmed"
+     }
+    ]
+   },
+   {
+    "id": "crypto-quantum",
+    "name": "Encryption scare and bitcoin",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "8 Dec",
+      "t": "Bitcoin -0.22% to $47,298 on Tuesday, holding most of its rebound"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Bitcoin +6.6% to $50,420 on Wednesday, its latest close in the data"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Bitcoin -2.05% to $46,999 on Wednesday, the latest close in the data"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Bitcoin -1.12% to $49,298 on Saturday, after failing to hold $50,000 on Christmas Day"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Bitcoin -0.12% to $49,237 on Sunday, the latest close in the data; reports say it dipped below $48,000 on Monday",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do wallets and exchanges announce post-quantum upgrades?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "chip-curbs",
+    "name": "US chip export curbs",
+    "status": "This week",
+    "events": [
+     {
+      "d": "23 Dec",
+      "t": "Bill heads to the White House after a 331-0 House vote; chips fall about 4.6% in the US and Asia follows lower"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Trump voices reservations about the bill without saying whether he will sign; reports differ on the 1 January deadline"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Trump tells NBC he will sign the chip export bill that Congress passed unanimously; his deadline is reported as 1 January"
+     },
+     {
+      "d": "28 Dec",
+      "t": "China's Commerce Ministry promises countermeasures if Trump signs; no official confirmation of a signing found"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Trump says he will not sign but lets the bill become law, citing damage to China ties; China threatens retaliation, reportedly weighing wider rare-earth limits",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Law reported to take effect around 1 January; does Beijing act?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "trade-truce",
+    "name": "US-China trade truce",
+    "status": "This week",
+    "events": [
+     {
+      "d": "24 Dec",
+      "t": "Bessent says the US and China extend their trade truce by six months, to 10 July"
+     },
+     {
+      "d": "25 Dec",
+      "t": "The extended US-China truce, now to 10 July 2027, helps lift US and Asian shares on Thursday"
+     },
+     {
+      "d": "28 Dec",
+      "t": "The truce, extended to 10 July 2027, faces a test as China threatens to answer the chip bill"
+     },
+     {
+      "d": "29 Dec",
+      "t": "The truce, extended to 10 July 2027, faces a test as China weighs a response; no countermeasure is confirmed",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Details of the extended truce, and Beijing's reaction to the chip bill",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "cuba",
+    "name": "US strike on Cuba",
+    "status": "Building",
+    "events": [
+     {
+      "d": "28 Dec",
+      "t": "US strikes Cuba, saying it targeted a drone and missile programme and a naval shipyard near Havana; S&P 500 -0.16%, gold -1.2%"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Asian shares rebound as investors look past the strike; officials told CBS no further strikes are planned",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does Washington follow with more action or sanctions?",
+      "next": true
+     }
+    ]
+   }
+  ],
+  "meter": {
+   "value": 50,
+   "label": "Rally tested",
+   "summary": "Shares barely fell on Monday and Asia rebounded, but the Fed minutes, a 5% yield and a lock-up are ahead.",
+   "deflating": [
+    "The 10-year yield rose to 5.04%, which keeps financing costs for AI spending high",
+    "A January Fed hike is about 85% priced, and the minutes come on Wednesday",
+    "The chip export bill becomes law, and China threatens retaliation",
+    "Up to about 303 million Anthropic shares unlock on 5 January"
+   ],
+   "inflating": [
+    "The S&P 500 fell only 0.16% despite the Cuba strike and chip curbs",
+    "The Kospi rose 1.87% and the Nikkei 1.22% on Tuesday after Monday's weakness",
+    "The US-China truce runs to 10 July 2027 and Nvidia is already out of China's data-centre market"
+   ]
+  },
+  "calendar": [
+   {
+    "day": "Tue 29",
+    "date": "2026-12-29",
+    "items": [
+     {
+      "what": "US S&P/Case-Shiller and FHFA house price indices for October",
+      "why": "Show whether high rates are cooling home prices",
+      "time": "14:00 Dublin"
+     },
+     {
+      "what": "US Treasury 7-year note auction ($44 billion)",
+      "why": "Weak demand would push yields higher, and the 10-year is already at 5.04%",
+      "time": "18:00 Dublin",
+      "link": "https://www.treasurydirect.gov/auctions/upcoming/"
+     }
+    ]
+   },
+   {
+    "day": "Wed 30",
+    "date": "2026-12-30",
+    "items": [
+     {
+      "what": "Chicago PMI for December",
+      "why": "A read on factory and business activity in the US Midwest, with a consensus near 56 against 57.4 before",
+      "time": "14:45 Dublin"
+     },
+     {
+      "what": "Fed minutes of the 8-9 December meeting",
+      "why": "Show how divided officials were and whether more hikes after January are likely",
+      "time": "19:00 Dublin",
+      "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+     }
+    ]
+   },
+   {
+    "day": "Thu 31",
+    "date": "2026-12-31",
+    "items": [
+     {
+      "what": "US weekly jobless claims",
+      "why": "A reading near 185,000 to 190,000 would show a labour market that supports more Fed hikes; claims for five states were estimated last week, so the figure may be less reliable",
+      "time": "13:30 Dublin",
+      "link": "https://www.dol.gov/ui/data.pdf"
+     },
+     {
+      "what": "Spanish stock exchange closes early for New Year's Eve",
+      "why": "The IBEX 35 ends its 2026 trading at 14:00 Spanish time",
+      "time": "13:00 Dublin",
+      "link": "https://www.bolsasymercados.es/"
+     }
+    ]
+   },
+   {
+    "day": "Fri 1",
+    "date": "2027-01-01",
+    "items": [
+     {
+      "what": "New Year's Day: stock markets closed; chip export law reported to take effect",
+      "why": "Starts the new limits on AI chip sales to China, and watch for Beijing's response",
+      "link": "https://www.nyse.com/markets/hours-calendars"
+     }
+    ]
+   }
+  ],
+  "call": {
+   "id": "2026-12-29-spx-tue",
+   "question": "Will the S&P 500 close above Monday's 7,418.97 on Tuesday 29 Dec?",
+   "options": [
+    "Above 7,418.97 on Tuesday",
+    "At or below 7,418.97 on Tuesday"
+   ],
+   "resolvesLabel": "Wednesday's brief"
+  },
+  "resolutions": [
+   {
+    "id": "2026-12-25-spx-mon",
+    "question": "Will the S&P 500 close above Thursday's 7,430.93 on Monday 28 Dec?",
+    "answer": "At or below 7,430.93 on Monday",
+    "note": "The S&P 500 closed at 7,418.97 on Monday, down 0.16%, below Thursday's 7,430.93."
+   },
+   {
+    "id": "2026-12-28-brent-mon",
+    "question": "Will Brent settle above Thursday's $90.80 on Monday 28 Dec?",
+    "answer": "At or below $90.80 on Monday",
+    "note": "Brent settled at $90.15 on Monday, down 0.72%, as hopes of US-Iran talks offset tanker attacks."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "Gold fell 1.2% on Monday after the US strike on Cuba, instead of rising. Which explanation fits the day's data best?",
+    "o": [
+     "A stronger dollar and a 10-year yield of 5.04% made non-yielding gold less attractive, and the dollar was the haven investors chose",
+     "Oil prices jumped on the strike, which made gold less valuable compared with crude",
+     "Investors sold gold to buy shares, because the S&P 500 rose strongly on Monday",
+     "The Fed cut rates on Monday, which lowered demand for gold as an inflation hedge"
+    ],
+    "a": 0,
+    "why": "The dollar index rose 0.32% and yields stayed near 5%, which raises the cost of holding gold that pays no interest. Oil actually fell and the S&P 500 dipped 0.16%, and the Fed is expected to hike, not cut."
+   },
+   {
+    "q": "Brent fell 0.72% to $90.15 even though tankers were attacked near Hormuz. Which factor mattered more for that small move?",
+    "o": [
+     "Hopes of US-Iran talks and an IEA-estimated surplus of about 2.5 million barrels a day outweighed the attack headlines",
+     "The attacks were all independently confirmed, so the risk premium was already fully priced on Friday",
+     "The chip export law cut demand for oil from Chinese factories on Monday",
+     "OPEC announced a production increase that removed the risk premium"
+    ],
+    "a": 0,
+    "why": "Attacks add a premium, but a physical surplus and talk of diplomacy offset it. Iran's mine claims were not confirmed, and no OPEC increase or direct oil-demand effect from the chip law was reported."
+   },
+   {
+    "q": "A January Fed hike is about 85% priced. Why can Wednesday's minutes still move yields and the dollar?",
+    "o": [
+     "The minutes decide whether the January hike happens, so the 85% is just a forecast until they appear",
+     "They show how many officials back more hikes after January, which changes expectations for March and beyond",
+     "They reveal Thursday's jobless claims number, which has not been released",
+     "They only affect the Treasury's 7-year auction, which takes place on Wednesday"
+    ],
+    "a": 1,
+    "why": "January is nearly priced in, so the surprise lies in the path beyond it: about 63% odds of 50bp by March are already in the market. The minutes record a past meeting and do not decide the next one; the 7-year auction is on Tuesday."
+   }
+  ],
+  "coffee": "The chip export law and a US strike on Cuba barely dented Wall Street on Monday, so the market is now waiting on Wednesday's Fed minutes to show whether a 5% 10-year yield is the bigger threat to AI valuations.",
+  "sources": [
+   {
+    "l": "CBS News: Stock market sinks after US airstrikes against Cuba",
+    "u": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/"
+   },
+   {
+    "l": "CNBC: Trump says he will let export control bill become law without his signature",
+    "u": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+   },
+   {
+    "l": "Piq Markets: Brent edges up to $90.56",
+    "u": "https://piqmarkets.com/story/brent-edges-up-to-90-56-as-hormuz-tanker-attacks-keep-supply-risk-in-view"
+   },
+   {
+    "l": "Admiral Markets: FOMC Minutes 30 December 2026",
+    "u": "https://admiralmarkets.com/analytics/traders-blog/fomc-minutes-30-december-2026-january-hike"
+   },
+   {
+    "l": "Infobae (EFE): El IBEX 35 cierra casi plano",
+    "u": "https://www.infobae.com/espana/agencias/2026/12/28/el-ibex-35-cierra-casi-plano-y-mantiene-los-19500-puntos-pese-a-contexto-de-incertidumbre/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "dateLabel": "Monday 28 December 2026",
   "readMins": 6,
