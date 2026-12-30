@@ -59,7 +59,7 @@ def globe(e, path, w=520, h=440, frames=48, ms=130):
             d.polygon(out, fill="#8A4A42" if cid in hot else "#3E414B", outline="#0E0F12")
         seen = []
         for i, n in enumerate(e["news"], 1):
-            slot = sum(abs(n["lat"] - a) < 3 and abs(n["lon"] - b) < 3 for a, b in seen); seen.append((n["lat"], n["lon"]))
+            slot = sum(abs(n["lat"] - a) < 4 and abs(n["lon"] - b) < 4 for a, b in seen); seen.append((n["lat"], n["lon"]))
             x, y, z = proj(math.radians(n["lon"]), math.radians(n["lat"]), rot)
             if z < .12:
                 continue

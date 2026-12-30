@@ -21,7 +21,10 @@ def check(e, name):
         return bad
     need(e["date"] == name, "date does not match the file name")
     need(date.fromisoformat(e["date"]).weekday() < 5, "date is a weekend")
-    need(5 <= len(e["news"]) <= 7, "need 5 to 7 stories")
+    ws = [n for n in e["news"] if n.get("id") == "wall-street"]   # the fixed Wall Street dot, always last
+    need(5 <= len(e["news"]) - len(ws) <= 7, "need 5 to 7 stories besides wall-street")
+    if e["date"] >= "2026-12-31":
+        need(len(ws) == 1 and e["news"][-1] is ws[0] and ws[0].get("pin") == "Wall Street", "the last story must be the fixed one: id wall-street, pin Wall Street")
     ids = [n.get("id") for n in e["news"]]
     need(len(set(ids)) == len(ids), "story ids repeat")
     for n in e["news"]:

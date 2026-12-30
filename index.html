@@ -65,6 +65,7 @@ select{font-size:14px;padding:7px 10px;border:1px solid var(--line);background:v
 .pin:focus-visible .ring{stroke:var(--ink);stroke-width:2.5}
 .pin.read:not(.on) .dot{fill:var(--muted)} .pin.read:not(.on) .ring{fill:var(--muted);stroke:var(--muted);fill-opacity:.12}
 .pin.read:not(.on) text{fill:var(--muted)}
+.pin.near text{display:none}
 .btn{border:1px solid var(--line);background:var(--raised);border-radius:999px;padding:9px 16px;font-size:14px;font-weight:600}
 .btn:hover{border-color:var(--muted)}
 
@@ -221,7 +222,7 @@ function makeGlobe(node,news,onPick){
   s.append(defs,halo,sea,gr,la,hi);
   // stories in the same city share a dot position, so the later ones hang below on a short line
   const pins=news.map((n,i)=>{
-    const slot=news.slice(0,i).filter(m=>d3.geoDistance([m.lon,m.lat],[n.lon,n.lat])<.05).length, dy=slot*30;
+    const slot=news.slice(0,i).filter(m=>d3.geoDistance([m.lon,m.lat],[n.lon,n.lat])<.07).length, dy=slot*30;
     const g=svg("g",{class:"pin",role:"button",tabindex:0,"aria-label":n.title},
       ...(slot?[svg("line",{class:"leader",y1:7,y2:dy-7})]:[]),
       svg("circle",{r:21,cy:dy,fill:"transparent"}),svg("circle",{class:"ring",r:10.5,cy:dy}),svg("circle",{class:"dot",r:5,cy:dy}),svg("text",{x:17,y:dy+5}));
@@ -264,8 +265,8 @@ function makeGlobe(node,news,onPick){
   s.addEventListener("pointerup",end); s.addEventListener("pointercancel",end);
   fetch(MAP).then(r=>r.json()).then(w=>{ const all=topojson.feature(w,w.objects.countries); land={all,by:new Map(all.features.map(f=>[String(f.id),f]))}; ask(); }).catch(()=>{});
   return {
-    open(i){ active=i; pins.forEach((p,k)=>p.g.classList.toggle("on",k===i)); fly([-news[i].lon,-news[i].lat],3.1); },
-    close(){ active=null; pins.forEach(p=>p.g.classList.remove("on")); const r=pr.rotate(); fly([r[0],Math.max(-28,Math.min(28,r[1]))],1); },
+    open(i){ active=i; pins.forEach((p,k)=>{ p.g.classList.toggle("on",k===i); const gap=d3.geoDistance([p.n.lon,p.n.lat],[news[i].lon,news[i].lat]); p.g.classList.toggle("near",gap>.001&&gap<.07); }); fly([-news[i].lon,-news[i].lat],3.1); },
+    close(){ active=null; pins.forEach(p=>p.g.classList.remove("on","near")); const r=pr.rotate(); fly([r[0],Math.max(-28,Math.min(28,r[1]))],1); },
     read(ids){ pins.forEach(p=>p.g.classList.toggle("read",ids.includes(p.n.id))); },
     destroy(){ dead=true; ro.disconnect(); }
   };
