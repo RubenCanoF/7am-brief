@@ -37,7 +37,7 @@ def check(e, name):
         need(all(s.get("l") and url(s.get("u")) for s in n.get("sources", [])), f"{t}: bad source link")
         v = n.get("video")
         if v:
-            need(re.fullmatch(r"[\w-]{11}", v.get("id", "")) and v.get("title") and v.get("channel") and v.get("len"), f"{t}: bad video")
+            need(re.fullmatch(r"[\w-]{11}", v.get("id", "")) and v.get("title") and v.get("channel") and re.fullmatch(r"\d+:\d\d|", v.get("len", "")), f"{t}: bad video")
     items = [m for g in e["markets"] for m in g["items"]]
     need(items, "no market items")
     for m in items:

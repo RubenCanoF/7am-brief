@@ -100,7 +100,7 @@ def render(e, image=True):
         h.append(f'<a href="{base}"><img src="{RAW}{e["date"]}.gif" width="560" alt="Globe with a number on the place of each story below" style="display:block;width:100%;height:auto;border:0;border-radius:18px"></a>')
     h.append('<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin-top:10px;color:inherit;font-size:16px">')
     for i, n in enumerate(e["news"], 1):
-        v = f' <span style="color:{OX};white-space:nowrap">&#9654; {x(n["video"]["len"])}</span>' if n.get("video") else ""
+        v = f' <span style="color:{OX};white-space:nowrap">&#9654; {x(n["video"].get("len") or "video")}</span>' if n.get("video") else ""
         h.append(f'<tr><td width="42" valign="top" style="padding:14px 0"><div style="width:28px;height:28px;border-radius:14px;background:#E88A7D;color:#1B1110;font-size:15px;font-weight:700;line-height:28px;text-align:center">{i}</div></td>'
                  f'<td valign="top" style="padding:14px 0">' + link(n["id"], f'<b style="font-size:17px;line-height:1.3">{x(n["title"])}</b><br><span style="font-size:15px">{x(n["short"])}</span>{v}', "display:block") + '</td></tr>')
     h.append('</table>')
