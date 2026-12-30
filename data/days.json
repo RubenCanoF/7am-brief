@@ -1,5 +1,1262 @@
 [
  {
+  "date": "2026-12-30",
+  "dateLabel": "Wednesday 30 December 2026",
+  "readMins": 6,
+  "asOf": "US, Europe & Hang Seng: Tuesday 29 Dec close · Nikkei and Kospi: Wednesday 30 Dec close · Bitcoin: Monday 28 Dec close",
+  "sixty": [
+   "Wall Street fell for a second day on Tuesday, with the S&P 500 down 0.34% to 7,393.40 as Micron dropped about 4.5% and big tech weakened.",
+   "A weak 7-year Treasury auction pushed the 10-year yield to 5.06%, gold fell 1.08% and Brent slipped 0.87% to $89.37 despite more tanker attacks.",
+   "The Fed minutes at 19:00 Dublin today are the main event, and the IBEX 35 extended its winning run to eight days."
+  ],
+  "markets": [
+   {
+    "group": "United States",
+    "items": [
+     {
+      "name": "S&P 500",
+      "sym": "%5EGSPC",
+      "value": "7,393.40",
+      "hist": [
+       7404.2002,
+       7401.2598,
+       7405.98,
+       7297.0698,
+       7222.54,
+       7257.0801,
+       7258.0698,
+       7046.5698,
+       7066.1699,
+       6984.5801,
+       6893.46,
+       6974.0801,
+       7196.6001,
+       7301.3301,
+       7349.1602,
+       7318.0698,
+       7378.4399,
+       7430.9302,
+       7418.9702,
+       7393.3999
+      ],
+      "chg": -0.34,
+      "note": "Tuesday close: -0.34% as chip and big tech shares fell and Treasury yields rose"
+     },
+     {
+      "name": "Nasdaq Composite",
+      "sym": "%5EIXIC",
+      "value": "24,936.33",
+      "hist": [
+       24800.0508,
+       24689.0098,
+       24773.0195,
+       24186.7793,
+       23826.0391,
+       24026.1094,
+       24063.3809,
+       23334.3398,
+       23587.9609,
+       23308.75,
+       23106.4297,
+       23448.5,
+       24420.1797,
+       24888.1797,
+       25017.2793,
+       24745.9805,
+       25028.9609,
+       25187.1504,
+       25090.6309,
+       24936.3301
+      ],
+      "chg": -0.61,
+      "note": "Tuesday close: -0.61%, with Micron, Alphabet and Nvidia all lower"
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "%5EDJI",
+      "value": "50,455.94",
+      "hist": [
+       50935.3281,
+       51257.3203,
+       51156.8711,
+       50760.7891,
+       50420.6094,
+       50738.8008,
+       50735.1719,
+       49148.5898,
+       48993.8789,
+       48499.5508,
+       47713.5117,
+       47916.4219,
+       48973.7891,
+       49574.6289,
+       49799.8281,
+       49781.2305,
+       50106.4609,
+       50539.1484,
+       50481.9219,
+       50455.9414
+      ],
+      "chg": -0.05,
+      "note": "Tuesday close: almost flat, as fewer tech names weigh on it than on the Nasdaq"
+     }
+    ]
+   },
+   {
+    "group": "Europe",
+    "items": [
+     {
+      "name": "Stoxx Europe 600",
+      "sym": "%5ESTOXX",
+      "value": "662.01",
+      "hist": [
+       643.92,
+       648.76,
+       656.02,
+       656.67,
+       656.6,
+       654.99,
+       653.23,
+       656.02,
+       647.81,
+       643.67,
+       642.16,
+       634.71,
+       629.03,
+       636.55,
+       643.73,
+       647.1,
+       650.54,
+       657.07,
+       661.52,
+       662.01
+      ],
+      "chg": 0.07,
+      "note": "Tuesday close: almost flat in thin holiday trading"
+     },
+     {
+      "name": "IBEX 35",
+      "sym": "%5EIBEX",
+      "value": "19,551.80",
+      "hist": [
+       19469.3008,
+       19647.0996,
+       19590.0,
+       19466.3008,
+       19498.4004,
+       19399.8008,
+       19467.1992,
+       19242.6992,
+       19042.4004,
+       19018.4004,
+       18878.3008,
+       18643.8008,
+       18838.1992,
+       19003.5,
+       19138.5,
+       19300.0996,
+       19464.3008,
+       19532.3008,
+       19537.5996,
+       19551.8008
+      ],
+      "chg": 0.07,
+      "note": "Tuesday close: +0.07%, an eighth straight daily gain, but only a tiny one"
+     },
+     {
+      "name": "DAX",
+      "sym": "%5EGDAXI",
+      "value": "26,493.64",
+      "hist": [
+       25373.6797,
+       25558.8008,
+       25801.2402,
+       25812.6797,
+       25917.0508,
+       25799.3594,
+       25758.9902,
+       25975.2598,
+       25605.0508,
+       25315.5996,
+       25358.3203,
+       25141.7695,
+       24823.3691,
+       25175.5098,
+       25464.8809,
+       25786.9707,
+       25939.9297,
+       26305.6191,
+       26454.5801,
+       26493.6406
+      ],
+      "chg": 0.15,
+      "note": "Tuesday close: +0.15%, a small rise in quiet year-end trading"
+     },
+     {
+      "name": "Euro Stoxx 50",
+      "sym": "%5ESTOXX50E",
+      "value": "6,296.88",
+      "hist": [
+       6092.0898,
+       6137.3599,
+       6210.5898,
+       6221.0098,
+       6201.54,
+       6188.3901,
+       6173.8701,
+       6210.2998,
+       6120.96,
+       6075.4302,
+       6075.1499,
+       6008.2998,
+       5948.7202,
+       6051.2798,
+       6120.5898,
+       6160.2598,
+       6173.0298,
+       6241.5,
+       6290.6401,
+       6296.8799
+      ],
+      "chg": 0.1,
+      "note": "Tuesday close: +0.1%, close to flat"
+     }
+    ]
+   },
+   {
+    "group": "Asia",
+    "items": [
+     {
+      "name": "Nikkei 225",
+      "sym": "%5EN225",
+      "value": "61,006.77",
+      "hist": [
+       61609.8984,
+       59944.7305,
+       59623.3594,
+       60012.3281,
+       59354.9883,
+       59814.0391,
+       57564.6094,
+       58683.5586,
+       58198.2109,
+       58033.1094,
+       59765.9609,
+       60482.3516,
+       61438.7617,
+       61013.6016,
+       60196.6289,
+       60615.3906,
+       60245.0391,
+       59947.2695,
+       60755.8086,
+       61006.7695
+      ],
+      "chg": 0.41,
+      "note": "Wednesday close: +0.41%, steadier than Seoul as chip worries hit Korea harder"
+     },
+     {
+      "name": "Kospi",
+      "sym": "%5EKS11",
+      "value": "5,178.32",
+      "hist": [
+       5348.8599,
+       5518.27,
+       5241.5498,
+       5223.9399,
+       5328.4102,
+       5260.8799,
+       5351.0898,
+       5064.3198,
+       5131.2402,
+       5010.04,
+       5039.6899,
+       5153.6602,
+       5150.48,
+       5290.3398,
+       5173.4102,
+       5223.4399,
+       5246.4302,
+       5139.0898,
+       5238.4399,
+       5178.3198
+      ],
+      "chg": -1.15,
+      "note": "Wednesday close: -1.15%, as Korean chip shares fell after Wall Street's chip sell-off"
+     },
+     {
+      "name": "Hang Seng",
+      "sym": "%5EHSI",
+      "value": "22,496.09",
+      "hist": [
+       22800.8906,
+       22663.3496,
+       22536.6191,
+       22272.5195,
+       22351.8594,
+       22552.7793,
+       22443.2891,
+       22424.4297,
+       22227.4102,
+       22332.3691,
+       22126.3594,
+       21956.8105,
+       21872.6699,
+       22006.6406,
+       22214.8008,
+       22230.6797,
+       22593.4902,
+       22697.4102,
+       22383.5508,
+       22496.0898
+      ],
+      "chg": 0.5,
+      "note": "Tuesday close: +0.5%, a modest rebound after Monday's 1.38% fall"
+     }
+    ]
+   },
+   {
+    "group": "Rates & currencies",
+    "items": [
+     {
+      "name": "US 10-year yield",
+      "sym": "%5ETNX",
+      "value": "5.06%",
+      "hist": [
+       5.054,
+       5.076,
+       5.076,
+       5.022,
+       5.004,
+       5.004,
+       4.937,
+       4.929,
+       4.883,
+       4.859,
+       4.839,
+       4.895,
+       4.971,
+       4.979,
+       5.01,
+       5.011,
+       5.028,
+       5.028,
+       5.036,
+       5.064
+      ],
+      "chgText": "+3bp",
+      "dir": 1,
+      "note": "Tuesday close: up 3bp to 5.06% after a weak 7-year Treasury auction"
+     },
+     {
+      "name": "EUR/USD",
+      "sym": "EURUSD%3DX",
+      "value": "1.0676",
+      "hist": [
+       1.0883,
+       1.0858,
+       1.0844,
+       1.0813,
+       1.0822,
+       1.0871,
+       1.0866,
+       1.0892,
+       1.0762,
+       1.0785,
+       1.0743,
+       1.076,
+       1.0672,
+       1.0731,
+       1.0681,
+       1.0707,
+       1.0703,
+       1.0675,
+       1.0698,
+       1.0676
+      ],
+      "chg": -0.21,
+      "note": "Tuesday close: the euro lost 0.21% as the dollar strengthened"
+     },
+     {
+      "name": "Dollar index",
+      "sym": "DX-Y.NYB",
+      "value": "106.81",
+      "hist": [
+       104.72,
+       104.84,
+       105.04,
+       104.9,
+       104.64,
+       104.74,
+       104.65,
+       105.67,
+       105.51,
+       105.92,
+       105.72,
+       106.62,
+       106.05,
+       106.29,
+       106.16,
+       106.11,
+       106.37,
+       106.06,
+       106.4,
+       106.81
+      ],
+      "chg": 0.39,
+      "note": "Tuesday close: +0.39%, helped by higher US yields and rate-hike bets"
+     }
+    ]
+   },
+   {
+    "group": "Commodities & crypto",
+    "items": [
+     {
+      "name": "Brent crude",
+      "sym": "BZ%3DF",
+      "value": "$89.37",
+      "hist": [
+       94.79,
+       95.33,
+       92.94,
+       91.63,
+       89.89,
+       90.75,
+       89.7,
+       90.18,
+       84.77,
+       84.78,
+       83.17,
+       86.18,
+       89.66,
+       90.02,
+       90.61,
+       93.9,
+       90.65,
+       90.8,
+       90.15,
+       89.37
+      ],
+      "chg": -0.87,
+      "note": "Tuesday settle: -0.87%, as ample supply outweighed more tanker attacks"
+     },
+     {
+      "name": "WTI crude",
+      "sym": "CL%3DF",
+      "value": "$78.93",
+      "hist": [
+       86.41,
+       86.99,
+       84.36,
+       83.15,
+       81.59,
+       82.29,
+       82.01,
+       81.91,
+       77.2,
+       77.52,
+       76.08,
+       78.34,
+       81.51,
+       81.25,
+       81.94,
+       84.34,
+       81.29,
+       80.93,
+       79.89,
+       78.93
+      ],
+      "chg": -1.2,
+      "note": "Tuesday settle: -1.2%, falling a little more than Brent"
+     },
+     {
+      "name": "Gold",
+      "sym": "GC%3DF",
+      "value": "$3,564.20",
+      "hist": [
+       3627.7,
+       3679.5,
+       3770.8999,
+       3783.3,
+       3784.8,
+       3797.1001,
+       3801.8,
+       3745.8,
+       3743.7,
+       3689.6001,
+       3738.1001,
+       3638.8,
+       3734.6001,
+       3677.8999,
+       3635.8999,
+       3607.3,
+       3618.6001,
+       3646.7,
+       3603.1001,
+       3564.2
+      ],
+      "chg": -1.08,
+      "note": "Tuesday close: -1.08%, pressured again by the stronger dollar and higher yields"
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "value": "$48,965",
+      "hist": [
+       50420.1289,
+       46876.6289,
+       46930.4453,
+       47602.0625,
+       47585.7734,
+       45696.6406,
+       44234.3945,
+       43988.5391,
+       44772.5352,
+       45702.8281,
+       47046.8398,
+       46406.3281,
+       44984.3203,
+       47983.5195,
+       46998.7852,
+       49187.4961,
+       49856.1289,
+       49297.6445,
+       49236.9883,
+       48965.0312
+      ],
+      "chg": -0.55,
+      "note": "Monday close (the data stops there): -0.55% in a quiet, range-bound market"
+     }
+    ]
+   }
+  ],
+  "stories": [
+   {
+    "id": "tech-dec30",
+    "kicker": "Markets / Chips",
+    "title": "Micron leads a tech sell-off as the S&P 500 slips",
+    "chain": [
+     "Micron fell about 4.5% on worries about a Chinese memory rival, CXMT, and a Pentagon decision to take it off a military-company list",
+     "Alphabet fell about 1.6% after Google said an intruder copied code for two Gemini models, and Nvidia lost about 1.2%",
+     "The Nasdaq closed down 0.61% and the S&P 500 down 0.34% at 7,393.40",
+     "Seoul followed on Wednesday, with the Kospi down 1.15% as Korean chip shares slid"
+    ],
+    "depth": {
+     "simple": "Tech shares fell again on Tuesday, and chip makers led the way. Micron, which makes memory chips, dropped about 4.5%. Investors worry that a Chinese rival, CXMT, will take some of its business, and the US Defense Department decided to remove CXMT from a list of Chinese military-linked firms. Alphabet, Google's parent, also fell after the company said someone had copied code for two of its AI models. The S&P 500 lost 0.34% and the Nasdaq 0.61%. That is not a crash, but it is the second down day in a row for big tech.",
+     "standard": "The S&P 500 closed at 7,393.40 (-0.34%), the Nasdaq Composite at 24,936.33 (-0.61%) and the Dow at 50,455.94 (-0.05%). Micron fell about 4.5% and reportedly lost around $38 billion in market value in a day. Alphabet fell about 1.6% on the Gemini code intrusion and Nvidia about 1.2%; Nvidia is down about 25% this year from its October high. Rising yields (the 10-year at 5.06%) and worries over the chip export law added pressure. Reports say the S&P 500 is still up about 8% for 2026, and about 0.5% lower this holiday-shortened week. Sources do not agree on a single cause, and some blame thin year-end trading.",
+     "pro": "This looks like a mix of idiosyncratic and macro drivers hitting an already crowded sector. Micron's drop is a competition and pricing story: if CXMT is not treated as a military-linked firm, it faces fewer barriers, which weakens the pricing power memory makers have enjoyed in the AI cycle. The Alphabet item is a security-risk headline rather than a fundamentals shock. Underneath, a 5%+ 10-year raises the discount rate on long-duration growth stocks, so every AI-capex wobble is amplified. Professionals are watching memory pricing, semiconductor equipment names for signs of broader demand cuts, and whether year-end rebalancing, not fundamentals, explains some of the move."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Motley Fool: Stock Market Today, Dec. 29: Nasdaq slides as Micron leads tech sell-off",
+      "u": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+     },
+     {
+      "l": "Pittsburgh Post-Gazette (AP): Stocks close lower on Wall Street as another pullback in big tech shares weighs on market",
+      "u": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+     },
+     {
+      "l": "Yahoo Finance: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower",
+      "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+     }
+    ]
+   },
+   {
+    "id": "auction-dec30",
+    "kicker": "Rates / Markets",
+    "title": "Weak 7-year Treasury auction pushes the 10-year yield to 5.06%",
+    "chain": [
+     "The US Treasury sold $44 billion of 7-year notes at a high yield of 4.985%, up from 4.708% at the last sale in November",
+     "Demand was weak, with a bid-to-cover ratio of about 2.30 against 2.43 last time",
+     "The 10-year yield rose 3bp to 5.06% and the dollar index gained 0.39% to 106.81",
+     "Gold fell 1.08% to $3,564.20, because it pays no interest and costs more to hold when yields rise"
+    ],
+    "depth": {
+     "simple": "Governments borrow by selling bonds at auction, and on Tuesday the US sold $44 billion of 7-year bonds. Fewer buyers than usual showed up, so the Treasury had to offer a higher interest rate, 4.985%, to sell them all. That pushed the yield on the 10-year bond up to 5.06%, close to a 20-year high. Higher yields make borrowing dearer for companies and homebuyers. They also make gold less attractive, since gold pays nothing, and gold fell about 1%. Today's Fed minutes may show how many officials expect even higher rates.",
+     "standard": "The 7-year sale cleared at 4.985% with a bid-to-cover ratio of about 2.30 (the sources give 2.296 to 2.30) against 2.43 in November and an average near 2.47 over the previous six auctions. Reports say indirect bidders took about 50.5%, the lowest in years, while dealers took about 15.5% and had to absorb more. The 10-year closed at 5.06% (+3bp), the dollar index at 106.81 (+0.39%) and EUR/USD at 1.0676 (-0.21%). Gold fell 1.08% to $3,564.20 and is down more than 16% this year. Markets put the odds of a January Fed hike at about 83% (CME FedWatch), and the Fed minutes are due at 19:00 Dublin today.",
+     "pro": "A weak tail at the last coupon auction of the year says more about thin holiday liquidity and dealer balance-sheet limits than about a buyers' strike, and one report notes most of the rise in yields came before the sale. Still, it feeds the term-premium story: heavy issuance, a Fed in hiking mode and falling foreign indirect demand all point the same way. The curve and the dollar are doing the work that gold used to: with real yields higher, non-yielding assets lose. Professionals will watch 30-year auctions in January, the weight of dealer takedowns, and whether the minutes show a committee debating hikes beyond January, which would push the whole curve higher."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "Seeking Alpha: US 7-year notes draw weakest demand in years at the final 2026 coupon auction",
+      "u": "https://seekingalpha.com/news/4687340-u-s-7-year-notes-draw-weakest-demand-in-years-at-final-2026-coupon-auction?feed_item_type=news"
+     },
+     {
+      "l": "Global Eye 24: Weak 7-year Treasury auction closes 2026",
+      "u": "https://globaleye24.com/news/weak-7-year-treasury-auction-closes-2026-7414"
+     },
+     {
+      "l": "Kitco: Firm dollar and Fed rate-hike bets pressure gold",
+      "u": "https://www.kitco.com/news/off-the-wire/2026-12-28/firm-dollar-and-fed-rate-hike-bets-pressure-gold"
+     }
+    ]
+   },
+   {
+    "id": "oil-dec30",
+    "kicker": "Energy / Geopolitics",
+    "title": "Brent slips to $89.37 even as Iran rejects talks",
+    "chain": [
+     "Tankers were struck near the Strait of Hormuz, and a sailor was reported killed",
+     "Iran said it will not talk to Washington unless sanctions end, and the US said it destroyed an Iranian sea drone suspected of laying mines",
+     "Brent still settled down 0.87% at $89.37 and WTI down 1.2% at $78.93",
+     "Traders are weighing the attack risk against a supply surplus, so headlines move prices only modestly"
+    ],
+    "depth": {
+     "simple": "Oil is mostly a tug of war. On one side, attacks on tankers near the Strait of Hormuz, a key shipping route, raise the risk that supply is cut. On the other, forecasts say the world will have more oil than it needs next year, which pushes prices down. On Tuesday the second force won again: Brent, the global benchmark, fell 0.87% to $89.37 a barrel. Iran said it will not negotiate unless sanctions end, so a quick deal looks unlikely. That keeps a floor under prices, but not enough to lift them.",
+     "standard": "Brent settled at $89.37 (-0.87%) and WTI at $78.93 (-1.2%). UKMTO reported two tankers struck near Oman on Monday, and the US military said it destroyed an Iranian sea drone suspected of trying to lay mines in the Strait. Reports say a sailor was killed and that Iran will not talk to Washington unless sanctions end. Brent is up nearly 50% this year according to one report, linked to the Iran war and Ukrainian attacks on Russian energy sites. Volume is thin around New Year, and one report says the February Brent contract expires today, which can exaggerate moves.",
+     "pro": "The market is pricing a risk premium against a forecast surplus, and verified physical losses remain small, which is why attack headlines move the price by cents rather than dollars. The diplomatic angle matters more: a stalled US-Iran channel keeps the premium from collapsing, while a deal would remove it quickly. Contract expiry and holiday liquidity add noise to the front of the curve, so the prompt spread and the Brent-WTI gap are cleaner signals than the flat price. Professionals watch war-risk insurance, verified tanker transits, Iraqi loadings and whether sanctions relief is put on the table."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "Energy prices, euro area inflation"
+     }
+    ],
+    "sources": [
+     {
+      "l": "Bangkok Post: Oil prices rise as Hormuz tanker attacks revive supply concern",
+      "u": "https://www.bangkokpost.com/business/general/3379640/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern"
+     },
+     {
+      "l": "Invezz: Why oil prices are rising despite forecasts of cheaper crude in 2027",
+      "u": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
+     },
+     {
+      "l": "BBN Times: Brent slips back to $90 as Hormuz attack kills sailor and Iran sets terms",
+      "u": "https://www.bbntimes.com/financial/oil-price-today-brent-hormuz-attack-iran-terms"
+     }
+    ]
+   },
+   {
+    "id": "cuba-china-dec30",
+    "kicker": "Geopolitics",
+    "title": "Cuba cuts ties with the US as China warns of chip-law retaliation",
+    "chain": [
+     "After the US strike on Havana, Cuba cut diplomatic ties and ordered American diplomats out",
+     "The UN Security Council met in an emergency session called for by Cuba, Russia and China",
+     "The new US chip export law bars licences for top AI chips such as Nvidia's Blackwell and is reported to start in early January",
+     "Beijing warns of retaliation, but nothing has been confirmed, so markets are watching rare earths and chip shares"
+    ],
+    "depth": {
+     "simple": "The US strike on Cuba has become a diplomatic crisis. Cuba has broken off relations and told American diplomats to leave. At the United Nations, an emergency meeting took place at the request of Cuba, Russia and China. At the same time, a US law that stops sales of the most advanced AI chips to China is about to take effect, and China says it may hit back. So far nothing has been confirmed. Markets reacted only a little, but investors are watching, because China could respond with limits on materials that US tech companies need.",
+     "standard": "The White House said Monday's strike hit an offensive drone and missile programme and a naval shipyard near Havana. Southern Command warned of a stronger response if Cuba retaliates. Cuba then cut remaining diplomatic ties, and China's foreign minister condemned the strike. Separately, President Trump said he would let the Export Controls Modernization Act of 2026 become law without his signature. It bars licences for the most powerful AI chips and restricts chipmaking equipment exports to China, and sources give its start as early January 2027, one citing 2 January. Beijing has warned of retaliation, and reports say it is considering wider rare-earth limits, but none has been confirmed.",
+     "pro": "The two events are linked mainly through the China channel. Beijing and Moscow's use of the UN gives China a platform without costs, while the real lever is trade: past retaliation has taken the form of tariffs, chip import limits and rare-earth controls. That makes rare-earth miners and equipment suppliers the first place a risk repricing would show up. Markets so far treat Cuba as contained, partly because it has no energy channel, but the dollar's rise and weak safe-haven demand show positioning matters more than the headline. Watch the implementing rules of the chip law, any Chinese Commerce Ministry announcement and shipping risk in the Caribbean."
+    },
+    "tags": [],
+    "sources": [
+     {
+      "l": "NBC News: Trump 'did his duty' with Cuba strike, US ambassador tells UN",
+      "u": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
+     },
+     {
+      "l": "Lat Times: Wall Street shrugs off Cuba strikes and looming China chip restrictions",
+      "u": "https://www.latintimes.com/stocks-cuba-strikes-china-chip-export-limits-603571"
+     },
+     {
+      "l": "Lawfare: Will China retaliate against US chip sanctions?",
+      "u": "https://www.lawfaremedia.org/article/will-china-retaliate-against-us-chip-sanctions"
+     }
+    ]
+   },
+   {
+    "id": "ibex-dec30",
+    "kicker": "Spain / Europe",
+    "title": "IBEX 35 notches an eighth straight gain, but only just",
+    "chain": [
+     "Spain's index rose 0.07% to 19,551.80 while Wall Street fell",
+     "That is the longest winning run in a year, and the index is up about 13% in 2026",
+     "Gains are small now, since the rise has run ahead of fresh news in thin holiday trading",
+     "The index is still about 3% below its August record close, and Spanish markets close early on Thursday"
+    ],
+    "depth": {
+     "simple": "Spain's main stock index, the IBEX 35, rose for the eighth day in a row on Tuesday. The rise was tiny, 0.07%, so the streak is more about calm trading than strong optimism. It closed at 19,551.80, which is about 13% higher than at the start of the year but still about 3% below the record it set in August. Europe is not copying Wall Street's tech sell-off because Spain's index is full of banks and energy firms, not AI companies.",
+     "standard": "The IBEX 35 closed at 19,551.80 (+0.07%), its best winning streak in a year, and is up about 13% for 2026 and about 2.2% this week. The record close is 20,213.6 from 11 August 2026. The Stoxx Europe 600 rose 0.07% to 662.01, the DAX 0.15% to 26,493.64 and the Euro Stoxx 50 0.1% to 6,296.88. EUR/USD fell 0.21% to 1.0676 as the dollar firmed. The ECB deposit rate is 2.75% after its recent hike. The Spanish exchange closes at 14:00 Spanish time on Thursday for New Year's Eve.",
+     "pro": "A streak of near-zero gains suggests the index is drifting on low volumes and defensive sector weights, not on a new catalyst. Banks benefit from the higher-rate backdrop, while the lack of big AI names has kept Spain insulated from the US tech sell-off. Risks to the streak are year-end rebalancing, a higher euro-area energy bill if Hormuz tension rises and any ECB signal about March. A weaker euro against a strong dollar also helps exporters but lifts imported energy costs, since oil is priced in dollars."
+    },
+    "tags": [
+     {
+      "k": "eu",
+      "t": "IBEX 35, ECB, euro"
+     }
+    ],
+    "sources": [
+     {
+      "l": "El Periódico de Ceuta: IBEX 35 hoy, 29 de diciembre: sube un 0,07 %",
+      "u": "https://www.elperiodicodeceuta.es/cierre-ibex-35-29-de-diciembre-de-2026/"
+     },
+     {
+      "l": "El Folio: Bolsa hoy, 29 de diciembre: el Ibex 35 encadena ocho subidas",
+      "u": "https://elfolio.es/bolsa-hoy-29-de-diciembre/"
+     },
+     {
+      "l": "Herqles: Ocho subidas seguidas y poco combustible",
+      "u": "https://herqles.com/2026/12/29/analisis-mercados-29-de-diciembre-de-2026/"
+     }
+    ]
+   }
+  ],
+  "number": {
+   "value": "2.30",
+   "label": "Bid-to-cover ratio at Tuesday's 7-year Treasury auction, reported as the weakest in years",
+   "context": "It was 2.43 at the November sale. The Treasury had to pay 4.985% to sell $44 billion, against 4.708% last time."
+  },
+  "word": {
+   "term": "Bid-to-cover ratio",
+   "def": "The value of bids received at an auction divided by the amount sold. A ratio of 2.30 means buyers offered $2.30 for every $1 on sale. A lower ratio means weaker demand.",
+   "inToday": "The 7-year auction's ratio of about 2.30, down from 2.43, showed thinner demand and pushed yields higher."
+  },
+  "threads": [
+   {
+    "id": "ai-selloff",
+    "name": "AI sell-off",
+    "status": "Building",
+    "events": [
+     {
+      "d": "24 Dec",
+      "t": "Wall Street rebounds: S&P 500 +0.82% and Nasdaq +1.14% on Wednesday; Nikkei and Kospi +0.86% each on Thursday"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Thursday: S&P 500 +0.71% to 7,430.93 and Nasdaq +0.63% on the last, shortened session of the week; Nikkei -0.54% on Friday in thin trading"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Monday: Kospi -2.0% to 5,141.55 and Nikkei -0.38% on the chip export bill; Wall Street reopens today after Thursday's close at 7,430.93"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Monday: S&P 500 -0.16% to 7,418.97 and Nasdaq -0.38%; Tuesday: Kospi +1.87% and Nikkei +1.22% rebound"
+     },
+     {
+      "d": "30 Dec",
+      "t": "Tuesday: S&P 500 -0.34% to 7,393.40 and Nasdaq -0.61% as Micron falls about 4.5%; Wednesday: Kospi -1.15% and Nikkei +0.41%",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Do chips stabilise in a thin New Year's Eve session?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-funding",
+    "name": "AI funding strain",
+    "status": "Building",
+    "events": [
+     {
+      "d": "24 Dec",
+      "t": "Nvidia rises about 4.4% a day after the S&P rating cut to AA-; the 10-year at 5.03% keeps financing costs high"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Anthropic reportedly hits a record on Thursday, up about 2.7% to around $157 intraday; the 10-year yield stays at 5.03%"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Anthropic's next lock-up release is reported for 5 January, up to about 303 million shares; the 10-year yield stays at 5.03%"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Up to about 303 million Anthropic shares (roughly 2.2% of shares outstanding) unlock on 5 January; the 10-year yield rises to 5.04%"
+     },
+     {
+      "d": "30 Dec",
+      "t": "10-year yield rises to 5.06% after a weak 7-year auction (bid-to-cover about 2.30)",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Fed minutes today and the Anthropic lock-up on 5 January",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "nvidia-ceo",
+    "name": "Nvidia under pressure",
+    "status": "Building",
+    "events": [
+     {
+      "d": "24 Dec",
+      "t": "Nvidia rebounds about 4.4% after Trump voices reservations on the chip export bill"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Nvidia is not in the price data; Trump says he will sign the chip export bill, with Nvidia already out of China's data-centre market since 15 December"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Chip bill awaits Trump's signature; China promises countermeasures if it is enacted"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Trump says he will let the chip export bill become law without his signature; reports say it bans Nvidia Blackwell sales to China"
+     },
+     {
+      "d": "30 Dec",
+      "t": "Nvidia falls about 1.2% on Tuesday and is down about 25% this year from its October high; chip law reported to start in early January",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does the law take effect in early January as reported?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "fed-hikes",
+    "name": "Fed hiking again",
+    "status": "Escalating",
+    "events": [
+     {
+      "d": "24 Dec",
+      "t": "November PCE 3.8% against 3.7% expected; core 3.4%, +0.2% on the month as forecast; January hike odds about 83%"
+     },
+     {
+      "d": "25 Dec",
+      "t": "10-year yield unchanged at 5.03% on Thursday; January hike odds stay about 83% to 85%; US markets closed today"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Fed minutes of the 8-9 December meeting are due Wednesday at 19:00 Dublin; January hike odds about 85%"
+     },
+     {
+      "d": "29 Dec",
+      "t": "10-year yield +1bp to 5.04% on Monday; January hike odds about 85% and 50bp by March about 63%; 7-year auction today"
+     },
+     {
+      "d": "30 Dec",
+      "t": "10-year yield +3bp to 5.06%; 7-year sold at 4.985%; January hike odds about 83%; minutes due today at 19:00 Dublin",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Fed minutes today, then the 27 January decision",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "hormuz",
+    "name": "Iran and the Strait of Hormuz",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "24 Dec",
+      "t": "Trump says no immediate plan to strike Iran; Brent settles at $90.65 (-3.5%) and falls to $87.46 on Thursday, while drones still hit tankers off Basra"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Brent settles up 0.17% at $90.80 on Thursday after trading near $88; WTI -0.44% at $80.93; tanker attack claims remain partly unverified"
+     },
+     {
+      "d": "28 Dec",
+      "t": "UKMTO reports strikes on two tankers on 27 December; Iran says four hit mines; Brent settled at $90.80 on Thursday and early Monday quotes were near $90"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Brent settles at $90.15 (-0.72%) and WTI at $79.89; UKMTO confirmed tanker strikes on 25 and 27 Dec, Iran's mine claims remain unconfirmed"
+     },
+     {
+      "d": "30 Dec",
+      "t": "Brent settles at $89.37 (-0.87%) and WTI at $78.93; Iran says no talks without sanctions relief; US destroys an Iranian sea drone",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does Iran's sanctions demand stall talks, and what happens when the Brent contract expires?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ai-ipo",
+    "name": "Anthropic IPO",
+    "status": "Building",
+    "events": [
+     {
+      "d": "23 Dec",
+      "t": "Anthropic falls about 7% on Tuesday, near $137-138 per one quote, after a 4.2% fall to $148.50 on day one"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Anthropic rebounds about 9-11% on Wednesday, per differing reports"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Anthropic reaches a record high on Thursday, about $157 in midday reports; early-holder lock-ups expire in the coming weeks"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Reports list the next lock-up release for 5 January 2027, up to about 303 million shares"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Reports list releases of up to 303 million shares on 5 January and about 354 million each on 19 January and 2 February"
+     },
+     {
+      "d": "Next",
+      "t": "How the shares trade into 5 January",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "ecb-hike",
+    "name": "ECB tightening",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "24 Dec",
+      "t": "IBEX 35 +0.85% to 19,464.30 and Stoxx 600 +1.00% on Wednesday; the 2.75% deposit rate is now in force"
+     },
+     {
+      "d": "25 Dec",
+      "t": "IBEX 35 +0.35% to 19,532.30 and Stoxx 600 +0.23% on Thursday's half day; the 2.75% deposit rate stays in force"
+     },
+     {
+      "d": "28 Dec",
+      "t": "IBEX 35 and Stoxx 600 still show Thursday's half-day closes (19,532.30 and 658.61); Spanish trading resumes in full today"
+     },
+     {
+      "d": "29 Dec",
+      "t": "IBEX 35 +0.03% to 19,537.60, a seventh straight gain; Stoxx 600 +0.68%; the deposit rate is 2.75%"
+     },
+     {
+      "d": "30 Dec",
+      "t": "IBEX 35 +0.07% to 19,551.80, an eighth straight gain; Stoxx 600 +0.07%; EUR/USD -0.21% to 1.0676",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does the ECB signal a March hike?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "asia-stress",
+    "name": "Asia market stress",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "24 Dec",
+      "t": "Nikkei +0.86% and Kospi +0.86% on Thursday as the US-China truce is extended six months"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Nikkei -0.54% on Friday in thin Christmas trading; Kospi +0.44% and Hang Seng +0.46% on Thursday"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Monday: Kospi -2.0% to 5,141.55 and Nikkei -0.38% to 60,018.85 after the US chip export bill"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Hang Seng -1.38% on Monday; Tuesday rebound: Kospi +1.87% to 5,234.96 and Nikkei +1.22% to 60,681.28"
+     },
+     {
+      "d": "30 Dec",
+      "t": "Kospi -1.15% on Wednesday as chip shares fall; Nikkei +0.41% to 61,006.77; Hang Seng +0.5% on Tuesday",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does Seoul's chip weakness spread, and does Tokyo hold near 61,000?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "tariffs",
+    "name": "US tariff proposal",
+    "status": "Building",
+    "events": [
+     {
+      "d": "25 Nov",
+      "t": "USTR proposes Section 301 tariffs on 14 economies; rates reported up to 15% for the EU and 20% for China, unconfirmed"
+     }
+    ]
+   },
+   {
+    "id": "crypto-quantum",
+    "name": "Encryption scare and bitcoin",
+    "status": "Cooling",
+    "events": [
+     {
+      "d": "8 Dec",
+      "t": "Bitcoin -0.22% to $47,298 on Tuesday, holding most of its rebound"
+     },
+     {
+      "d": "9 Dec",
+      "t": "Bitcoin +6.6% to $50,420 on Wednesday, its latest close in the data"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Bitcoin -2.05% to $46,999 on Wednesday, the latest close in the data"
+     },
+     {
+      "d": "28 Dec",
+      "t": "Bitcoin -1.12% to $49,298 on Saturday, after failing to hold $50,000 on Christmas Day"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Bitcoin -0.12% to $49,237 on Sunday, the latest close in the data; reports say it dipped below $48,000 on Monday"
+     },
+     {
+      "d": "Next",
+      "t": "Do wallets and exchanges announce post-quantum upgrades?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "chip-curbs",
+    "name": "US chip export curbs",
+    "status": "This week",
+    "events": [
+     {
+      "d": "23 Dec",
+      "t": "Bill heads to the White House after a 331-0 House vote; chips fall about 4.6% in the US and Asia follows lower"
+     },
+     {
+      "d": "24 Dec",
+      "t": "Trump voices reservations about the bill without saying whether he will sign; reports differ on the 1 January deadline"
+     },
+     {
+      "d": "25 Dec",
+      "t": "Trump tells NBC he will sign the chip export bill that Congress passed unanimously; his deadline is reported as 1 January"
+     },
+     {
+      "d": "28 Dec",
+      "t": "China's Commerce Ministry promises countermeasures if Trump signs; no official confirmation of a signing found"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Trump says he will not sign but lets the bill become law, citing damage to China ties; China threatens retaliation, reportedly weighing wider rare-earth limits"
+     },
+     {
+      "d": "Next",
+      "t": "Law reported to take effect around 1 January; does Beijing act?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "trade-truce",
+    "name": "US-China trade truce",
+    "status": "This week",
+    "events": [
+     {
+      "d": "24 Dec",
+      "t": "Bessent says the US and China extend their trade truce by six months, to 10 July"
+     },
+     {
+      "d": "25 Dec",
+      "t": "The extended US-China truce, now to 10 July 2027, helps lift US and Asian shares on Thursday"
+     },
+     {
+      "d": "28 Dec",
+      "t": "The truce, extended to 10 July 2027, faces a test as China threatens to answer the chip bill"
+     },
+     {
+      "d": "29 Dec",
+      "t": "The truce, extended to 10 July 2027, faces a test as China weighs a response; no countermeasure is confirmed"
+     },
+     {
+      "d": "Next",
+      "t": "Details of the extended truce, and Beijing's reaction to the chip bill",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "cuba",
+    "name": "US strike on Cuba",
+    "status": "Building",
+    "events": [
+     {
+      "d": "28 Dec",
+      "t": "US strikes Cuba, saying it targeted a drone and missile programme and a naval shipyard near Havana; S&P 500 -0.16%, gold -1.2%"
+     },
+     {
+      "d": "29 Dec",
+      "t": "Asian shares rebound as investors look past the strike; officials told CBS no further strikes are planned"
+     },
+     {
+      "d": "Next",
+      "t": "Does Washington follow with more action or sanctions?",
+      "next": true
+     }
+    ]
+   },
+   {
+    "id": "cuba-china",
+    "name": "Cuba crisis and China retaliation",
+    "status": "Building",
+    "events": [
+     {
+      "d": "28 Dec",
+      "t": "US strikes a military facility and naval shipyard near Havana; Trump says he will let the chip export bill become law"
+     },
+     {
+      "d": "30 Dec",
+      "t": "Cuba cuts diplomatic ties and the UN Security Council meets in emergency session; China warns of retaliation but none is confirmed",
+      "today": true
+     },
+     {
+      "d": "Next",
+      "t": "Does Beijing respond when the chip law starts in early January?",
+      "next": true
+     }
+    ]
+   }
+  ],
+  "meter": {
+   "value": 55,
+   "label": "Wobbling",
+   "summary": "A second down day for tech, a weak bond auction and a 5% yield add pressure, but the market has only slipped a little.",
+   "deflating": [
+    "Micron fell about 4.5% and the Nasdaq lost 0.61%, the second down day for big tech",
+    "The 10-year yield rose to 5.06% after a weak 7-year auction, which raises financing costs for AI spending",
+    "Nvidia is down about 25% this year from its October high",
+    "A large share unlock at a newly listed AI company is due on 5 January"
+   ],
+   "inflating": [
+    "The S&P 500 fell only 0.34% and is still up about 8% for 2026",
+    "The Nikkei rose 0.41% and the Hang Seng 0.5% even as Seoul fell",
+    "The US-China truce runs to 10 July 2027 and Nvidia was already out of China's data-centre market"
+   ]
+  },
+  "calendar": [
+   {
+    "day": "Wed 30",
+    "date": "2026-12-30",
+    "items": [
+     {
+      "what": "Chicago PMI for December",
+      "why": "A read on factory and business activity in the US Midwest, with a consensus near 56 against 57.4 before",
+      "time": "14:45 Dublin"
+     },
+     {
+      "what": "Fed minutes of the 8-9 December meeting",
+      "why": "Show how divided officials were and whether more hikes after January are likely, with the 10-year already at 5.06%",
+      "time": "19:00 Dublin",
+      "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+     }
+    ]
+   },
+   {
+    "day": "Thu 31",
+    "date": "2026-12-31",
+    "items": [
+     {
+      "what": "US weekly jobless claims",
+      "why": "A reading near 185,000 to 190,000 would show a labour market that supports more Fed hikes; claims for five states were estimated last week, so the figure may be less reliable",
+      "time": "13:30 Dublin",
+      "link": "https://www.dol.gov/ui/data.pdf"
+     },
+     {
+      "what": "Spanish stock exchange closes early for New Year's Eve",
+      "why": "The IBEX 35 ends its 2026 trading at 14:00 Spanish time",
+      "time": "13:00 Dublin",
+      "link": "https://www.bolsasymercados.es/"
+     }
+    ]
+   },
+   {
+    "day": "Fri 1",
+    "date": "2027-01-01",
+    "items": [
+     {
+      "what": "New Year's Day: stock markets closed; chip export law reported to take effect in early January",
+      "why": "Starts the new limits on AI chip sales to China, and watch for Beijing's response",
+      "link": "https://www.nyse.com/markets/hours-calendars"
+     }
+    ]
+   }
+  ],
+  "call": {
+   "id": "2026-12-30-spx-wed",
+   "question": "Will the S&P 500 close above Tuesday's 7,393.40 on Wednesday 30 Dec?",
+   "options": [
+    "Above 7,393.40 on Wednesday",
+    "At or below 7,393.40 on Wednesday"
+   ],
+   "resolvesLabel": "Thursday's brief"
+  },
+  "resolutions": [
+   {
+    "id": "2026-12-29-spx-tue",
+    "question": "Will the S&P 500 close above Monday's 7,418.97 on Tuesday 29 Dec?",
+    "answer": "At or below 7,418.97 on Tuesday",
+    "note": "The S&P 500 closed at 7,393.40 on Tuesday, down 0.34%, below Monday's 7,418.97."
+   }
+  ],
+  "quiz": [
+   {
+    "q": "The 7-year Treasury auction sold at 4.985% against 4.708% in November, with a bid-to-cover ratio of about 2.30. What does that most directly tell you?",
+    "o": [
+     "Buyers were so eager that the Treasury could cut its borrowing target for 2027",
+     "Buyers wanted more yield to absorb the supply, which fed straight into the 10-year yield at 5.06%",
+     "The Fed has already decided to hike in January, so bond buyers stepped back",
+     "Foreign demand rose, but dealers were forced to sell the bonds at a loss"
+    ],
+    "a": 1,
+    "why": "A higher yield and a lower bid-to-cover mean demand was weaker, so the Treasury paid more, which pulled other yields up. The tempting wrong answer is the Fed one: a January hike is about 83% priced already, and an auction does not reveal the Fed's decision."
+   },
+   {
+    "q": "Micron fell about 4.5% while Nvidia fell about 1.2%. Which explanation fits the gap best?",
+    "o": [
+     "Higher yields hit every chip share equally, so the gap is just random noise",
+     "The new chip export law bans Micron's sales to China, but not Nvidia's",
+     "Memory makers face a specific worry about Chinese rival CXMT, on top of the sector's rate and export worries",
+     "Micron reported weak results on Tuesday, which dragged the whole sector down"
+    ],
+    "a": 2,
+    "why": "The Micron-specific news was the CXMT competition worry and the Pentagon decision on it. The export law is aimed at the most powerful AI chips such as Nvidia's Blackwell, not at Micron, and no Micron results were reported."
+   },
+   {
+    "q": "The IBEX 35 closed at 19,551.80 and its record close is 20,213.6. Which statement is closest to the truth?",
+    "o": [
+     "It is about 3% below its August record, despite eight straight gains",
+     "It sits within 1% of the record, so a new high is likely on Wednesday",
+     "It is about 8% below its record, because Wall Street's tech sell-off hit Spanish banks hardest",
+     "It already set a new record on Tuesday as the eight-day run ended"
+    ],
+    "a": 0,
+    "why": "19,551.80 is about 3.3% below 20,213.6. The streak is real, but each gain was tiny (0.07% on Tuesday), so the index has not closed the gap. Spain's index has few AI stocks, so the US tech sell-off hit it less."
+   }
+  ],
+  "coffee": "A weak 7-year Treasury auction took the 10-year yield to 5.06% and added to the tech sell-off, so today's Fed minutes matter less for January, which is nearly priced in, than for how many more hikes officials expect in 2027.",
+  "sources": [
+   {
+    "l": "Motley Fool: Stock Market Today, Dec. 29",
+    "u": "https://www.fool.com/coverage/stock-market-today/2026/12/29/stock-market-today-dec-29-nasdaq-slides-as-micron-leads-tech-sell-off-and-treasury-yields-rise/"
+   },
+   {
+    "l": "Pittsburgh Post-Gazette (AP): Stocks close lower as big tech pulls back",
+    "u": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+   },
+   {
+    "l": "Seeking Alpha: US 7-year notes draw weakest demand in years",
+    "u": "https://seekingalpha.com/news/4687340-u-s-7-year-notes-draw-weakest-demand-in-years-at-final-2026-coupon-auction?feed_item_type=news"
+   },
+   {
+    "l": "Bangkok Post: Oil prices rise as Hormuz tanker attacks revive supply concern",
+    "u": "https://www.bangkokpost.com/business/general/3379640/oil-prices-rise-as-hormuz-tanker-attacks-revive-supply-concern"
+   },
+   {
+    "l": "El Folio: Bolsa hoy, 29 de diciembre",
+    "u": "https://elfolio.es/bolsa-hoy-29-de-diciembre/"
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "dateLabel": "Tuesday 29 December 2026",
   "readMins": 6,
