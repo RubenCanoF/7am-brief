@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Make the email for one edition. Run: python3 tools/mail.py YYYY-MM-DD [out_dir]   (needs Pillow)
-Writes data/editions/DATE.gif (the spinning globe) and out_dir/email.html, email-noimage.html, email.txt, subject.txt and globe.gif.
+Writes data/editions/DATE.gif (the spinning globe) and out_dir/email.html, email-noimage.html, email.txt, subject.txt.
 Gmail's send tool removes linked images and the css "background" shorthand, so the globe goes as inline attachment cid:att0."""
-import hashlib, json, math, shutil, sys
+import hashlib, json, math, sys
 from datetime import date, timedelta
 from html import escape
 from pathlib import Path
@@ -139,5 +139,4 @@ if __name__ == "__main__":
         (out / name).write_text(body, encoding="utf-8")
     print("image", gif.stat().st_size // 1024 if gif.exists() else 0, "KB; html", len(html), "characters;", subject)
     if gif.exists():
-        copy = (out / "globe.gif").resolve(); shutil.copyfile(gif, copy)
-        print("attachment content:", f"sha256:{hashlib.sha256(copy.read_bytes()).hexdigest()}:{copy.as_posix()}")
+        print("attachment content:", f"sha256:{hashlib.sha256(gif.read_bytes()).hexdigest()}:{gif.as_posix()}")
