@@ -1,0 +1,811 @@
+{
+ "date": "2026-12-30",
+ "dateLabel": "Wednesday 30 December 2026",
+ "news": [
+  {
+   "id": "cuba",
+   "pin": "Cuba",
+   "lat": 23.13,
+   "lon": -82.36,
+   "country": "192",
+   "title": "Cuba breaks off relations with the US",
+   "short": "Havana throws out American diplomats after a US strike on its port. The fear now is retaliation.",
+   "body": [
+    "Cuba has cut diplomatic ties with Washington after a US strike on a military shipyard in Havana's port on Monday. It has ordered American diplomats to leave and has stopped taking deportation flights from the US.",
+    "Washington says the site was used to build attack drones that could threaten the US. Cuba denies it and says it had no plans to attack. At the request of Cuba, Russia and China, the UN Security Council held an emergency session, and several US allies have condemned the strike.",
+    "What to watch now is whether Cuba retaliates. The US military has warned that it would answer with more force. The two countries had only restored relations in 2015, after more than 50 years without them."
+   ],
+   "video": {
+    "id": "GzvseWUmb44",
+    "title": "Why did the US attack Cuba and what happens next?",
+    "channel": "Guardian News",
+    "len": "3:33"
+   },
+   "sources": [
+    {
+     "l": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks"
+    },
+    {
+     "l": "The Defense Post",
+     "u": "https://thedefensepost.com/2026/12/29/cuba-breaks-ties-us/"
+    },
+    {
+     "l": "NBC News",
+     "u": "https://www.nbcnews.com/world/latin-america/live-blog/live-updates-trump-cuba-attack-scrutiny-congress-world-havana-strikes-rcna616873"
+    }
+   ]
+  },
+  {
+   "id": "feijoo",
+   "pin": "Spain",
+   "lat": 40.42,
+   "lon": -3.7,
+   "country": "724",
+   "title": "The King puts Feijóo forward as Spain's next prime minister",
+   "short": "He should have the votes on 12 and 13 January. What Vox gets in return is still open.",
+   "body": [
+    "After meeting the parties, King Felipe VI has proposed Alberto Núñez Feijóo, leader of the conservative PP, as prime minister. Congress will debate and vote on 12 and 13 January.",
+    "The numbers look safe. Vox says its 52 deputies will vote yes even without a signed deal, which together with the PP's 134 makes 186. An absolute majority is 176.",
+    "The open question is what Vox gets in return: seats in the government, or an agreement to support it from outside. That will decide how stable the government is and how far its policies move to the right."
+   ],
+   "video": {
+    "id": "lYh7HEM2OYg",
+    "title": "Álvarez de Toledo anuncia que el rey ha propuesto a Feijóo candidato a la investidura",
+    "channel": "RTVE Noticias, in Spanish",
+    "len": "9:56"
+   },
+   "sources": [
+    {
+     "l": "Ceuta Actualidad",
+     "u": "https://www.ceutaactualidad.com/politica/rey-felipe-vi-felipe-vi-propone-alberto-nunez-feijoo-como-candidato-presidencia-gobierno/20261229181547292535.html"
+    },
+    {
+     "l": "Los Andes",
+     "u": "https://www.losandes.com.ar/mundo/espana-el-rey-felipe-vi-propuso-feijoo-como-presidente-y-vox-confirmo-los-votos-necesarios-n6019603"
+    },
+    {
+     "l": "65ymás",
+     "u": "https://www.65ymas.com/sociedad/politica/rey-propone-feijoo-como-candidato-presidencia-gobierno-y-ahora-que_88904_102.html"
+    }
+   ]
+  },
+  {
+   "id": "inflation-es",
+   "pin": "Spain prices",
+   "lat": 40.42,
+   "lon": -3.7,
+   "country": "724",
+   "title": "Spain's inflation falls to 3.5%, but food is still getting dearer",
+   "short": "Cheaper fuel did most of the work. The fuel tax cuts end on 31 January unless they are extended.",
+   "body": [
+    "Prices in Spain were 3.5% higher in December than a year earlier, down from 4% in November, according to this morning's first estimate from the statistics office, INE.",
+    "Cheaper fuel explains most of the drop. Fresh food still rose 4.8%, and core inflation, which leaves out energy and fresh food, stayed at 2.6%. So the fall comes from petrol, not from prices calming down everywhere.",
+    "Part of the relief is temporary. The government's fuel tax cuts, worth 15 cents a litre on petrol and 20 on diesel, run until 31 January. If they are not extended, filling up will cost more in February."
+   ],
+   "sources": [
+    {
+     "l": "Capital",
+     "u": "https://capital.es/economia/el-ipc-baja-al-3-5-en-diciembre-de-2026-mientras-la-inflacion-subyacente-sigue-en-el-2-6/245197"
+    },
+    {
+     "l": "Consumidor Global",
+     "u": "https://www.consumidorglobal.com/hogar/ipc-diciembre-2026-3-5-gasolina-cesta-compra_21342_102.html"
+    }
+   ]
+  },
+  {
+   "id": "gemini",
+   "pin": "Google AI",
+   "lat": 37.42,
+   "lon": -122.08,
+   "country": "840",
+   "title": "A hacker stole code from two of Google's Gemini AI models",
+   "short": "Google says customer data is safe, but not whether the models themselves were copied.",
+   "body": [
+    "Google says someone broke into one of its cloud test environments over Christmas and copied code from two of its AI models, Gemini 4 Hydrogen and Gemini 4 Carbon. The way in was a weakness involving an employee's login.",
+    "Google says no customer data was touched and that its products work as normal. It has told the US market regulator and is working with the police. Nobody has been named as the attacker.",
+    "Google talks only about code. It has not said whether the models' weights were taken too. Weights are the learned numbers that make a model work, so with them somebody could run a copy of Gemini without Google's safety limits."
+   ],
+   "sources": [
+    {
+     "l": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+    },
+    {
+     "l": "CBS News",
+     "u": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/"
+    },
+    {
+     "l": "Alphabet filing (SEC)",
+     "u": "https://www.sec.gov/Archives/edgar/data/0001652044/000165204426000091/goog-20261224.htm"
+    }
+   ]
+  },
+  {
+   "id": "china-chips",
+   "pin": "China",
+   "lat": 39.9,
+   "lon": 116.4,
+   "country": "156",
+   "title": "China threatens to hit back over the new US chip law",
+   "short": "Beijing may cut off rare earths, the metals that chips, electric cars and weapons need.",
+   "body": [
+    "A new US law stops American companies from selling their most powerful AI chips to China. President Trump let it pass without signing it, and it is expected to start in early January.",
+    "Beijing has promised a response. Reuters reports that it is considering much tighter limits on rare earths, or even a full export ban. These metals are needed to make chips, electric cars and weapons, and China dominates their processing.",
+    "Nothing is decided yet. One date to watch is 10 January, when China's promise to hold back its toughest rare earth rules runs out. The two countries are talking about extending that truce."
+   ],
+   "video": {
+    "id": "MhhGJqJRwxE",
+    "title": "Beijing's leverage over rare earths and the balance between the US and China",
+    "channel": "CNBC International, background from 2025",
+    "len": "11:22"
+   },
+   "sources": [
+    {
+     "l": "Reuters via Yahoo Finance",
+     "u": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html"
+    },
+    {
+     "l": "BigGo Finance",
+     "u": "https://finance.biggo.com/news/dbfb18e1-1228-4e5b-a50d-f604747bd679"
+    }
+   ]
+  },
+  {
+   "id": "us-debt",
+   "pin": "US debt",
+   "lat": 38.9,
+   "lon": -77.04,
+   "country": "840",
+   "title": "Investors make the US pay more to borrow",
+   "short": "Demand for US debt was the weakest since 2021, and that can end up in mortgages and loans.",
+   "body": [
+    "The US government sold $44 billion of seven-year debt on Tuesday and found few takers. Demand was the weakest since 2021, so it had to pay almost 5% interest, up from 4.7% in November.",
+    "Two worries are behind it. Investors expect the US central bank, the Fed, to raise rates again in January, and they expect the government to borrow even more in 2027. With both ahead, they ask for a better return.",
+    "This reaches ordinary people too. US government debt sets the base for mortgages and company loans, in America and partly in Europe. When it gets more expensive, so does almost everything else that is financed with debt."
+   ],
+   "sources": [
+    {
+     "l": "The Daily Letter",
+     "u": "https://dailyletter.us/story/seven-year-notes-draw-weakest-demand-since-2021-treasury-pays-4-985-percent"
+    },
+    {
+     "l": "Seeking Alpha",
+     "u": "https://seekingalpha.com/news/4687340-u-s-7-year-notes-draw-weakest-demand-in-years-at-final-2026-coupon-auction?feed_item_type=news"
+    }
+   ]
+  },
+  {
+   "id": "hormuz",
+   "pin": "Hormuz",
+   "lat": 25.6,
+   "lon": 57.0,
+   "country": "512",
+   "title": "A sailor dies as ships keep getting hit near Hormuz",
+   "short": "A drone hit a cargo ship off Oman, and Iran refuses to talk while US sanctions stay.",
+   "body": [
+    "A drone strike on the cargo ship Ocean Freedom killed an Indian sailor off Oman on Monday. Two oil tankers were also hit in the same area that day.",
+    "The Strait of Hormuz is the narrow sea route out of the Gulf, and a large share of the world's oil passes through it. Attacks there have continued during the war with Iran, and shipping traffic is well below normal.",
+    "A quick way out looks unlikely. Iran says it will not negotiate until the US lifts its sanctions and ends its naval blockade. Oil has stayed calm for now because the world is expected to have more than it needs in 2027."
+   ],
+   "sources": [
+    {
+     "l": "Archyde",
+     "u": "https://www.archyde.com/indian-seafarer-dies-drone-strike-ocean-freedom-strait-hormuz/"
+    },
+    {
+     "l": "BBN Times",
+     "u": "https://www.bbntimes.com/financial/oil-price-today-brent-hormuz-attack-iran-terms"
+    }
+   ]
+  }
+ ],
+ "moved": "US tech shares fell for a second day, led by the chip maker Micron, which lost about 4.5%. Weak demand at a US debt auction also pushed the 10-year yield up to 5.06%, which makes expensive shares less attractive.",
+ "asOf": "US, Europe & Hang Seng: Tuesday 29 Dec close · Nikkei and Kospi: Wednesday 30 Dec close · Bitcoin: Monday 28 Dec close",
+ "markets": [
+  {
+   "group": "United States",
+   "items": [
+    {
+     "name": "S&P 500",
+     "sym": "%5EGSPC",
+     "value": "7,393.40",
+     "hist": [
+      7404.2002,
+      7401.2598,
+      7405.98,
+      7297.0698,
+      7222.54,
+      7257.0801,
+      7258.0698,
+      7046.5698,
+      7066.1699,
+      6984.5801,
+      6893.46,
+      6974.0801,
+      7196.6001,
+      7301.3301,
+      7349.1602,
+      7318.0698,
+      7378.4399,
+      7430.9302,
+      7418.9702,
+      7393.3999
+     ],
+     "chg": -0.34,
+     "note": "Chip and big tech shares fell while US yields rose"
+    },
+    {
+     "name": "Nasdaq Composite",
+     "sym": "%5EIXIC",
+     "value": "24,936.33",
+     "hist": [
+      24800.0508,
+      24689.0098,
+      24773.0195,
+      24186.7793,
+      23826.0391,
+      24026.1094,
+      24063.3809,
+      23334.3398,
+      23587.9609,
+      23308.75,
+      23106.4297,
+      23448.5,
+      24420.1797,
+      24888.1797,
+      25017.2793,
+      24745.9805,
+      25028.9609,
+      25187.1504,
+      25090.6309,
+      24936.3301
+     ],
+     "chg": -0.61,
+     "note": "Micron, Alphabet and Nvidia all closed lower"
+    },
+    {
+     "name": "Dow Jones",
+     "sym": "%5EDJI",
+     "value": "50,455.94",
+     "hist": [
+      50935.3281,
+      51257.3203,
+      51156.8711,
+      50760.7891,
+      50420.6094,
+      50738.8008,
+      50735.1719,
+      49148.5898,
+      48993.8789,
+      48499.5508,
+      47713.5117,
+      47916.4219,
+      48973.7891,
+      49574.6289,
+      49799.8281,
+      49781.2305,
+      50106.4609,
+      50539.1484,
+      50481.9219,
+      50455.9414
+     ],
+     "chg": -0.05,
+     "note": "Almost flat, as it holds fewer tech companies"
+    }
+   ]
+  },
+  {
+   "group": "Europe",
+   "items": [
+    {
+     "name": "Stoxx Europe 600",
+     "sym": "%5ESTOXX",
+     "value": "662.01",
+     "hist": [
+      643.92,
+      648.76,
+      656.02,
+      656.67,
+      656.6,
+      654.99,
+      653.23,
+      656.02,
+      647.81,
+      643.67,
+      642.16,
+      634.71,
+      629.03,
+      636.55,
+      643.73,
+      647.1,
+      650.54,
+      657.07,
+      661.52,
+      662.01
+     ],
+     "chg": 0.07,
+     "note": "Quiet holiday trading"
+    },
+    {
+     "name": "IBEX 35",
+     "sym": "%5EIBEX",
+     "value": "19,551.80",
+     "hist": [
+      19469.3008,
+      19647.0996,
+      19590.0,
+      19466.3008,
+      19498.4004,
+      19399.8008,
+      19467.1992,
+      19242.6992,
+      19042.4004,
+      19018.4004,
+      18878.3008,
+      18643.8008,
+      18838.1992,
+      19003.5,
+      19138.5,
+      19300.0996,
+      19464.3008,
+      19532.3008,
+      19537.5996,
+      19551.8008
+     ],
+     "chg": 0.07,
+     "note": "Eighth gain in a row, but a tiny one"
+    },
+    {
+     "name": "DAX",
+     "sym": "%5EGDAXI",
+     "value": "26,493.64",
+     "hist": [
+      25373.6797,
+      25558.8008,
+      25801.2402,
+      25812.6797,
+      25917.0508,
+      25799.3594,
+      25758.9902,
+      25975.2598,
+      25605.0508,
+      25315.5996,
+      25358.3203,
+      25141.7695,
+      24823.3691,
+      25175.5098,
+      25464.8809,
+      25786.9707,
+      25939.9297,
+      26305.6191,
+      26454.5801,
+      26493.6406
+     ],
+     "chg": 0.15,
+     "note": "Small rise in quiet year-end trading"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "sym": "%5ESTOXX50E",
+     "value": "6,296.88",
+     "hist": [
+      6092.0898,
+      6137.3599,
+      6210.5898,
+      6221.0098,
+      6201.54,
+      6188.3901,
+      6173.8701,
+      6210.2998,
+      6120.96,
+      6075.4302,
+      6075.1499,
+      6008.2998,
+      5948.7202,
+      6051.2798,
+      6120.5898,
+      6160.2598,
+      6173.0298,
+      6241.5,
+      6290.6401,
+      6296.8799
+     ],
+     "chg": 0.1,
+     "note": "Close to flat"
+    }
+   ]
+  },
+  {
+   "group": "Asia",
+   "items": [
+    {
+     "name": "Nikkei 225",
+     "sym": "%5EN225",
+     "value": "61,006.77",
+     "hist": [
+      61609.8984,
+      59944.7305,
+      59623.3594,
+      60012.3281,
+      59354.9883,
+      59814.0391,
+      57564.6094,
+      58683.5586,
+      58198.2109,
+      58033.1094,
+      59765.9609,
+      60482.3516,
+      61438.7617,
+      61013.6016,
+      60196.6289,
+      60615.3906,
+      60245.0391,
+      59947.2695,
+      60755.8086,
+      61006.7695
+     ],
+     "chg": 0.41,
+     "note": "Held up better than Seoul"
+    },
+    {
+     "name": "Kospi",
+     "sym": "%5EKS11",
+     "value": "5,178.32",
+     "hist": [
+      5348.8599,
+      5518.27,
+      5241.5498,
+      5223.9399,
+      5328.4102,
+      5260.8799,
+      5351.0898,
+      5064.3198,
+      5131.2402,
+      5010.04,
+      5039.6899,
+      5153.6602,
+      5150.48,
+      5290.3398,
+      5173.4102,
+      5223.4399,
+      5246.4302,
+      5139.0898,
+      5238.4399,
+      5178.3198
+     ],
+     "chg": -1.15,
+     "note": "Korean chip makers followed Wall Street down"
+    },
+    {
+     "name": "Hang Seng",
+     "sym": "%5EHSI",
+     "value": "22,496.09",
+     "hist": [
+      22800.8906,
+      22663.3496,
+      22536.6191,
+      22272.5195,
+      22351.8594,
+      22552.7793,
+      22443.2891,
+      22424.4297,
+      22227.4102,
+      22332.3691,
+      22126.3594,
+      21956.8105,
+      21872.6699,
+      22006.6406,
+      22214.8008,
+      22230.6797,
+      22593.4902,
+      22697.4102,
+      22383.5508,
+      22496.0898
+     ],
+     "chg": 0.5,
+     "note": "Small rebound after Monday's fall"
+    }
+   ]
+  },
+  {
+   "group": "Rates & currencies",
+   "items": [
+    {
+     "name": "US 10-year yield",
+     "sym": "%5ETNX",
+     "value": "5.06%",
+     "hist": [
+      5.054,
+      5.076,
+      5.076,
+      5.022,
+      5.004,
+      5.004,
+      4.937,
+      4.929,
+      4.883,
+      4.859,
+      4.839,
+      4.895,
+      4.971,
+      4.979,
+      5.01,
+      5.011,
+      5.028,
+      5.028,
+      5.036,
+      5.064
+     ],
+     "chgText": "+3bp",
+     "dir": 1,
+     "note": "Weak demand at a US debt auction"
+    },
+    {
+     "name": "EUR/USD",
+     "sym": "EURUSD%3DX",
+     "value": "1.0676",
+     "hist": [
+      1.0883,
+      1.0858,
+      1.0844,
+      1.0813,
+      1.0822,
+      1.0871,
+      1.0866,
+      1.0892,
+      1.0762,
+      1.0785,
+      1.0743,
+      1.076,
+      1.0672,
+      1.0731,
+      1.0681,
+      1.0707,
+      1.0703,
+      1.0675,
+      1.0698,
+      1.0676
+     ],
+     "chg": -0.21,
+     "note": "The dollar strengthened"
+    },
+    {
+     "name": "Dollar index",
+     "sym": "DX-Y.NYB",
+     "value": "106.81",
+     "hist": [
+      104.72,
+      104.84,
+      105.04,
+      104.9,
+      104.64,
+      104.74,
+      104.65,
+      105.67,
+      105.51,
+      105.92,
+      105.72,
+      106.62,
+      106.05,
+      106.29,
+      106.16,
+      106.11,
+      106.37,
+      106.06,
+      106.4,
+      106.81
+     ],
+     "chg": 0.39,
+     "note": "Higher US yields and rate-hike bets"
+    }
+   ]
+  },
+  {
+   "group": "Commodities & crypto",
+   "items": [
+    {
+     "name": "Brent crude",
+     "sym": "BZ%3DF",
+     "value": "$89.37",
+     "hist": [
+      94.79,
+      95.33,
+      92.94,
+      91.63,
+      89.89,
+      90.75,
+      89.7,
+      90.18,
+      84.77,
+      84.78,
+      83.17,
+      86.18,
+      89.66,
+      90.02,
+      90.61,
+      93.9,
+      90.65,
+      90.8,
+      90.15,
+      89.37
+     ],
+     "chg": -0.87,
+     "note": "Plenty of supply outweighed the attacks"
+    },
+    {
+     "name": "WTI crude",
+     "sym": "CL%3DF",
+     "value": "$78.93",
+     "hist": [
+      86.41,
+      86.99,
+      84.36,
+      83.15,
+      81.59,
+      82.29,
+      82.01,
+      81.91,
+      77.2,
+      77.52,
+      76.08,
+      78.34,
+      81.51,
+      81.25,
+      81.94,
+      84.34,
+      81.29,
+      80.93,
+      79.89,
+      78.93
+     ],
+     "chg": -1.2,
+     "note": "Fell a little more than Brent"
+    },
+    {
+     "name": "Gold",
+     "sym": "GC%3DF",
+     "value": "$3,564.20",
+     "hist": [
+      3627.7,
+      3679.5,
+      3770.8999,
+      3783.3,
+      3784.8,
+      3797.1001,
+      3801.8,
+      3745.8,
+      3743.7,
+      3689.6001,
+      3738.1001,
+      3638.8,
+      3734.6001,
+      3677.8999,
+      3635.8999,
+      3607.3,
+      3618.6001,
+      3646.7,
+      3603.1001,
+      3564.2
+     ],
+     "chg": -1.08,
+     "note": "Hurt by a stronger dollar and higher yields"
+    },
+    {
+     "name": "Bitcoin",
+     "sym": "BTC-USD",
+     "value": "$48,965",
+     "hist": [
+      50420.1289,
+      46876.6289,
+      46930.4453,
+      47602.0625,
+      47585.7734,
+      45696.6406,
+      44234.3945,
+      43988.5391,
+      44772.5352,
+      45702.8281,
+      47046.8398,
+      46406.3281,
+      44984.3203,
+      47983.5195,
+      46998.7852,
+      49187.4961,
+      49856.1289,
+      49297.6445,
+      49236.9883,
+      48965.0312
+     ],
+     "chg": -0.55,
+     "note": "Quiet, with little direction"
+    }
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-12-30",
+   "time": "19:00",
+   "what": "Fed minutes",
+   "why": "How close the Fed is to raising rates in January",
+   "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "date": "2026-12-31",
+   "time": "13:00",
+   "what": "Spanish stock market closes early",
+   "why": "Last session of 2026 for the IBEX 35",
+   "link": "https://www.bolsasymercados.es/"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "US chip law expected to start in early January",
+   "why": "Watch for China's response"
+  },
+  {
+   "date": "2027-01-12",
+   "what": "Feijóo's investiture debate begins",
+   "why": "The vote follows on 13 January",
+   "link": "https://www.congreso.es/es/"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why has Google's code theft worried people even though no customer data was taken?",
+   "o": [
+    "Google has not said whether the models' weights were copied too",
+    "The stolen code gives access to the accounts of Gemini users",
+    "Google had to switch off both models while it investigates",
+    "The attacker has already published a free copy of Gemini"
+   ],
+   "a": 0,
+   "why": "With the weights, somebody could run a copy of Gemini without Google's limits. Google says its products work as normal and has reported no access to user data."
+  },
+  {
+   "q": "Feijóo already seems to have the votes to become prime minister. What is still open?",
+   "o": [
+    "Whether the King will accept him as the candidate",
+    "Whether Vox joins the government or supports it from outside",
+    "Whether PP and Vox together reach 176 seats",
+    "Whether Congress can vote before the end of January"
+   ],
+   "a": 1,
+   "why": "He counts on 186 votes, above the 176 he needs, and the vote is set for 12 and 13 January. Vox's role in the government is what they are still negotiating."
+  }
+ ],
+ "number": {
+  "value": "186",
+  "label": "votes Feijóo is counting on in Congress",
+  "context": "That is 134 from PP and 52 from Vox, ten more than he needs.",
+  "bar": {
+   "value": 186,
+   "max": 350,
+   "mark": 176,
+   "markLabel": "176 needed"
+  }
+ },
+ "word": {
+  "term": "Bid-to-cover ratio",
+  "def": "How much investors offered at a debt auction compared with what was for sale. At 2.30, they offered $2.30 for every $1 available. A lower number means less interest.",
+  "inToday": "Tuesday's 2.30 was the lowest for US seven-year debt since December 2021."
+ },
+ "call": {
+  "id": "2026-12-30-spx-wed",
+  "question": "Will the S&P 500 close above Tuesday's 7,393.40 on Wednesday 30 Dec?",
+  "options": [
+   "Above 7,393.40 on Wednesday",
+   "At or below 7,393.40 on Wednesday"
+  ],
+  "resolvesLabel": "Thursday's brief"
+ },
+ "resolutions": [
+  {
+   "id": "2026-12-29-spx-tue",
+   "question": "Will the S&P 500 close above Monday's 7,418.97 on Tuesday 29 Dec?",
+   "answer": "At or below 7,418.97 on Tuesday",
+   "note": "The S&P 500 closed at 7,393.40 on Tuesday, down 0.34%, below Monday's 7,418.97."
+  }
+ ]
+}
