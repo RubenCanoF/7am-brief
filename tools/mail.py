@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Make the email for one edition. Run: python3 tools/mail.py YYYY-MM-DD [out_dir]   (needs Pillow)
-Writes data/editions/DATE.gif (the spinning globe) and out_dir/email.html, email.txt, subject.txt."""
-import json, math, sys
+Writes data/editions/DATE.gif (the spinning globe) and out_dir/email.html, email-noimage.html, email.txt, subject.txt and globe.gif.
+Gmail's send tool removes linked images and the css "background" shorthand, so the globe goes as inline attachment cid:att0."""
+import hashlib, json, math, shutil, sys
 from datetime import date, timedelta
 from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://rubencanof.github.io/7am-brief/"
-RAW = "https://raw.githubusercontent.com/RubenCanoF/7am-brief/main/data/editions/"
 OX, GREY, UP, DOWN = "#C4655A", "#8A847D", "#5E8F5A", "#C4655A"
 
 
@@ -97,11 +97,11 @@ def render(e, image=True):
          f'<div style="font-size:30px;font-weight:800;letter-spacing:-.03em;line-height:1.1">The 7am Brief<span style="color:{OX}">.</span></div>',
          f'<div style="font-size:14px;color:{GREY};margin:2px 0 14px">{day}, No. {edition_no(d):03d}</div>']
     if image:
-        h.append(f'<a href="{base}"><img src="{RAW}{e["date"]}.gif" width="560" alt="Globe with a number on the place of each story below" style="display:block;width:100%;height:auto;border:0;border-radius:18px"></a>')
+        h.append(f'<a href="{base}"><img src="cid:att0" width="560" alt="Globe with a number on the place of each story below" style="display:block;width:100%;height:auto;border:0;border-radius:18px"></a>')
     h.append('<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse;margin-top:10px;color:inherit;font-size:16px">')
     for i, n in enumerate(e["news"], 1):
         v = f' <span style="color:{OX};white-space:nowrap">&#9654; {x(n["video"].get("len") or "video")}</span>' if n.get("video") else ""
-        h.append(f'<tr><td width="42" valign="top" style="padding:14px 0"><div style="width:28px;height:28px;border-radius:14px;background:#E88A7D;color:#1B1110;font-size:15px;font-weight:700;line-height:28px;text-align:center">{i}</div></td>'
+        h.append(f'<tr><td width="42" valign="top" style="padding:14px 0"><div style="width:28px;height:28px;border-radius:14px;background-color:#E88A7D;color:#1B1110;font-size:15px;font-weight:700;line-height:28px;text-align:center">{i}</div></td>'
                  f'<td valign="top" style="padding:14px 0">' + link(n["id"], f'<b style="font-size:17px;line-height:1.3">{x(n["title"])}</b><br><span style="font-size:15px">{x(n["short"])}</span>{v}', "display:block") + '</td></tr>')
     h.append('</table>')
     by = {m["name"]: m for g in e["markets"] for m in g["items"]}
@@ -120,7 +120,7 @@ def render(e, image=True):
     c = e.get("call")
     if c:
         h += [head("Make a call"), f'<p style="margin:0 0 12px">{x(c["question"])}</p>', *[link(f"call-{j}", x(o), choice) for j, o in enumerate(c["options"])]]
-    h += [f'<a href="{base}" style="display:block;margin-top:28px;background:#E88A7D;color:#1B1110;border-radius:999px;padding:15px 0;text-align:center;font-weight:700;font-size:16px;text-decoration:none">Open today\'s globe</a>',
+    h += [f'<a href="{base}" style="display:block;margin-top:28px;background-color:#E88A7D;color:#1B1110;border-radius:999px;padding:15px 0;text-align:center;font-weight:700;font-size:16px;text-decoration:none">Open today\'s globe</a>',
           f'<p style="font-size:13px;color:{GREY};margin:16px 0 0">Tap any story or answer to open it on the site.</p></div>']
     txt = [f"The 7am Brief, {day}, No. {edition_no(d):03d}", "", *[f'{i}. {n["title"]}\n   {n["short"]}\n' for i, n in enumerate(e["news"], 1)],
            "Did you get it? " + q["q"], *[f"- {o}" for o in q["o"]], "", *(["Make a call: " + c["question"], ""] if c else []), "Open today's globe: " + base]
@@ -135,6 +135,9 @@ if __name__ == "__main__":
     except Exception as err:   # the email must still go out without the picture
         gif.unlink(missing_ok=True); print("no globe image:", repr(err))
     html, text, subject = render(ed, gif.exists())
-    for name, body in (("email.html", html), ("email.txt", text), ("subject.txt", subject)):
+    for name, body in (("email.html", html), ("email-noimage.html", render(ed, False)[0]), ("email.txt", text), ("subject.txt", subject)):
         (out / name).write_text(body, encoding="utf-8")
     print("image", gif.stat().st_size // 1024 if gif.exists() else 0, "KB; html", len(html), "characters;", subject)
+    if gif.exists():
+        copy = (out / "globe.gif").resolve(); shutil.copyfile(gif, copy)
+        print("attachment content:", f"sha256:{hashlib.sha256(copy.read_bytes()).hexdigest()}:{copy.as_posix()}")
