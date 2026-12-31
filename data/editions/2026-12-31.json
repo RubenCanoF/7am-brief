@@ -1,0 +1,813 @@
+{
+ "date": "2026-12-31",
+ "dateLabel": "Thursday 31 December 2026",
+ "subject": "Cuba, US disagree on talks; Fed eyes hikes",
+ "news": [
+  {
+   "id": "cuba",
+   "pin": "Cuba",
+   "lat": 23.13,
+   "lon": -82.36,
+   "country": "192",
+   "title": "Cuba and the US disagree on whether talks exist",
+   "short": "Trump says talks are going well. Cuba says there are none. Switzerland has offered to mediate.",
+   "body": [
+    "A US strike on a shipyard near Havana's port on 28 December has become a standoff. Cuba has cut diplomatic ties with Washington and stopped deportation flights. On Tuesday Trump sent Congress a formal war powers notification and said no US ground troops took part.",
+    "Washington says Cuba's drones were a threat. But two US officials told CBS the CIA judged that Cuban-made drones could not reach the United States. The UN chief called the strike a violation of international law, and Russia, China, Mexico and France condemned it.",
+    "Trump says Secretary of State Rubio is in \"extremely good talks\" with Havana, while Cuba says no negotiation exists. Watch whether Switzerland's offer is taken up, or whether the US strikes again: Trump has said this first phase is not the end."
+   ],
+   "sources": [
+    {
+     "l": "CBS News",
+     "u": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+    },
+    {
+     "l": "NBC News",
+     "u": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+    },
+    {
+     "l": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html"
+    }
+   ]
+  },
+  {
+   "id": "fed",
+   "pin": "Fed",
+   "lat": 38.89,
+   "lon": -77.04,
+   "country": "840",
+   "title": "Fed minutes point to more rate hikes in 2027",
+   "short": "Officials think progress on inflation has stalled. Markets see a rise on 27 January as likely.",
+   "body": [
+    "The Fed has published the minutes, the written record, of its 8-9 December meeting. It raised its key interest rate by a quarter point to 4%-4.25%, and the vote was unanimous.",
+    "Most officials said progress in bringing inflation down to 2% had stalled. Many worried that firms have got used to rising costs, which could make high inflation stick. A couple even saw a case for a bigger half-point rise.",
+    "Nearly all officials expect further increases in 2027. The minutes show debate, not a promise. The next meeting is on 26-27 January, and traders think a rise is likely. Higher rates make loans dearer and shares less attractive."
+   ],
+   "sources": [
+    {
+     "l": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/economy/policy/articles/fed-signals-more-hikes-2027-215402815.html"
+    },
+    {
+     "l": "Business Standard",
+     "u": "https://www.business-standard.com/world-news/fed-december-minutes-signal-more-rate-hikes-in-2027-amid-inflation-concern-126123100141_1.html"
+    },
+    {
+     "l": "The Korea Times",
+     "u": "https://www.koreatimes.co.kr/world/20261231/fed-minutes-signal-more-rate-hikes-heightened-inflation-concerns"
+    }
+   ]
+  },
+  {
+   "id": "feijoo-vox",
+   "pin": "Spain",
+   "lat": 40.42,
+   "lon": -3.7,
+   "country": "724",
+   "title": "Vox backs Feijóo but may stay out of his government",
+   "short": "Abascal plays down Vox ministers. The investiture vote itself still looks safe.",
+   "body": [
+    "Vox leader Santiago Abascal says his party will vote for Alberto Núñez Feijóo, the conservative PP leader, as prime minister in Congress in mid-January, even without a signed deal. But on 30 December he played down the chance of Vox joining the government.",
+    "Vox says everything is open, and two of the three options it is weighing leave it outside the cabinet. Feijóo wants a written promise to pass four budgets, so the government is stable. Vox has not ruled out a committee to check that any deal is kept.",
+    "The vote looks safe: PP, Vox and the small UPN party add up to 186 seats, and 176 are needed. What is open is how stable the government will be, with a deal for the whole term or a fight over every law and budget."
+   ],
+   "sources": [
+    {
+     "l": "Libertad Digital",
+     "u": "https://www.libertaddigital.com/espana/politica/2026-12-30/abascal-rebaja-la-expectativa-de-que-vox-entre-en-el-gobierno-por-las-dudas-sobre-el-alcance-del-cambio-con-feijoo-7510792/"
+    },
+    {
+     "l": "Moncloa.com",
+     "u": "https://moncloa.com/2026/12/30/vox-investidura-feijoo-abascal-3496615"
+    },
+    {
+     "l": "ARA",
+     "u": "https://en.ara.cat/politics/vox-guarantees-feijoo-s-investiture-but-keeps-the-unknown-about-the-government_1_5951529.html"
+    }
+   ]
+  },
+  {
+   "id": "copper",
+   "pin": "Copper tariff",
+   "lat": 38.9,
+   "lon": -77.04,
+   "country": "840",
+   "title": "The US puts a 15% tariff on refined copper",
+   "short": "It starts on 1 January and rises to 30% in 2028. Copper prices jumped about 8% in some markets.",
+   "body": [
+    "President Trump signed an order on 30 December that puts a 15% tariff on refined copper imported into the US from 1 January 2027. The rate rises to 30% in 2028. A tariff is a tax on imports.",
+    "Refined copper is the nearly pure metal used in cables, motors and power grids. In 2025 the US already put 50% on semi-finished copper goods but spared the refined metal, so this closes that gap. The White House says it will also talk to trading partners, and the Commerce Department may add more copper products in the coming weeks.",
+    "Prices jumped: the Shanghai contract rose almost 9% and London copper up to about 8%. Watch whether the rise lasts, which countries negotiate, and whether more copper goods are added."
+   ],
+   "sources": [
+    {
+     "l": "Reuters via Yahoo Finance",
+     "u": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
+    },
+    {
+     "l": "US News",
+     "u": "https://money.usnews.com/investing/news/articles/2026-12-30/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1"
+    },
+    {
+     "l": "The National",
+     "u": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
+    }
+   ]
+  },
+  {
+   "id": "grok-claude",
+   "pin": "SpaceX",
+   "lat": 33.92,
+   "lon": -118.33,
+   "country": "840",
+   "title": "Report: SpaceX engineers used Claude to train Grok",
+   "short": "The New York Times says it went on for over a year. Musk disputes it, calling the amount \"microscopic\".",
+   "body": [
+    "The New York Times reported on 30 December that SpaceX engineers secretly used Anthropic's Claude to help train Grok, SpaceX's chatbot. The report rests on more than a dozen current and former employees.",
+    "The method is called distillation: using one AI's answers as study material for another. Reports say Anthropic cut off the access of staff working on Grok, while Tesla's was restored. Musk disputes the report. He did not deny the use but said it was tiny.",
+    "It is not clear how much of the Grok models now in use came from Claude's answers, or whether Anthropic will go further. This brief is written by Claude, which Anthropic makes. No investment advice."
+   ],
+   "sources": [
+    {
+     "l": "The Next Web",
+     "u": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation"
+    },
+    {
+     "l": "StockAnalysis",
+     "u": "https://stockanalysis.com/news/spacex-trained-grok-anthropic-claude/"
+    },
+    {
+     "l": "Forbes Australia",
+     "u": "https://www.forbes.com.au/news/innovation/spacex-grok-trained-on-anthropic-claude/"
+    }
+   ]
+  },
+  {
+   "id": "ukraine-truce",
+   "pin": "Ukraine",
+   "lat": 50.45,
+   "lon": 30.52,
+   "country": "804",
+   "title": "Russia and Ukraine start a two-day New Year truce",
+   "short": "It began on the evening of 30 December after heavy strikes. New US-brokered talks could come in January.",
+   "body": [
+    "A 48-hour ceasefire between Russia and Ukraine took effect at 21:01 GMT on 30 December and runs until 1 January. The US brokered it, and it is the second of three holiday truces.",
+    "It began hours after each side accused the other of deadly strikes that killed more than 20 people. Since then both have reported small violations, but no large attacks, according to Meduza.",
+    "A truce is a short pause, not peace. Kremlin aide Yuri Ushakov said new US-brokered talks could be held as early as January, and Ukraine says a swap of 500 prisoners each is planned for around 7 January. Watch whether the pause holds."
+   ],
+   "sources": [
+    {
+     "l": "Euronews",
+     "u": "https://www.euronews.com/2026/12/30/us-brokered-new-year-ceasefire-between-russia-and-ukraine-comes-into-effect"
+    },
+    {
+     "l": "France 24",
+     "u": "https://www.france24.com/en/live-news/20261230-new-year-ceasefire-between-russia-and-ukraine-begins-after-deadly-strikes"
+    },
+    {
+     "l": "Meduza",
+     "u": "https://meduza.io/en/news/2026/12/31/new-year-s-ceasefire-between-russia-and-ukraine-takes-effect"
+    }
+   ]
+  },
+  {
+   "id": "wall-street",
+   "pin": "Wall Street",
+   "lat": 40.71,
+   "lon": -74.01,
+   "country": "840",
+   "title": "Wall Street falls a third day on AI doubts and a hawkish Fed",
+   "short": "Doubts about AI and the Fed minutes pushed shares down. Cybersecurity firms rose after the Google hack.",
+   "body": [
+    "US shares fell for a third straight day on Wednesday. The S&P 500 lost 0.84%, the Nasdaq 0.83% and the Dow 0.98%, and most companies in the S&P 500 ended lower.",
+    "Much of the fall came before the Fed's minutes were published. Doubts about AI were the main driver: the report that SpaceX trained Grok on Claude added to worries about whether huge AI spending will pay off. Cybersecurity companies rose for a second day after Google's code theft.",
+    "The Fed minutes then confirmed more rate hikes are likely, and the 10-year US yield stayed near 5.06%. Thursday is the last trading day of 2026, and US markets are closed on 1 January. Watch whether shares rebound at the year's end."
+   ],
+   "sources": [
+    {
+     "l": "Business Today Malaysia",
+     "u": "https://www.businesstoday.com.my/2026/12/31/ai-doubts-drag-wall-street-lower-for-third-straight-session/"
+    },
+    {
+     "l": "Xinhua",
+     "u": "https://english.news.cn/northamerica/20261231/52d7a066c6b14a488b2c8c27651b0bcb/c.html"
+    },
+    {
+     "l": "Babypips",
+     "u": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-12-30"
+    }
+   ]
+  }
+ ],
+ "moved": "Europe and Japan edged up in thin year-end trading, while Korea fell again. The dollar firmed after the Fed minutes, and Brent crude dropped 2.6% to $87.03 with no single reason reported. Copper jumped on the new US tariff.",
+ "asOf": "US, Europe, Nikkei, Kospi, rates, commodities & Bitcoin: Wednesday 30 Dec close · Hang Seng: Thursday 31 Dec close",
+ "markets": [
+  {
+   "group": "United States",
+   "items": [
+    {
+     "name": "S&P 500",
+     "sym": "%5EGSPC",
+     "value": "7,331.44",
+     "hist": [
+      7401.2598,
+      7405.98,
+      7297.0698,
+      7222.54,
+      7257.0801,
+      7258.0698,
+      7046.5698,
+      7066.1699,
+      6984.5801,
+      6893.46,
+      6974.0801,
+      7196.6001,
+      7301.3301,
+      7349.1602,
+      7318.0698,
+      7378.4399,
+      7430.9302,
+      7418.9702,
+      7393.3999,
+      7331.4399
+     ],
+     "chg": -0.84,
+     "note": "Third daily fall on AI doubts and hawkish Fed minutes"
+    },
+    {
+     "name": "Nasdaq Composite",
+     "sym": "%5EIXIC",
+     "value": "24,729.82",
+     "hist": [
+      24689.0098,
+      24773.0195,
+      24186.7793,
+      23826.0391,
+      24026.1094,
+      24063.3809,
+      23334.3398,
+      23587.9609,
+      23308.75,
+      23106.4297,
+      23448.5,
+      24420.1797,
+      24888.1797,
+      25017.2793,
+      24745.9805,
+      25028.9609,
+      25187.1504,
+      25090.6309,
+      24936.3301,
+      24729.8203
+     ],
+     "chg": -0.83,
+     "note": "AI-linked tech shares led the fall"
+    },
+    {
+     "name": "Dow Jones",
+     "sym": "%5EDJI",
+     "value": "49,962.51",
+     "hist": [
+      51257.3203,
+      51156.8711,
+      50760.7891,
+      50420.6094,
+      50738.8008,
+      50735.1719,
+      49148.5898,
+      48993.8789,
+      48499.5508,
+      47713.5117,
+      47916.4219,
+      48973.7891,
+      49574.6289,
+      49799.8281,
+      49781.2305,
+      50106.4609,
+      50539.1484,
+      50481.9219,
+      50455.9414,
+      49962.5117
+     ],
+     "chg": -0.98,
+     "note": "Fell the most of the three, almost 1%"
+    }
+   ]
+  },
+  {
+   "group": "Europe",
+   "items": [
+    {
+     "name": "Stoxx Europe 600",
+     "sym": "%5ESTOXX",
+     "value": "663.04",
+     "hist": [
+      648.76,
+      656.02,
+      656.67,
+      656.6,
+      654.99,
+      653.23,
+      656.02,
+      647.81,
+      643.67,
+      642.16,
+      634.71,
+      629.03,
+      636.55,
+      643.73,
+      647.1,
+      650.54,
+      657.07,
+      661.52,
+      662.01,
+      663.04
+     ],
+     "chg": 0.16,
+     "note": "Quiet year-end trading"
+    },
+    {
+     "name": "IBEX 35",
+     "sym": "%5EIBEX",
+     "value": "19,568.10",
+     "hist": [
+      19647.0996,
+      19590.0,
+      19466.3008,
+      19498.4004,
+      19399.8008,
+      19467.1992,
+      19242.6992,
+      19042.4004,
+      19018.4004,
+      18878.3008,
+      18643.8008,
+      18838.1992,
+      19003.5,
+      19138.5,
+      19300.0996,
+      19464.3008,
+      19532.3008,
+      19537.5996,
+      19551.8008,
+      19568.0996
+     ],
+     "chg": 0.08,
+     "note": "Tiny gain in quiet trading"
+    },
+    {
+     "name": "DAX",
+     "sym": "%5EGDAXI",
+     "value": "26,585.06",
+     "hist": [
+      25558.8008,
+      25801.2402,
+      25812.6797,
+      25917.0508,
+      25799.3594,
+      25758.9902,
+      25975.2598,
+      25605.0508,
+      25315.5996,
+      25358.3203,
+      25141.7695,
+      24823.3691,
+      25175.5098,
+      25464.8809,
+      25786.9707,
+      25939.9297,
+      26305.6191,
+      26454.5801,
+      26493.6406,
+      26585.0605
+     ],
+     "chg": 0.35,
+     "note": "Small gain in thin year-end trading"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "sym": "%5ESTOXX50E",
+     "value": "6,311.32",
+     "hist": [
+      6137.3599,
+      6210.5898,
+      6221.0098,
+      6201.54,
+      6188.3901,
+      6173.8701,
+      6210.2998,
+      6120.96,
+      6075.4302,
+      6075.1499,
+      6008.2998,
+      5948.7202,
+      6051.2798,
+      6120.5898,
+      6160.2598,
+      6173.0298,
+      6241.5,
+      6290.6401,
+      6296.8799,
+      6311.3198
+     ],
+     "chg": 0.23,
+     "note": "Small rise in thin trading"
+    }
+   ]
+  },
+  {
+   "group": "Asia",
+   "items": [
+    {
+     "name": "Nikkei 225",
+     "sym": "%5EN225",
+     "value": "61,060.46",
+     "hist": [
+      61609.8984,
+      59944.7305,
+      59623.3594,
+      60012.3281,
+      59354.9883,
+      59814.0391,
+      57564.6094,
+      58683.5586,
+      58198.2109,
+      58033.1094,
+      59765.9609,
+      60482.3516,
+      61438.7617,
+      61013.6016,
+      60196.6289,
+      60615.3906,
+      60245.0391,
+      59947.2695,
+      60755.8086,
+      61060.4609
+     ],
+     "chg": 0.5,
+     "note": "Small rise; no clear driver found"
+    },
+    {
+     "name": "Kospi",
+     "sym": "%5EKS11",
+     "value": "5,177.80",
+     "hist": [
+      5348.8599,
+      5518.27,
+      5241.5498,
+      5223.9399,
+      5328.4102,
+      5260.8799,
+      5351.0898,
+      5064.3198,
+      5131.2402,
+      5010.04,
+      5039.6899,
+      5153.6602,
+      5150.48,
+      5290.3398,
+      5173.4102,
+      5223.4399,
+      5246.4302,
+      5139.0898,
+      5238.4399,
+      5177.7998
+     ],
+     "chg": -1.16,
+     "note": "Down again; no single reason found"
+    },
+    {
+     "name": "Hang Seng",
+     "sym": "%5EHSI",
+     "value": "22,773.48",
+     "hist": [
+      22536.6191,
+      22272.5195,
+      22351.8594,
+      22552.7793,
+      22443.2891,
+      22424.4297,
+      22227.4102,
+      22332.3691,
+      22126.3594,
+      21956.8105,
+      21872.6699,
+      22006.6406,
+      22214.8008,
+      22230.6797,
+      22593.4902,
+      22697.4102,
+      22383.5508,
+      22496.0898,
+      22723.8105,
+      22773.4805
+     ],
+     "chg": 0.22,
+     "note": "Small gain in quiet trading"
+    }
+   ]
+  },
+  {
+   "group": "Rates & currencies",
+   "items": [
+    {
+     "name": "US 10-year yield",
+     "sym": "%5ETNX",
+     "value": "5.06%",
+     "hist": [
+      5.076,
+      5.076,
+      5.022,
+      5.004,
+      5.004,
+      4.937,
+      4.929,
+      4.883,
+      4.859,
+      4.839,
+      4.895,
+      4.971,
+      4.979,
+      5.01,
+      5.011,
+      5.028,
+      5.028,
+      5.036,
+      5.064,
+      5.056
+     ],
+     "chgText": "−1bp",
+     "dir": -1,
+     "note": "Barely changed after the Fed minutes"
+    },
+    {
+     "name": "EUR/USD",
+     "sym": "EURUSD%3DX",
+     "value": "1.0629",
+     "hist": [
+      1.0858,
+      1.0844,
+      1.0813,
+      1.0822,
+      1.0871,
+      1.0866,
+      1.0892,
+      1.0762,
+      1.0785,
+      1.0743,
+      1.076,
+      1.0672,
+      1.0731,
+      1.0681,
+      1.0707,
+      1.0703,
+      1.0675,
+      1.0698,
+      1.0676,
+      1.0629
+     ],
+     "chg": -0.44,
+     "note": "Dollar gained as Fed minutes pointed to more hikes"
+    },
+    {
+     "name": "Dollar index",
+     "sym": "DX-Y.NYB",
+     "value": "107.00",
+     "hist": [
+      104.84,
+      105.04,
+      104.9,
+      104.64,
+      104.74,
+      104.65,
+      105.67,
+      105.51,
+      105.92,
+      105.72,
+      106.62,
+      106.05,
+      106.29,
+      106.16,
+      106.11,
+      106.37,
+      106.06,
+      106.4,
+      106.81,
+      107.0
+     ],
+     "chg": 0.18,
+     "note": "Firmer after hawkish Fed minutes"
+    }
+   ]
+  },
+  {
+   "group": "Commodities & crypto",
+   "items": [
+    {
+     "name": "Brent crude",
+     "sym": "BZ%3DF",
+     "value": "$87.03",
+     "hist": [
+      95.33,
+      92.94,
+      91.63,
+      89.89,
+      90.75,
+      89.7,
+      90.18,
+      84.77,
+      84.78,
+      83.17,
+      86.18,
+      89.66,
+      90.02,
+      90.61,
+      93.9,
+      90.65,
+      90.8,
+      90.15,
+      89.37,
+      87.03
+     ],
+     "chg": -2.62,
+     "note": "Fell; no single reason reported"
+    },
+    {
+     "name": "WTI crude",
+     "sym": "CL%3DF",
+     "value": "$76.36",
+     "hist": [
+      86.99,
+      84.36,
+      83.15,
+      81.59,
+      82.29,
+      82.01,
+      81.91,
+      77.2,
+      77.52,
+      76.08,
+      78.34,
+      81.51,
+      81.25,
+      81.94,
+      84.34,
+      81.29,
+      80.93,
+      79.89,
+      78.93,
+      76.36
+     ],
+     "chg": -3.26,
+     "note": "Fell a little more than Brent"
+    },
+    {
+     "name": "Gold",
+     "sym": "GC%3DF",
+     "value": "$3,533.60",
+     "hist": [
+      3679.5,
+      3770.8999,
+      3783.3,
+      3784.8,
+      3797.1001,
+      3801.8,
+      3745.8,
+      3743.7,
+      3689.6001,
+      3738.1001,
+      3638.8,
+      3734.6001,
+      3677.8999,
+      3635.8999,
+      3607.3,
+      3618.6001,
+      3646.7,
+      3603.1001,
+      3564.2,
+      3533.6001
+     ],
+     "chg": -0.86,
+     "note": "Lower while the dollar was firmer"
+    },
+    {
+     "name": "Bitcoin",
+     "sym": "BTC-USD",
+     "value": "$49,938",
+     "hist": [
+      46930.4453,
+      47602.0625,
+      47585.7734,
+      45696.6406,
+      44234.3945,
+      43988.5391,
+      44772.5352,
+      45702.8281,
+      47046.8398,
+      46406.3281,
+      44984.3203,
+      47983.5195,
+      46998.7852,
+      49187.4961,
+      49856.1289,
+      49297.6445,
+      49236.9883,
+      48965.0312,
+      48033.0781,
+      49938.2031
+     ],
+     "chg": 3.97,
+     "note": "Jumped about 4%; no clear reason found"
+    }
+   ]
+  }
+ ],
+ "number": {
+  "value": "15%",
+  "label": "US tariff on refined copper from 1 January",
+  "context": "It doubles to 30% in 2028. Copper jumped as much as 8% in London on the news.",
+  "bar": {
+   "value": 15,
+   "max": 30,
+   "mark": 30,
+   "markLabel": "30% in 2028"
+  }
+ },
+ "word": {
+  "term": "Distillation",
+  "def": "Training one AI model on the answers of another, stronger one. It is a shortcut: the new model learns from the old one's outputs, much like a student copying a teacher's worked solutions.",
+  "inToday": "The New York Times says SpaceX engineers used Claude's answers this way to train Grok."
+ },
+ "agenda": [
+  {
+   "date": "2026-12-31",
+   "time": "21:00",
+   "what": "Last US trading day of 2026",
+   "why": "Wall Street closes the year; markets are shut on 1 January"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "US 15% tariff on refined copper starts",
+   "why": "It rises to 30% in 2028; watch copper prices"
+  },
+  {
+   "date": "2027-01-10",
+   "what": "China's rare earth truce runs out",
+   "why": "Beijing promised to hold back its toughest rules until then"
+  },
+  {
+   "date": "2027-01-12",
+   "what": "Feijóo's investiture debate begins",
+   "why": "The vote follows on 13 January",
+   "link": "https://www.congreso.es/es/"
+  },
+  {
+   "date": "2027-01-26",
+   "what": "Fed meeting begins (decision on 27 January)",
+   "why": "Traders expect another rate rise",
+   "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "The Fed raised rates unanimously in December. What do its minutes add that matters for 2027?",
+   "o": [
+    "Most officials want to pause hikes until inflation is back at 2%",
+    "Most officials think the December hike was too big and should be reversed",
+    "Most officials think inflation progress has stalled and expect further hikes",
+    "Most officials expect rate cuts once oil prices have fallen further"
+   ],
+   "a": 2,
+   "why": "The minutes say progress on inflation stalled and nearly all officials expect more rises in 2027. They are a record of the debate, not a promise."
+  },
+  {
+   "q": "Why does the CIA's reported view about Cuban drones matter in the dispute over the strike?",
+   "o": [
+    "It confirms the shipyard built drones able to reach US cities",
+    "It suggests the drones could not reach the US, weakening the strike's case",
+    "It shows Cuba was preparing to attack US ships in the Caribbean",
+    "It proves the UN Security Council approved the strike in advance"
+   ],
+   "a": 1,
+   "why": "Washington justified the strike by the drone threat. Two US officials said the CIA judged the drones could not reach the US, so the justification is disputed."
+  }
+ ],
+ "call": {
+  "id": "2026-12-31-spx-thu",
+  "question": "Will the S&P 500 close above Wednesday's 7,331.44 on Thursday 31 Dec?",
+  "options": [
+   "Above 7,331.44 on Thursday",
+   "At or below 7,331.44 on Thursday"
+  ],
+  "resolvesLabel": "Monday's brief"
+ },
+ "resolutions": [
+  {
+   "id": "2026-12-30-spx-wed",
+   "question": "Will the S&P 500 close above Tuesday's 7,393.40 on Wednesday 30 Dec?",
+   "answer": "At or below 7,393.40 on Wednesday",
+   "note": "The S&P 500 closed at 7,331.44 on Wednesday, down 0.84%, below Tuesday's 7,393.40."
+  }
+ ]
+}

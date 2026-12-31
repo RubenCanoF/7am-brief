@@ -1,6 +1,10 @@
 {
  "editions": [
   {
+   "date": "2026-12-31",
+   "label": "Thursday 31 December 2026"
+  },
+  {
    "date": "2026-12-30",
    "label": "Wednesday 30 December 2026"
   }
@@ -167,6 +171,7 @@
   "2026-11-18-sp-thu": "Lower or flat on Thursday",
   "2026-11-17-ant-debut": "Above the IPO price",
   "2026-11-16-nvda": "Lower",
+  "2026-12-30-spx-wed": "At or below 7,393.40 on Wednesday",
   "2026-12-29-spx-tue": "At or below 7,418.97 on Tuesday"
  }
 }
