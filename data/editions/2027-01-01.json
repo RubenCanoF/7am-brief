@@ -1,0 +1,812 @@
+{
+ "date": "2027-01-01",
+ "dateLabel": "Friday 1 January 2027",
+ "subject": "Trump weighs new Iran strikes; oil jumps",
+ "news": [
+  {
+   "id": "iran",
+   "pin": "Iran",
+   "lat": 35.69,
+   "lon": 51.39,
+   "country": "364",
+   "title": "Trump weighs new strikes on Iran as ship attacks grow",
+   "short": "Trump says no decision has been made. Reports of possible strikes sent oil sharply higher on Thursday.",
+   "body": [
+    "The New York Times reported that Trump met his security team in Florida on 30 December to discuss major new strikes on Iran. Trump later told Axios that no decision has been made.",
+    "The war is ten months old and efforts to end it have stalled. A maritime security assessment counts at least 22 ships attacked in and around the Strait of Hormuz, the narrow sea lane for much of the world's oil, in December, the worst month of the war. Advisers are reportedly split, fearing Iranian retaliation and dearer energy.",
+    "Brent crude settled at $90.33 a barrel, and oil ended 2026 with its biggest yearly gain in five years, CNBC reports. Watch whether Trump decides to strike, and whether ship attacks continue."
+   ],
+   "sources": [
+    {
+     "l": "CNBC",
+     "u": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    },
+    {
+     "l": "UPI",
+     "u": "https://www.upi.com/Top_News/US/2026/12/31/oil-prices-iran-trump/9041798746658"
+    },
+    {
+     "l": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/energy/articles/oil-prices-jump-trump-reportedly-122012633.html"
+    }
+   ]
+  },
+  {
+   "id": "cuba",
+   "pin": "Cuba",
+   "lat": 23.13,
+   "lon": -82.36,
+   "country": "192",
+   "title": "House Democrats plan a vote to limit Trump's war powers on Cuba",
+   "short": "A vote is reported for next week. Cuba denies formal talks, but admits informal contact with Washington.",
+   "body": [
+    "After the US strike on Havana, House Democrats say they will bring a war powers resolution to a vote next week. Il Sole 24 Ore reports the House vote for 5 January. Such a resolution asks Congress to order a president to stop military action.",
+    "Trump says Secretary of State Rubio is in good talks with Havana. Cuba's deputy foreign minister denies that formal talks exist, but admits informal contact. Rubio would not name his Cuban contacts, and did not deny that talks are under way. Switzerland has offered to help if one or both sides ask.",
+    "Watch the vote, whether the two sides confirm any talks, and whether the US strikes again. Cuba's prime minister has said it would answer further strikes forcefully."
+   ],
+   "sources": [
+    {
+     "l": "Il Sole 24 Ore",
+     "u": "https://en.ilsole24ore.com/art/us-cuba-blitz-latest-news-trump-and-rubios-talks-in-havana-are-going-well-but-well-do-whatever-it-takes-AJo2dZ0C"
+    },
+    {
+     "l": "Fox News",
+     "u": "https://www.foxnews.com/live-news/trump-rubio-cuba-us-strikes-december-30"
+    },
+    {
+     "l": "Yahoo News",
+     "u": "https://www.yahoo.com/news/world/articles/switzerland-offers-negotiate-us-cuba-165137325.html"
+    }
+   ]
+  },
+  {
+   "id": "spain-cpi",
+   "pin": "Spain",
+   "lat": 40.42,
+   "lon": -3.7,
+   "country": "724",
+   "title": "Spain's inflation falls to 3.5% as fuel gets cheaper",
+   "short": "The December flash figure is the lowest since June. Core inflation, which skips the most volatile prices, stayed at 2.6%.",
+   "body": [
+    "Spain's statistics office, the INE, says annual inflation eased to 3.5% in December from 4.0% in November. Prices fell 0.2% over the month. The INE says the drop came mainly from fuel, which fell more than a year earlier.",
+    "Core inflation, which leaves out energy and fresh food, stayed at 2.6%. So the fall is mostly cheaper fuel, not a broad easing. Spain's headline rate is still well above the 2% the European Central Bank aims for.",
+    "This is a first estimate. The final figure is due on 15 January. Oil jumped on Thursday, so fuel prices could push inflation up again in the coming weeks."
+   ],
+   "sources": [
+    {
+     "l": "Spain in English",
+     "u": "https://www.spainenglish.com/2026/12/31/spains-inflation-eases-to-3-5-in-december-as-fuel-prices-fall/"
+    },
+    {
+     "l": "Investing.com",
+     "u": "https://www.investing.com/news/economic-indicators/spains-december-cpi-falls-to-35-as-fuel-prices-drop-93CH-5107151"
+    },
+    {
+     "l": "INE",
+     "u": "https://www.ine.es/dyngs/INEbase/en/operacion.htm?c=Estadistica_C&cid=1254736176802&menu=ultiDatos&idp=1254735976607"
+    }
+   ]
+  },
+  {
+   "id": "feijoo-vox",
+   "pin": "Feijóo",
+   "lat": 40.42,
+   "lon": -3.7,
+   "country": "724",
+   "title": "Vox may back Feijóo from outside his government",
+   "short": "Vox is weighing support for the investiture without joining the cabinet. Congress debates it on 12 and 13 January.",
+   "body": [
+    "Vox leader Santiago Abascal has told the King that his party will back Alberto Núñez Feijóo, the conservative PP leader, for prime minister. Congress debates the vote on 12 and 13 January.",
+    "What is still open is the government. Moncloa.com reports that Vox is studying how to support Feijóo without entering his cabinet, which would let it keep pressure on him through the term. Feijóo has been pushing Vox to move faster, while Abascal says a deal is not close.",
+    "Watch for a written deal on budgets and laws, or for support given one vote at a time. The second path would make the government less stable."
+   ],
+   "sources": [
+    {
+     "l": "Moncloa.com",
+     "u": "https://www.moncloa.com/2027/01/01/plan-abascal-feijoo-desgaste-3496762"
+    },
+    {
+     "l": "elDiario.es",
+     "u": "https://www.eldiario.es/politica/feijoo-presiona-vox-acelerar-llegada-moncloa-abascal-enfria-acuerdo-sea-inminente_1_13765093.html"
+    },
+    {
+     "l": "Diario de Avisos",
+     "u": "https://diariodeavisos.elespanol.com/2026/12/feijoo-investidura-enero/"
+    }
+   ]
+  },
+  {
+   "id": "china-cars",
+   "pin": "Car ban",
+   "lat": 38.9,
+   "lon": -77.04,
+   "country": "840",
+   "title": "The US bans Chinese cars for at least 15 years",
+   "short": "Trump signed the Connected Vehicle Security Act. China's foreign ministry says it firmly opposes the law.",
+   "body": [
+    "President Trump signed the Connected Vehicle Security Act. It bans the import, making and sale of cars linked to China, Russia, Iran or North Korea, and some car software and hardware from those countries. The ban lasts at least 15 years and can be extended five years at a time.",
+    "The law grew out of a Biden-era rule on connected cars, which send data through software and sensors. Supporters call it a national security and industry protection measure. It passed Congress with support from both parties. Yahoo Finance reports that shares of Chinese carmakers BYD and NIO showed little stress.",
+    "China's foreign ministry said it firmly opposes the law. Watch whether Beijing answers with its own measures, for example against US carmakers operating in China."
+   ],
+   "sources": [
+    {
+     "l": "ABC News",
+     "u": "https://abcnews.com/Business/wireStory/trump-signs-bill-banning-chinese-autos-us-15-139280257"
+    },
+    {
+     "l": "Yahoo Finance",
+     "u": "https://finance.yahoo.com/economy/policy/articles/trump-signs-15-us-ban-035124996.html"
+    },
+    {
+     "l": "ABC7 New York",
+     "u": "https://abc7ny.com/story/president-trump-signs-law-banning-chinese-cars-us-15-years/20213028/"
+    }
+   ]
+  },
+  {
+   "id": "encryption",
+   "pin": "Encryption",
+   "lat": 39.11,
+   "lon": -76.77,
+   "country": "840",
+   "title": "US agencies name the encryption firms should replace first",
+   "short": "The NSA and four other agencies acted after AI labs reported weaknesses. No working attack has been made public.",
+   "body": [
+    "The NSA and four other US agencies named four types of encryption, the maths that keeps data secret, that organisations should replace first. The list includes P-256, a widely used curve.",
+    "Anthropic and OpenAI said their researchers found weaknesses in internet encryption while testing unreleased models. The exact flaw has not been made public, and no working attack has been reported. Press reports say it concerns this type of encryption, but that is not confirmed officially. The guidance is advice, not a law.",
+    "Watch for details of the flaw and for companies starting to switch. The labs said they would move their own systems in the first half of 2027. This brief is written by Claude, which Anthropic makes. No investment advice."
+   ],
+   "sources": [
+    {
+     "l": "StockAnalysis",
+     "u": "https://stockanalysis.com/news/nsa-names-encryption-algorithms-ai-risk/"
+    },
+    {
+     "l": "Techaeris",
+     "u": "https://techaeris.com/2026/12/31/nsa-post-quantum-cryptography-algorithms/"
+    },
+    {
+     "l": "PostQuantum.com",
+     "u": "https://postquantum.com/security-pqc/nsa-post-quantum-advisory/"
+    }
+   ]
+  },
+  {
+   "id": "wall-street",
+   "pin": "Wall Street",
+   "lat": 40.71,
+   "lon": -74.01,
+   "country": "840",
+   "title": "Wall Street ends 2026 lower as oil and bond yields jump",
+   "short": "Reports of possible Iran strikes lifted oil and yields, and tech led shares down. The S&P 500 still gained about 6% in 2026.",
+   "body": [
+    "US shares fell for a fourth straight day on Thursday, the last session of 2026. The S&P 500 lost 0.9% to 7,265.61. About 88% of its companies fell, and tech was the biggest drag. The index still rose about 6% in the year, its weakest since 2022, and it fell in each of the last four months.",
+    "The trigger was the report that Trump is weighing new strikes on Iran. Oil jumped, and the 10-year US yield rose to 5.20% from 5.06%. Higher yields make safer bonds more attractive and shares less so. The Iran story is covered above.",
+    "US markets are closed today and reopen on Monday 4 January. Watch whether Trump decides on strikes, where oil and the 10-year yield settle, and how tech shares start the new year."
+   ],
+   "sources": [
+    {
+     "l": "The Standard (Hong Kong)",
+     "u": "https://www.thestandard.com.hk/finance/article/352830/US-stocks-stumble-to-end-2026-down-for-fourth-straight-day"
+    },
+    {
+     "l": "The Business Journal",
+     "u": "https://thebusinessjournal.com/wall-street-2026-market-losses/"
+    },
+    {
+     "l": "NBC News",
+     "u": "https://nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217"
+    }
+   ]
+  }
+ ],
+ "moved": "Europe ended the year almost flat to slightly lower, and Tokyo, Seoul and Frankfurt have no newer close than Wednesday. The dollar and US bond yields rose. Oil jumped on the Iran reports, and gold rebounded with no clear reason found.",
+ "asOf": "US, Stoxx, IBEX, Euro Stoxx, Hang Seng, rates, commodities & Bitcoin: Thursday 31 Dec close · DAX, Nikkei, Kospi: Wednesday 30 Dec close (no newer close)",
+ "markets": [
+  {
+   "group": "United States",
+   "items": [
+    {
+     "name": "S&P 500",
+     "sym": "%5EGSPC",
+     "value": "7,265.61",
+     "hist": [
+      7405.98,
+      7297.0698,
+      7222.54,
+      7257.0801,
+      7258.0698,
+      7046.5698,
+      7066.1699,
+      6984.5801,
+      6893.46,
+      6974.0801,
+      7196.6001,
+      7301.3301,
+      7349.1602,
+      7318.0698,
+      7378.4399,
+      7430.9302,
+      7418.9702,
+      7393.3999,
+      7331.4399,
+      7265.6099
+     ],
+     "chg": -0.9,
+     "note": "Fourth daily fall; tech was the biggest drag"
+    },
+    {
+     "name": "Nasdaq Composite",
+     "sym": "%5EIXIC",
+     "value": "24,493.17",
+     "hist": [
+      24773.0195,
+      24186.7793,
+      23826.0391,
+      24026.1094,
+      24063.3809,
+      23334.3398,
+      23587.9609,
+      23308.75,
+      23106.4297,
+      23448.5,
+      24420.1797,
+      24888.1797,
+      25017.2793,
+      24745.9805,
+      25028.9609,
+      25187.1504,
+      25090.6309,
+      24936.3301,
+      24729.8203,
+      24493.1699
+     ],
+     "chg": -0.96,
+     "note": "Fell most of the three; tech led the drop"
+    },
+    {
+     "name": "Dow Jones",
+     "sym": "%5EDJI",
+     "value": "49,520.78",
+     "hist": [
+      51156.8711,
+      50760.7891,
+      50420.6094,
+      50738.8008,
+      50735.1719,
+      49148.5898,
+      48993.8789,
+      48499.5508,
+      47713.5117,
+      47916.4219,
+      48973.7891,
+      49574.6289,
+      49799.8281,
+      49781.2305,
+      50106.4609,
+      50539.1484,
+      50481.9219,
+      50455.9414,
+      49962.5117,
+      49520.7812
+     ],
+     "chg": -0.88,
+     "note": "Fourth straight fall as oil and yields rose"
+    }
+   ]
+  },
+  {
+   "group": "Europe",
+   "items": [
+    {
+     "name": "Stoxx Europe 600",
+     "sym": "%5ESTOXX",
+     "value": "662.68",
+     "hist": [
+      656.02,
+      656.67,
+      656.6,
+      654.99,
+      653.23,
+      656.02,
+      647.81,
+      643.67,
+      642.16,
+      634.71,
+      629.03,
+      636.55,
+      643.73,
+      647.1,
+      650.54,
+      657.07,
+      661.52,
+      662.01,
+      663.04,
+      662.68
+     ],
+     "chg": -0.05,
+     "note": "Almost flat in year-end trading"
+    },
+    {
+     "name": "IBEX 35",
+     "sym": "%5EIBEX",
+     "value": "19,522.10",
+     "hist": [
+      19590.0,
+      19466.3008,
+      19498.4004,
+      19399.8008,
+      19467.1992,
+      19242.6992,
+      19042.4004,
+      19018.4004,
+      18878.3008,
+      18643.8008,
+      18838.1992,
+      19003.5,
+      19138.5,
+      19300.0996,
+      19464.3008,
+      19532.3008,
+      19537.5996,
+      19551.8008,
+      19568.0996,
+      19522.0996
+     ],
+     "chg": -0.24,
+     "note": "Small fall; no clear driver found"
+    },
+    {
+     "name": "DAX",
+     "sym": "%5EGDAXI",
+     "value": "26,585.06",
+     "hist": [
+      25558.8008,
+      25801.2402,
+      25812.6797,
+      25917.0508,
+      25799.3594,
+      25758.9902,
+      25975.2598,
+      25605.0508,
+      25315.5996,
+      25358.3203,
+      25141.7695,
+      24823.3691,
+      25175.5098,
+      25464.8809,
+      25786.9707,
+      25939.9297,
+      26305.6191,
+      26454.5801,
+      26493.6406,
+      26585.0605
+     ],
+     "chg": 0.35,
+     "note": "No newer close in the data; Wednesday's shown"
+    },
+    {
+     "name": "Euro Stoxx 50",
+     "sym": "%5ESTOXX50E",
+     "value": "6,300.81",
+     "hist": [
+      6210.5898,
+      6221.0098,
+      6201.54,
+      6188.3901,
+      6173.8701,
+      6210.2998,
+      6120.96,
+      6075.4302,
+      6075.1499,
+      6008.2998,
+      5948.7202,
+      6051.2798,
+      6120.5898,
+      6160.2598,
+      6173.0298,
+      6241.5,
+      6290.6401,
+      6296.8799,
+      6311.3198,
+      6300.8101
+     ],
+     "chg": -0.17,
+     "note": "Small fall; no clear driver found"
+    }
+   ]
+  },
+  {
+   "group": "Asia",
+   "items": [
+    {
+     "name": "Nikkei 225",
+     "sym": "%5EN225",
+     "value": "61,060.46",
+     "hist": [
+      61609.8984,
+      59944.7305,
+      59623.3594,
+      60012.3281,
+      59354.9883,
+      59814.0391,
+      57564.6094,
+      58683.5586,
+      58198.2109,
+      58033.1094,
+      59765.9609,
+      60482.3516,
+      61438.7617,
+      61013.6016,
+      60196.6289,
+      60615.3906,
+      60245.0391,
+      59947.2695,
+      60755.8086,
+      61060.4609
+     ],
+     "chg": 0.5,
+     "note": "No newer close in the data; Wednesday's shown"
+    },
+    {
+     "name": "Kospi",
+     "sym": "%5EKS11",
+     "value": "5,177.80",
+     "hist": [
+      5348.8599,
+      5518.27,
+      5241.5498,
+      5223.9399,
+      5328.4102,
+      5260.8799,
+      5351.0898,
+      5064.3198,
+      5131.2402,
+      5010.04,
+      5039.6899,
+      5153.6602,
+      5150.48,
+      5290.3398,
+      5173.4102,
+      5223.4399,
+      5246.4302,
+      5139.0898,
+      5238.4399,
+      5177.7998
+     ],
+     "chg": -1.16,
+     "note": "No newer close in the data; Wednesday's shown"
+    },
+    {
+     "name": "Hang Seng",
+     "sym": "%5EHSI",
+     "value": "22,773.48",
+     "hist": [
+      22536.6191,
+      22272.5195,
+      22351.8594,
+      22552.7793,
+      22443.2891,
+      22424.4297,
+      22227.4102,
+      22332.3691,
+      22126.3594,
+      21956.8105,
+      21872.6699,
+      22006.6406,
+      22214.8008,
+      22230.6797,
+      22593.4902,
+      22697.4102,
+      22383.5508,
+      22496.0898,
+      22723.8105,
+      22773.4805
+     ],
+     "chg": 0.22,
+     "note": "Small gain; no clear driver found"
+    }
+   ]
+  },
+  {
+   "group": "Rates & currencies",
+   "items": [
+    {
+     "name": "US 10-year yield",
+     "sym": "%5ETNX",
+     "value": "5.20%",
+     "hist": [
+      5.076,
+      5.022,
+      5.004,
+      5.004,
+      4.937,
+      4.929,
+      4.883,
+      4.859,
+      4.839,
+      4.895,
+      4.971,
+      4.979,
+      5.01,
+      5.011,
+      5.028,
+      5.028,
+      5.036,
+      5.064,
+      5.056,
+      5.2
+     ],
+     "chgText": "+14bp",
+     "dir": 1,
+     "note": "Rose as oil jumped on reports of Iran strikes"
+    },
+    {
+     "name": "EUR/USD",
+     "sym": "EURUSD%3DX",
+     "value": "1.0597",
+     "hist": [
+      1.0844,
+      1.0813,
+      1.0822,
+      1.0871,
+      1.0866,
+      1.0892,
+      1.0762,
+      1.0785,
+      1.0743,
+      1.076,
+      1.0672,
+      1.0731,
+      1.0681,
+      1.0707,
+      1.0703,
+      1.0675,
+      1.0698,
+      1.0676,
+      1.0629,
+      1.0597
+     ],
+     "chg": -0.3,
+     "note": "Dollar firmer on the day; US yields rose too"
+    },
+    {
+     "name": "Dollar index",
+     "sym": "DX-Y.NYB",
+     "value": "107.44",
+     "hist": [
+      105.04,
+      104.9,
+      104.64,
+      104.74,
+      104.65,
+      105.67,
+      105.51,
+      105.92,
+      105.72,
+      106.62,
+      106.05,
+      106.29,
+      106.16,
+      106.11,
+      106.37,
+      106.06,
+      106.4,
+      106.81,
+      107.0,
+      107.44
+     ],
+     "chg": 0.41,
+     "note": "Firmer on the day as US yields rose"
+    }
+   ]
+  },
+  {
+   "group": "Commodities & crypto",
+   "items": [
+    {
+     "name": "Brent crude",
+     "sym": "BZ%3DF",
+     "value": "$90.33",
+     "hist": [
+      92.94,
+      91.63,
+      89.89,
+      90.75,
+      89.7,
+      90.18,
+      84.77,
+      84.78,
+      83.17,
+      86.18,
+      89.66,
+      90.02,
+      90.61,
+      93.9,
+      90.65,
+      90.8,
+      90.15,
+      89.37,
+      87.03,
+      90.33
+     ],
+     "chg": 3.79,
+     "note": "Jumped on reports Trump is weighing Iran strikes"
+    },
+    {
+     "name": "WTI crude",
+     "sym": "CL%3DF",
+     "value": "$80.87",
+     "hist": [
+      84.36,
+      83.15,
+      81.59,
+      82.29,
+      82.01,
+      81.91,
+      77.2,
+      77.52,
+      76.08,
+      78.34,
+      81.51,
+      81.25,
+      81.94,
+      84.34,
+      81.29,
+      80.93,
+      79.89,
+      78.93,
+      76.36,
+      80.87
+     ],
+     "chg": 5.91,
+     "note": "Jumped more than Brent on the same reports"
+    },
+    {
+     "name": "Gold",
+     "sym": "GC%3DF",
+     "value": "$3,596.70",
+     "hist": [
+      3770.8999,
+      3783.3,
+      3784.8,
+      3797.1001,
+      3801.8,
+      3745.8,
+      3743.7,
+      3689.6001,
+      3738.1001,
+      3638.8,
+      3734.6001,
+      3677.8999,
+      3635.8999,
+      3607.3,
+      3618.6001,
+      3646.7,
+      3603.1001,
+      3564.2,
+      3533.6001,
+      3596.7
+     ],
+     "chg": 1.79,
+     "note": "Rebounded; no clear reason found"
+    },
+    {
+     "name": "Bitcoin",
+     "sym": "BTC-USD",
+     "value": "$49,323",
+     "hist": [
+      47602.0625,
+      47585.7734,
+      45696.6406,
+      44234.3945,
+      43988.5391,
+      44772.5352,
+      45702.8281,
+      47046.8398,
+      46406.3281,
+      44984.3203,
+      47983.5195,
+      46998.7852,
+      49187.4961,
+      49856.1289,
+      49297.6445,
+      49236.9883,
+      48965.0312,
+      48033.0781,
+      49938.2031,
+      49323.1875
+     ],
+     "chg": -1.23,
+     "note": "Small fall; no clear reason found"
+    }
+   ]
+  }
+ ],
+ "number": {
+  "value": "6.1%",
+  "label": "S&P 500 gain in 2026, its weakest year since 2022",
+  "context": "In 2025 the index rose 16.4%. It fell in each of the last four months of 2026.",
+  "bar": {
+   "value": 6.1,
+   "max": 20,
+   "mark": 16.4,
+   "markLabel": "2025: 16.4%"
+  }
+ },
+ "word": {
+  "term": "War powers resolution",
+  "def": "A vote in Congress that can order a US president to stop or limit military action abroad. A 1973 law makes presidents tell Congress soon after they use force. Lawmakers can then vote to end it, for example by passing a resolution.",
+  "inToday": "House Democrats plan one on Cuba after the US strike on Havana."
+ },
+ "agenda": [
+  {
+   "date": "2027-01-04",
+   "what": "Wall Street reopens",
+   "why": "First US trading day of 2027; watch oil, yields and Iran news"
+  },
+  {
+   "date": "2027-01-05",
+   "what": "House vote on a Cuba war powers resolution (reported)",
+   "why": "It would test whether Congress wants to limit Trump's military action"
+  },
+  {
+   "date": "2027-01-12",
+   "what": "Feijóo's investiture debate begins",
+   "why": "The vote follows on 13 January",
+   "link": "https://www.congreso.es/es/"
+  },
+  {
+   "date": "2027-01-15",
+   "what": "INE publishes final December inflation for Spain",
+   "why": "It confirms or revises the 3.5% flash figure"
+  },
+  {
+   "date": "2027-01-26",
+   "what": "Fed meeting begins (decision on 27 January)",
+   "why": "Traders expect another rate rise",
+   "link": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Spain's December inflation fell to 3.5%, but core inflation stayed at 2.6%. What does that suggest?",
+   "o": [
+    "Food and rents fell sharply, so underlying prices are now dropping",
+    "The flash estimate was probably wrong and the final figure will be higher",
+    "Cheaper fuel did most of the work, while underlying price pressure stayed put",
+    "The ECB's 2% goal has now been reached for everyday goods and services"
+   ],
+   "a": 2,
+   "why": "Core inflation leaves out energy and fresh food. It did not move, so the fall came mostly from cheaper fuel."
+  },
+  {
+   "q": "Why does Feijóo's investiture vote look safe, even though Vox and the PP have no deal on a government?",
+   "o": [
+    "The King can appoint a prime minister directly if Congress fails to vote",
+    "Vox says it will back him, and PP, Vox and UPN seats beat the 176 needed",
+    "The Socialist party has promised to abstain, which lowers the seats needed",
+    "Spain's Constitution lets the largest party govern without a vote in Congress"
+   ],
+   "a": 1,
+   "why": "Vox has said it will vote for him, and together with the PP and UPN that is above the 176 seats needed. What is open is how stable the government will be."
+  }
+ ],
+ "call": {
+  "id": "2027-01-01-brent-mon",
+  "question": "Will Brent crude close above Thursday's $90.33 on Monday 4 Jan?",
+  "options": [
+   "Above $90.33 on Monday",
+   "At or below $90.33 on Monday"
+  ],
+  "resolvesLabel": "Tuesday's brief"
+ },
+ "resolutions": [
+  {
+   "id": "2026-12-31-spx-thu",
+   "question": "Will the S&P 500 close above Wednesday's 7,331.44 on Thursday 31 Dec?",
+   "answer": "At or below 7,331.44 on Thursday",
+   "note": "The S&P 500 closed at 7,265.61 on Thursday, down 0.9%, below Wednesday's 7,331.44."
+  }
+ ]
+}
